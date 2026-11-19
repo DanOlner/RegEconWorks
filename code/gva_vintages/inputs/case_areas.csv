@@ -1,0 +1,22 @@
+case,firm_group,companies,level,unit_id,block,edition_new,edition_old,note
+pharma,AstraZeneca,03674842;02451177,3,L3-073,B3-05,Sep 2026,Apr 2025,"Cambridgeshire CC: Cambridge and Granta Park, named in AstraZeneca UK's and MedImmune's accounts"
+pharma,AstraZeneca,03674842;02451177,3,L3-031,B3-05,Sep 2026,Apr 2025,"Cheshire East: Macclesfield and Alderley Park, named in AstraZeneca UK's accounts"
+pharma,GSK,00711851;04310159;00835139;02337959;02433585;00305979;06990358;06876960,3,L3-015,B3-05,Sep 2026,Apr 2025,"Durham CC: Barnard Castle, named in Glaxo Operations UK's accounts"
+pharma,GSK,00711851;04310159;00835139;02337959;02433585;00305979;06990358;06876960,3,L3-112,B3-05,Sep 2026,Apr 2025,"West Sussex (South West): Worthing, named in SmithKline Beecham's accounts"
+pharma,GSK,00711851;04310159;00835139;02337959;02433585;00305979;06990358;06876960,3,L3-004,B3-05,Sep 2026,Apr 2025,"Hertfordshire: Ware and Stevenage, named in Glaxo Operations UK's and GSK Research & Development's accounts"
+pharma,GSK,00711851;04310159;00835139;02337959;02433585;00305979;06990358;06876960,3,L3-153,B3-05,Sep 2026,Apr 2025,"East Ayrshire and North Ayrshire mainland: Irvine, named in SmithKline Beecham's accounts"
+pharma,GSK,00711851;04310159;00835139;02337959;02433585;00305979;06990358;06876960,3,L3-001,B3-05,Sep 2026,Apr 2025,"East Cumbria + West Cumbria: Ulverston, named in Glaxo Operations UK's accounts"
+pharma,GSK,00711851;04310159;00835139;02337959;02433585;00305979;06990358;06876960,3,L3-143,B3-05,Sep 2026,Apr 2025,"Angus and Dundee City: Montrose, named in Glaxo Operations UK's accounts"
+pharma,Unexplained,,3,L3-005,B3-05,Sep 2026,Apr 2025,Camden and City of London + Westminster: firm not known
+pharma,Unexplained,,3,L3-087,B3-05,Sep 2026,Apr 2025,Wandsworth: firm not known
+c13_cheshire_west,Shell Research,00539964,3,L3-032,B3-29,Sep 2026,Apr 2025,"Cheshire West and Chester: Shell's Thornton research centre (registered office in Lambeth; the accounts read name no site)"
+c15_leasing,ALD and Ford Fleet,00987418;12782519,3,L3-007,B3-31,Sep 2026,Apr 2025,"Bath and North East Somerset, North Somerset and South Gloucestershire: both registered at Oakwood, Emersons Green (South Gloucestershire)"
+c15_leasing,Motability,01373876,3,L3-007,B3-31,Sep 2026,Apr 2025,"Same area: Motability Operations leases offices in Bristol, London and Edinburgh (its accounts) and is registered in the City; which Bristol area isn't known"
+c18_luton,Airlines,03034606;00444359;10982241,3,L3-077,B3-17,Apr 2024,Apr 2023,"Luton: all three registered at Luton airport or Wigmore House, Luton; they fly from other airports too. The April 2024 edition tripled the East's air transport for 2020"
+c18_luton,Tour operators,02830117;11927917,3,L3-077,B3-32,Sep 2026,Apr 2025,"Luton: TUI UK at Wigmore House, easyJet Holidays at Luton airport. The block also holds employment and security services (SIC 78 and 80)"
+c23_lambeth,Shell trading,00525037;03634752;03625633,3,L3-092,B3-15,Sep 2026,Apr 2025,"Lambeth: all three at the Shell Centre, York Road"
+c24_milton_keynes,VW and Mercedes,00514809;02448457,3,L3-105,B3-14,Apr 2025,Apr 2024,"Milton Keynes: both importers' head offices. April 2024 cut 2021 and 2022; April 2025 put 2022 back"
+c26_humber,Refiners,00529086;00564599,3,L3-039,B3-05,Apr 2025,Apr 2024,"North and North East Lincolnshire: Phillips 66's Humber refinery (South Killingholme) and Prax's Lindsey refinery (North Killingholme). The block also holds chemicals and other minerals (SIC 20-23)"
+new_swindon_machinery,Honda,01887872,3,L3-127,B3-08,Sep 2026,Apr 2025,"Swindon: Honda's South Marston car plant, closed in July 2021"
+new_swindon_energy,Npower,03653277,3,L3-127,B3-10,Dec 2019,Dec 2018,"Swindon: Npower's Windmill Hill head office (a guess from the hand sort). December 2019 raised 2009-2017 by about £700 million a year"
+new_southampton_cruise,Carnival plc (group only),04039524,3,L3-115,B3-17,Sep 2026,Apr 2025,"Southampton: Carnival House. The filing is Carnival plc's group accounts (Costa and AIDA as well as Cunard and P&O), so there are no UK figures to compare"

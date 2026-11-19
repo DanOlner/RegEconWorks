@@ -1,0 +1,59 @@
+spec,term,estimate,se,n,years,lo,hi
+main,"jobs change, year after (placebo)",0.0534,0.0037,71850,2011-2021,0.046,0.0607
+main,"jobs change, same year",0.1302,0.0047,71850,2011-2021,0.121,0.1395
+main,"jobs change, year before",0.1223,0.0052,71850,2011-2021,0.1121,0.1325
+"main, with two years before","jobs change, year after (placebo)",0.0645,0.004,65179,2012-2021,0.0567,0.0723
+"main, with two years before","jobs change, same year",0.1578,0.0053,65179,2012-2021,0.1473,0.1682
+"main, with two years before","jobs change, year before",0.1698,0.0061,65179,2012-2021,0.1578,0.1818
+"main, with two years before","jobs change, two years before",0.0809,0.0041,65179,2012-2021,0.0729,0.0889
+without 2020-2021,"jobs change, year after (placebo)",0.0508,0.004,58800,2011-2019,0.043,0.0585
+without 2020-2021,"jobs change, same year",0.1288,0.0052,58800,2011-2019,0.1187,0.1389
+without 2020-2021,"jobs change, year before",0.1253,0.005,58800,2011-2019,0.1156,0.1351
+2011-2015 (older jobs dataset),"jobs change, year after (placebo)",0.0466,0.0048,32456,2011-2015,0.0373,0.0559
+2011-2015 (older jobs dataset),"jobs change, same year",0.1249,0.0062,32456,2011-2015,0.1127,0.1372
+2011-2015 (older jobs dataset),"jobs change, year before",0.117,0.0059,32456,2011-2015,0.1054,0.1286
+2016-2021 (newer jobs dataset),"jobs change, year after (placebo)",0.0588,0.0053,39394,2016-2021,0.0485,0.0692
+2016-2021 (newer jobs dataset),"jobs change, same year",0.135,0.0068,39394,2016-2021,0.1217,0.1484
+2016-2021 (newer jobs dataset),"jobs change, year before",0.127,0.0074,39394,2016-2021,0.1126,0.1414
+"sector: agriculture, mining","jobs change, year after (placebo)",0.0328,0.0469,1177,2011-2021,-0.0592,0.1247
+"sector: agriculture, mining","jobs change, same year",0.0322,0.0566,1177,2011-2021,-0.0787,0.1431
+"sector: agriculture, mining","jobs change, year before",0.0992,0.0565,1177,2011-2021,-0.0116,0.21
+sector: construction,"jobs change, year after (placebo)",0.0464,0.01,5168,2011-2021,0.0268,0.0659
+sector: construction,"jobs change, same year",0.0973,0.0111,5168,2011-2021,0.0756,0.119
+sector: construction,"jobs change, year before",0.1048,0.0112,5168,2011-2021,0.0829,0.1267
+"sector: energy, water","jobs change, year after (placebo)",0.0269,0.0166,1704,2011-2021,-0.0056,0.0595
+"sector: energy, water","jobs change, same year",0.086,0.0249,1704,2011-2021,0.0371,0.1348
+"sector: energy, water","jobs change, year before",0.1067,0.0221,1704,2011-2021,0.0633,0.1501
+sector: manufacturing,"jobs change, year after (placebo)",0.0869,0.0085,11998,2011-2021,0.0703,0.1035
+sector: manufacturing,"jobs change, same year",0.1308,0.0094,11998,2011-2021,0.1123,0.1493
+sector: manufacturing,"jobs change, year before",0.1267,0.0093,11998,2011-2021,0.1085,0.145
+sector: market services,"jobs change, year after (placebo)",0.0456,0.0047,42951,2011-2021,0.0364,0.0547
+sector: market services,"jobs change, same year",0.131,0.0068,42951,2011-2021,0.1176,0.1444
+sector: market services,"jobs change, year before",0.1224,0.0065,42951,2011-2021,0.1096,0.1353
+sector: public services,"jobs change, year after (placebo)",0.0442,0.0137,8852,2011-2021,0.0173,0.0711
+sector: public services,"jobs change, same year",0.2509,0.0145,8852,2011-2021,0.2226,0.2793
+sector: public services,"jobs change, year before",0.1533,0.0125,8852,2011-2021,0.1288,0.1778
+edition: Dec 2018,"jobs change, year after (placebo)",0.0389,0.0074,36506,2011-2016,0.0244,0.0534
+edition: Dec 2018,"jobs change, same year",0.1824,0.0086,36506,2011-2016,0.1656,0.1992
+edition: Dec 2018,"jobs change, year before",0.1703,0.0086,36506,2011-2016,0.1535,0.1871
+edition: Dec 2019,"jobs change, year after (placebo)",0.0498,0.0056,41947,2011-2017,0.0387,0.0609
+edition: Dec 2019,"jobs change, same year",0.1534,0.0078,41947,2011-2017,0.1382,0.1686
+edition: Dec 2019,"jobs change, year before",0.1646,0.0079,41947,2011-2017,0.149,0.1802
+edition: May 2021,"jobs change, year after (placebo)",0.0518,0.0046,48830,2011-2018,0.0427,0.0609
+edition: May 2021,"jobs change, same year",0.1409,0.006,48830,2011-2018,0.1291,0.1526
+edition: May 2021,"jobs change, year before",0.1457,0.0057,48830,2011-2018,0.1345,0.1568
+edition: May 2022,"jobs change, year after (placebo)",0.0521,0.0045,55464,2011-2019,0.0432,0.061
+edition: May 2022,"jobs change, same year",0.1378,0.0058,55464,2011-2019,0.1265,0.1491
+edition: May 2022,"jobs change, year before",0.1461,0.0057,55464,2011-2019,0.135,0.1572
+edition: Apr 2023,"jobs change, year after (placebo)",0.0501,0.0036,65344,2011-2020,0.043,0.0572
+edition: Apr 2023,"jobs change, same year",0.131,0.005,65344,2011-2020,0.1211,0.1408
+edition: Apr 2023,"jobs change, year before",0.1261,0.005,65344,2011-2020,0.1163,0.1358
+edition: Apr 2024,"jobs change, year after (placebo)",0.0534,0.0037,71850,2011-2021,0.046,0.0607
+edition: Apr 2024,"jobs change, same year",0.1302,0.0047,71850,2011-2021,0.121,0.1395
+edition: Apr 2024,"jobs change, year before",0.1223,0.0052,71850,2011-2021,0.1121,0.1325
+edition: Apr 2025,"jobs change, year after (placebo)",0.05,0.0051,41057,2017-2022,0.0399,0.06
+edition: Apr 2025,"jobs change, same year",0.128,0.0064,41057,2017-2022,0.1156,0.1405
+edition: Apr 2025,"jobs change, year before",0.1224,0.0066,41057,2017-2022,0.1094,0.1355
+edition: Sep 2026,"jobs change, year after (placebo)",0.0495,0.0049,47951,2017-2023,0.0399,0.0592
+edition: Sep 2026,"jobs change, same year",0.1262,0.0058,47951,2017-2023,0.1148,0.1375
+edition: Sep 2026,"jobs change, year before",0.119,0.0062,47951,2017-2023,0.1068,0.1312

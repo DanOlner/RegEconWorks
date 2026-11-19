@@ -1,0 +1,79 @@
+edition,old,new,level,measure,area_code,area_name,industry,year,old_value,new_value,change,pct
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2017,1860,-1860,-3720,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2014,1828,-1828,-3656,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2016,1821,-1821,-3642,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2015,1781,-1781,-3562,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2018,1629,-1629,-3258,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2019,1607,-1607,-3214,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2013,1602,-1602,-3204,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2012,1511,-1511,-3022,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2010,1437,-1437,-2874,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2008,1344,-1344,-2688,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2011,1325,-1325,-2650,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2007,1305,-1305,-2610,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2000,1299,-1299,-2598,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,1999,1277,-1277,-2554,-200
+Sep 2026,v14,current,2,cvm_pounds,TLI3,Inner London - West,49,2009,1251,-1251,-2502,-200
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2019,125,121,-4,-3.2
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2016,84,81,-3,-3.6
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2014,65,63,-2,-3.1
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2015,49,47,-2,-4.1
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2017,78,76,-2,-2.6
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2018,75,73,-2,-2.7
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2020,74,72,-2,-2.7
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2022,51,49,-2,-3.9
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,1998,31,30,-1,-3.2
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2000,35,34,-1,-2.9
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2001,32,31,-1,-3.1
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2003,27,26,-1,-3.7
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2004,39,38,-1,-2.6
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2005,43,42,-1,-2.3
+Apr 2025,v12,v13,2,cp,TLC4,"Northumberland, Durham and Tyne & Wear",T,2006,33,32,-1,-3
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2013,12307,15425,3118,25.3
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2012,12196,15275,3079,25.2
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2011,12062,15075,3013,25
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2010,11945,14873,2928,24.5
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2008,11676,14475,2799,24
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2009,11386,14149,2763,24.3
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2007,11665,14426,2761,23.7
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2006,11505,14207,2702,23.5
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2005,11276,13927,2651,23.5
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2004,11025,13595,2570,23.3
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2003,10806,13336,2530,23.4
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2002,10766,13267,2501,23.2
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2001,10735,13212,2477,23.1
+Apr 2025,v12,v13,3,cvm_pounds,TLJ36,Central Hampshire,Total,2000,10566,13005,2439,23.1
+Apr 2025,v12,v13,3,cvm_pounds,TLI35,Westminster and City of London,Total,2001,97860,95513,-2347,-2.4
+Dec 2018,v2,v3,2,cvm_pounds,UKZZ,Extra-Regio4,A-E,1998,0,33182,33182,Inf
+Dec 2018,v2,v3,1,cvm_pounds,UKZ,Extra-Regio4,A-E,1998,0,33182,33182,Inf
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2017,102,88405,88303,86571.6
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2016,100,86640,86540,86540
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2017,102.2,85470,85367.8,83530.1
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2016,100,83615,83515,83515
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2015,91.2,79009,78917.8,86532.7
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2015,91.4,76412,76320.6,83501.8
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2014,87.2,75527,75439.8,86513.5
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2014,87.4,73044,72956.6,83474.4
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2013,81.7,70777,70695.3,86530.4
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2012,80.8,70029,69948.2,86569.6
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2013,81.9,68460,68378.1,83489.7
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2011,78.4,67964,67885.6,86588.8
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2012,80.8,67571,67490.2,83527.5
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,Total,2008,77.1,66795,66717.9,86534.2
+Dec 2018,v3,v4,3,cvm_pounds,UKI31,Camden and City of London,G-T,2011,78.7,65764,65685.3,83462.9
+May 2021,v6,v7,1,cvm_pounds,TLZ,Extra-Regio [note 4],A-E,1998,0,41299,41299,Inf
+May 2021,v7,v8,3,cvm_pounds,TLI32,Westminster,Total,2019,69152,70947,1795,2.6
+May 2021,v7,v8,3,cvm_pounds,TLI32,Westminster,G-T,2019,66056,67820,1764,2.7
+May 2021,v7,v8,3,cvm_pounds,TLI31,Camden and City of London,Total,2019,101872,103027,1155,1.1
+May 2021,v7,v8,3,cvm_pounds,TLJ11,Berkshire,G-T,2019,36921,38061,1140,3.1
+May 2021,v7,v8,3,cvm_pounds,TLI31,Camden and City of London,J,2019,11360,12479,1119,9.9
+May 2021,v7,v8,3,cvm_pounds,TLI31,Camden and City of London,G-T,2019,98634,99747,1113,1.1
+May 2021,v7,v8,3,cvm_pounds,TLJ11,Berkshire,Total,2019,44277,45362,1085,2.5
+May 2021,v7,v8,3,cvm_pounds,TLI31,Camden and City of London,K,2019,36498,35430,-1068,-2.9
+May 2021,v7,v8,3,cvm_pounds,TLI32,Westminster,J,2019,10492,11485,993,9.5
+May 2021,v7,v8,3,cvm_pounds,TLI33,Kensington & Chelsea and Hammersmith & Fulham,Total,2019,20710,21424,714,3.4
+May 2021,v7,v8,3,cvm_pounds,TLI33,Kensington & Chelsea and Hammersmith & Fulham,G-T,2019,19868,20574,706,3.6
+May 2021,v7,v8,3,cvm_pounds,TLH23,Hertfordshire,Total,2019,40065,40746,681,1.7
+May 2021,v7,v8,3,cvm_pounds,TLI31,Camden and City of London,61-63,2019,6494,7120,626,9.6
+May 2021,v7,v8,3,cvm_pounds,TLI75,Hounslow and Richmond upon Thames,Total,2019,24765,25376,611,2.5
+May 2021,v7,v8,3,cvm_pounds,TLH23,Hertfordshire,G-T,2019,31176,31785,609,2

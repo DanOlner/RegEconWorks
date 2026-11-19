@@ -1,0 +1,21 @@
+variant,group,n,median_pct,mean_pct,over_10pct,over_25pct,label
+annual,"big steps (doubling or halving, 1,000+ jobs)",49,41.5,50.4,83.7,67.3,Single year
+two_year,"big steps (doubling or halving, 1,000+ jobs)",49,25.6,35.2,79.6,51,Two-year average (this year and last)
+three_centred,"big steps (doubling or halving, 1,000+ jobs)",49,20.4,27.8,71.4,44.9,"Three-year average (last, this and next year)"
+lag_matched,"big steps (doubling or halving, 1,000+ jobs)",49,26.8,30.8,65.3,53.1,Jobs averaged over this year and last
+annual,clean jobs steps,275,25,29.4,71.3,49.8,Single year
+two_year,clean jobs steps,275,14.8,20.3,61.1,32.4,Two-year average (this year and last)
+three_centred,clean jobs steps,275,9.7,14.7,49.1,23.6,"Three-year average (last, this and next year)"
+lag_matched,clean jobs steps,275,14.5,19.7,58.5,32.4,Jobs averaged over this year and last
+annual,jobs down (spikes),137,23.3,25.6,68.6,44.5,Single year
+two_year,jobs down (spikes),137,13.7,18,56.2,28.5,Two-year average (this year and last)
+three_centred,jobs down (spikes),137,9.2,13.4,48.2,24.1,"Three-year average (last, this and next year)"
+lag_matched,jobs down (spikes),137,12.1,17.2,54,27.7,Jobs averaged over this year and last
+annual,jobs up (dips),138,27.8,33.4,73.9,55.1,Single year
+two_year,jobs up (dips),138,15.8,22.7,65.9,36.2,Two-year average (this year and last)
+three_centred,jobs up (dips),138,10.3,16,50,23.2,"Three-year average (last, this and next year)"
+lag_matched,jobs up (dips),138,17.2,22.2,63,37,Jobs averaged over this year and last
+annual,stable jobs (noise baseline),7318,0,2.7,9.2,1.1,Single year
+two_year,stable jobs (noise baseline),7318,0,2.3,6.9,0.7,Two-year average (this year and last)
+three_centred,stable jobs (noise baseline),7318,0,2.2,6.3,0.6,"Three-year average (last, this and next year)"
+lag_matched,stable jobs (noise baseline),7318,0,3.5,12.8,1.8,Jobs averaged over this year and last

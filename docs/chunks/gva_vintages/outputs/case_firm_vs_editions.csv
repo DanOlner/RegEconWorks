@@ -1,0 +1,2633 @@
+case,firm_group,edition,year,ons,firm_gva,firm_gva_research,complete
+c13_cheshire_west,Shell Research,Apr 2023,1998,62,,,
+c13_cheshire_west,Shell Research,Apr 2024,1998,65,,,
+c13_cheshire_west,Shell Research,Apr 2025,1998,65,,,
+c13_cheshire_west,Shell Research,Dec 2018,1998,78,,,
+c13_cheshire_west,Shell Research,Dec 2019,1998,90,,,
+c13_cheshire_west,Shell Research,May 2021,1998,93,,,
+c13_cheshire_west,Shell Research,May 2022,1998,91,,,
+c13_cheshire_west,Shell Research,Sep 2026,1998,58,,,
+c13_cheshire_west,Shell Research,Apr 2023,1999,86,,,
+c13_cheshire_west,Shell Research,Apr 2024,1999,91,,,
+c13_cheshire_west,Shell Research,Apr 2025,1999,91,,,
+c13_cheshire_west,Shell Research,Dec 2018,1999,98,,,
+c13_cheshire_west,Shell Research,Dec 2019,1999,114,,,
+c13_cheshire_west,Shell Research,May 2021,1999,116,,,
+c13_cheshire_west,Shell Research,May 2022,1999,117,,,
+c13_cheshire_west,Shell Research,Sep 2026,1999,85,,,
+c13_cheshire_west,Shell Research,Apr 2023,2000,89,,,
+c13_cheshire_west,Shell Research,Apr 2024,2000,94,,,
+c13_cheshire_west,Shell Research,Apr 2025,2000,94,,,
+c13_cheshire_west,Shell Research,Dec 2018,2000,106,,,
+c13_cheshire_west,Shell Research,Dec 2019,2000,124,,,
+c13_cheshire_west,Shell Research,May 2021,2000,127,,,
+c13_cheshire_west,Shell Research,May 2022,2000,126,,,
+c13_cheshire_west,Shell Research,Sep 2026,2000,86,,,
+c13_cheshire_west,Shell Research,Apr 2023,2001,117,,,
+c13_cheshire_west,Shell Research,Apr 2024,2001,124,,,
+c13_cheshire_west,Shell Research,Apr 2025,2001,124,,,
+c13_cheshire_west,Shell Research,Dec 2018,2001,129,,,
+c13_cheshire_west,Shell Research,Dec 2019,2001,151,,,
+c13_cheshire_west,Shell Research,May 2021,2001,153,,,
+c13_cheshire_west,Shell Research,May 2022,2001,153,,,
+c13_cheshire_west,Shell Research,Sep 2026,2001,119,,,
+c13_cheshire_west,Shell Research,Apr 2023,2002,168,,,
+c13_cheshire_west,Shell Research,Apr 2024,2002,176,,,
+c13_cheshire_west,Shell Research,Apr 2025,2002,176,,,
+c13_cheshire_west,Shell Research,Dec 2018,2002,164,,,
+c13_cheshire_west,Shell Research,Dec 2019,2002,202,,,
+c13_cheshire_west,Shell Research,May 2021,2002,205,,,
+c13_cheshire_west,Shell Research,May 2022,2002,206,,,
+c13_cheshire_west,Shell Research,Sep 2026,2002,161,,,
+c13_cheshire_west,Shell Research,Apr 2023,2003,151,,,
+c13_cheshire_west,Shell Research,Apr 2024,2003,157,,,
+c13_cheshire_west,Shell Research,Apr 2025,2003,157,,,
+c13_cheshire_west,Shell Research,Dec 2018,2003,149,,,
+c13_cheshire_west,Shell Research,Dec 2019,2003,198,,,
+c13_cheshire_west,Shell Research,May 2021,2003,200,,,
+c13_cheshire_west,Shell Research,May 2022,2003,201,,,
+c13_cheshire_west,Shell Research,Sep 2026,2003,153,,,
+c13_cheshire_west,Shell Research,Apr 2023,2004,152,,,
+c13_cheshire_west,Shell Research,Apr 2024,2004,156,,,
+c13_cheshire_west,Shell Research,Apr 2025,2004,156,,,
+c13_cheshire_west,Shell Research,Dec 2018,2004,143,,,
+c13_cheshire_west,Shell Research,Dec 2019,2004,216,,,
+c13_cheshire_west,Shell Research,May 2021,2004,217,,,
+c13_cheshire_west,Shell Research,May 2022,2004,217,,,
+c13_cheshire_west,Shell Research,Sep 2026,2004,151,,,
+c13_cheshire_west,Shell Research,Apr 2023,2005,155,,,
+c13_cheshire_west,Shell Research,Apr 2024,2005,160,,,
+c13_cheshire_west,Shell Research,Apr 2025,2005,160,,,
+c13_cheshire_west,Shell Research,Dec 2018,2005,140,,,
+c13_cheshire_west,Shell Research,Dec 2019,2005,222,,,
+c13_cheshire_west,Shell Research,May 2021,2005,222,,,
+c13_cheshire_west,Shell Research,May 2022,2005,224,,,
+c13_cheshire_west,Shell Research,Sep 2026,2005,157,,,
+c13_cheshire_west,Shell Research,Apr 2023,2006,392,,,
+c13_cheshire_west,Shell Research,Apr 2024,2006,403,,,
+c13_cheshire_west,Shell Research,Apr 2025,2006,403,,,
+c13_cheshire_west,Shell Research,Dec 2018,2006,326,,,
+c13_cheshire_west,Shell Research,Dec 2019,2006,449,,,
+c13_cheshire_west,Shell Research,May 2021,2006,453,,,
+c13_cheshire_west,Shell Research,May 2022,2006,455,,,
+c13_cheshire_west,Shell Research,Sep 2026,2006,413,,,
+c13_cheshire_west,Shell Research,Apr 2023,2007,455,,,
+c13_cheshire_west,Shell Research,Apr 2024,2007,466,,,
+c13_cheshire_west,Shell Research,Apr 2025,2007,466,,,
+c13_cheshire_west,Shell Research,Dec 2018,2007,362,,,
+c13_cheshire_west,Shell Research,Dec 2019,2007,498,,,
+c13_cheshire_west,Shell Research,May 2021,2007,495,,,
+c13_cheshire_west,Shell Research,May 2022,2007,497,,,
+c13_cheshire_west,Shell Research,Sep 2026,2007,458,,,
+c13_cheshire_west,Shell Research,Apr 2023,2008,468,,,
+c13_cheshire_west,Shell Research,Apr 2024,2008,479,,,
+c13_cheshire_west,Shell Research,Apr 2025,2008,479,,,
+c13_cheshire_west,Shell Research,Dec 2018,2008,365,,,
+c13_cheshire_west,Shell Research,Dec 2019,2008,478,,,
+c13_cheshire_west,Shell Research,May 2021,2008,476,,,
+c13_cheshire_west,Shell Research,May 2022,2008,478,,,
+c13_cheshire_west,Shell Research,Sep 2026,2008,462,,,
+c13_cheshire_west,Shell Research,Apr 2023,2009,494,,,
+c13_cheshire_west,Shell Research,Apr 2024,2009,507,,,
+c13_cheshire_west,Shell Research,Apr 2025,2009,507,,,
+c13_cheshire_west,Shell Research,Dec 2018,2009,333,,,
+c13_cheshire_west,Shell Research,Dec 2019,2009,489,,,
+c13_cheshire_west,Shell Research,May 2021,2009,493,,,
+c13_cheshire_west,Shell Research,May 2022,2009,495,,,
+c13_cheshire_west,Shell Research,Sep 2026,2009,551,,,
+c13_cheshire_west,Shell Research,Apr 2023,2010,564,52,52,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2010,577,52,52,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2010,577,52,52,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2010,344,52,52,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2010,545,52,52,TRUE
+c13_cheshire_west,Shell Research,May 2021,2010,546,52,52,TRUE
+c13_cheshire_west,Shell Research,May 2022,2010,547,52,52,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2010,621,52,52,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2011,557,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2011,574,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2011,574,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2011,368,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2011,547,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,May 2021,2011,547,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,May 2022,2011,547,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2011,627,75.1,75.1,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2012,543,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2012,563,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2012,564,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2012,360,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2012,594,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,May 2021,2012,592,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,May 2022,2012,592,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2012,594,67.8,67.8,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2013,461,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2013,482,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2013,484,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2013,337,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2013,495,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,May 2021,2013,480,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,May 2022,2013,481,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2013,552,68.6,68.6,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2014,466,85,95.5,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2014,485,85,95.5,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2014,488,85,95.5,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2014,377,85,95.5,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2014,487,85,95.5,TRUE
+c13_cheshire_west,Shell Research,May 2021,2014,484,85,95.5,TRUE
+c13_cheshire_west,Shell Research,May 2022,2014,483,85,95.5,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2014,548,85,95.5,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2015,22,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2015,22,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2015,25,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2015,26,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2015,22,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,May 2021,2015,23,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,May 2022,2015,22,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2015,26,77.2,88.6,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2016,20,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,Apr 2024,2016,21,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,Apr 2025,2016,23,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,Dec 2018,2016,26,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,Dec 2019,2016,21,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,May 2021,2016,22,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,May 2022,2016,21,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,Sep 2026,2016,24,91.5,102.4,TRUE
+c13_cheshire_west,Shell Research,Apr 2023,2017,26,,,
+c13_cheshire_west,Shell Research,Apr 2024,2017,26,,,
+c13_cheshire_west,Shell Research,Apr 2025,2017,29,,,
+c13_cheshire_west,Shell Research,Dec 2018,2017,29,,,
+c13_cheshire_west,Shell Research,Dec 2019,2017,41,,,
+c13_cheshire_west,Shell Research,May 2021,2017,27,,,
+c13_cheshire_west,Shell Research,May 2022,2017,27,,,
+c13_cheshire_west,Shell Research,Sep 2026,2017,30,,,
+c13_cheshire_west,Shell Research,Apr 2023,2018,51,,,
+c13_cheshire_west,Shell Research,Apr 2024,2018,51,,,
+c13_cheshire_west,Shell Research,Apr 2025,2018,51,,,
+c13_cheshire_west,Shell Research,Dec 2019,2018,39,,,
+c13_cheshire_west,Shell Research,May 2021,2018,51,,,
+c13_cheshire_west,Shell Research,May 2022,2018,52,,,
+c13_cheshire_west,Shell Research,Sep 2026,2018,53,,,
+c13_cheshire_west,Shell Research,Apr 2023,2019,33,,,
+c13_cheshire_west,Shell Research,Apr 2024,2019,34,,,
+c13_cheshire_west,Shell Research,Apr 2025,2019,34,,,
+c13_cheshire_west,Shell Research,May 2021,2019,29,,,
+c13_cheshire_west,Shell Research,May 2022,2019,31,,,
+c13_cheshire_west,Shell Research,Sep 2026,2019,37,,,
+c13_cheshire_west,Shell Research,Apr 2023,2020,47,,,
+c13_cheshire_west,Shell Research,Apr 2024,2020,39,,,
+c13_cheshire_west,Shell Research,Apr 2025,2020,39,,,
+c13_cheshire_west,Shell Research,May 2022,2020,48,,,
+c13_cheshire_west,Shell Research,Sep 2026,2020,48,,,
+c13_cheshire_west,Shell Research,Apr 2023,2021,80,,,
+c13_cheshire_west,Shell Research,Apr 2024,2021,48,,,
+c13_cheshire_west,Shell Research,Apr 2025,2021,43,,,
+c13_cheshire_west,Shell Research,Sep 2026,2021,53,,,
+c13_cheshire_west,Shell Research,Apr 2024,2022,60,,,
+c13_cheshire_west,Shell Research,Apr 2025,2022,64,,,
+c13_cheshire_west,Shell Research,Sep 2026,2022,92,,,
+c13_cheshire_west,Shell Research,Apr 2025,2023,78,,,
+c13_cheshire_west,Shell Research,Sep 2026,2023,147,,,
+c13_cheshire_west,Shell Research,Sep 2026,2024,169,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,1998,65,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,1998,62,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,1998,62,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,1998,69,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,1998,67,,,
+c15_leasing,ALD and Ford Fleet,May 2021,1998,67,,,
+c15_leasing,ALD and Ford Fleet,May 2022,1998,66,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,1998,92,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,1999,87,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,1999,84,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,1999,84,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,1999,106,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,1999,89,,,
+c15_leasing,ALD and Ford Fleet,May 2021,1999,89,,,
+c15_leasing,ALD and Ford Fleet,May 2022,1999,88,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,1999,125,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2000,104,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2000,100,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2000,100,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2000,114,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2000,108,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2000,108,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2000,106,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2000,148,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2001,117,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2001,112,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2001,112,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2001,115,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2001,118,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2001,118,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2001,118,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2001,171,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2002,115,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2002,112,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2002,112,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2002,109,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2002,116,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2002,116,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2002,118,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2002,172,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2003,131,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2003,128,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2003,128,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2003,160,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2003,131,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2003,131,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2003,134,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2003,196,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2004,143,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2004,140,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2004,139,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2004,180,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2004,144,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2004,144,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2004,146,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2004,209,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2005,146,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2005,142,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2005,142,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2005,186,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2005,141,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2005,141,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2005,145,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2005,218,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2006,143,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2006,139,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2006,139,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2006,176,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2006,142,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2006,143,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2006,145,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2006,215,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2007,165,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2007,161,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2007,161,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2007,202,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2007,162,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2007,163,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2007,166,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2007,242,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2008,157,,,
+c15_leasing,ALD and Ford Fleet,Apr 2024,2008,154,,,
+c15_leasing,ALD and Ford Fleet,Apr 2025,2008,154,,,
+c15_leasing,ALD and Ford Fleet,Dec 2018,2008,214,,,
+c15_leasing,ALD and Ford Fleet,Dec 2019,2008,152,,,
+c15_leasing,ALD and Ford Fleet,May 2021,2008,152,,,
+c15_leasing,ALD and Ford Fleet,May 2022,2008,155,,,
+c15_leasing,ALD and Ford Fleet,Sep 2026,2008,232,,,
+c15_leasing,ALD and Ford Fleet,Apr 2023,2009,170,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2009,167,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2009,168,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2009,233,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2009,166,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2009,166,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2009,169,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2009,244,101.2,101.2,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2010,183,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2010,176,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2010,175,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2010,254,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2010,182,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2010,183,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2010,186,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2010,250,119.9,119.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2011,267,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2011,257,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2011,257,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2011,408,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2011,269,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2011,269,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2011,273,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2011,351,158.2,158.2,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2012,699,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2012,671,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2012,671,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2012,809,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2012,681,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2012,716,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2012,725,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2012,674,204.9,204.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2013,1026,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2013,998,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2013,999,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2013,971,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2013,793,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2013,1052,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2013,1064,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2013,992,253.4,253.4,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2014,1411,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2014,1373,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2014,1373,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2014,1328,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2014,1435,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2014,1439,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2014,1454,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2014,1353,269,269,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2015,1764,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2015,1708,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2015,1708,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2015,1417,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2015,1795,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2015,1798,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2015,1821,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2015,1680,306.4,306.4,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2016,1983,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2016,1924,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2016,1924,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2016,1703,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2016,2011,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2016,2001,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2016,2023,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2016,1884,323.9,323.9,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2017,2049,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2017,1983,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2017,1983,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2018,2017,1709,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2017,1833,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2017,2069,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2017,2099,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2017,1850,345.6,345.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2018,2327,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2018,2262,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2018,2262,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,Dec 2019,2018,2311,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2018,2356,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2018,2374,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2018,2233,350.6,350.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2019,2461,379.3,379.3,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2019,2413,379.3,379.3,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2019,2413,379.3,379.3,TRUE
+c15_leasing,ALD and Ford Fleet,May 2021,2019,2532,379.3,379.3,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2019,2548,379.3,379.3,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2019,2376,379.3,379.3,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2020,2735,363,363,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2020,2523,363,363,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2020,2539,363,363,TRUE
+c15_leasing,ALD and Ford Fleet,May 2022,2020,2610,363,363,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2020,2492,363,363,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2023,2021,3039,375.5,375.5,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2021,2781,375.5,375.5,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2021,2764,375.5,375.5,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2021,2827,375.5,375.5,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2024,2022,3392,411.6,411.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2022,2919,411.6,411.6,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2022,3429,411.6,411.6,TRUE
+c15_leasing,ALD and Ford Fleet,Apr 2025,2023,3246,471,471,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2023,3759,471,471,TRUE
+c15_leasing,ALD and Ford Fleet,Sep 2026,2024,3951,540.3,540.3,TRUE
+c15_leasing,Motability,Apr 2023,1998,65,,,
+c15_leasing,Motability,Apr 2024,1998,62,,,
+c15_leasing,Motability,Apr 2025,1998,62,,,
+c15_leasing,Motability,Dec 2018,1998,69,,,
+c15_leasing,Motability,Dec 2019,1998,67,,,
+c15_leasing,Motability,May 2021,1998,67,,,
+c15_leasing,Motability,May 2022,1998,66,,,
+c15_leasing,Motability,Sep 2026,1998,92,,,
+c15_leasing,Motability,Apr 2023,1999,87,,,
+c15_leasing,Motability,Apr 2024,1999,84,,,
+c15_leasing,Motability,Apr 2025,1999,84,,,
+c15_leasing,Motability,Dec 2018,1999,106,,,
+c15_leasing,Motability,Dec 2019,1999,89,,,
+c15_leasing,Motability,May 2021,1999,89,,,
+c15_leasing,Motability,May 2022,1999,88,,,
+c15_leasing,Motability,Sep 2026,1999,125,,,
+c15_leasing,Motability,Apr 2023,2000,104,,,
+c15_leasing,Motability,Apr 2024,2000,100,,,
+c15_leasing,Motability,Apr 2025,2000,100,,,
+c15_leasing,Motability,Dec 2018,2000,114,,,
+c15_leasing,Motability,Dec 2019,2000,108,,,
+c15_leasing,Motability,May 2021,2000,108,,,
+c15_leasing,Motability,May 2022,2000,106,,,
+c15_leasing,Motability,Sep 2026,2000,148,,,
+c15_leasing,Motability,Apr 2023,2001,117,,,
+c15_leasing,Motability,Apr 2024,2001,112,,,
+c15_leasing,Motability,Apr 2025,2001,112,,,
+c15_leasing,Motability,Dec 2018,2001,115,,,
+c15_leasing,Motability,Dec 2019,2001,118,,,
+c15_leasing,Motability,May 2021,2001,118,,,
+c15_leasing,Motability,May 2022,2001,118,,,
+c15_leasing,Motability,Sep 2026,2001,171,,,
+c15_leasing,Motability,Apr 2023,2002,115,,,
+c15_leasing,Motability,Apr 2024,2002,112,,,
+c15_leasing,Motability,Apr 2025,2002,112,,,
+c15_leasing,Motability,Dec 2018,2002,109,,,
+c15_leasing,Motability,Dec 2019,2002,116,,,
+c15_leasing,Motability,May 2021,2002,116,,,
+c15_leasing,Motability,May 2022,2002,118,,,
+c15_leasing,Motability,Sep 2026,2002,172,,,
+c15_leasing,Motability,Apr 2023,2003,131,,,
+c15_leasing,Motability,Apr 2024,2003,128,,,
+c15_leasing,Motability,Apr 2025,2003,128,,,
+c15_leasing,Motability,Dec 2018,2003,160,,,
+c15_leasing,Motability,Dec 2019,2003,131,,,
+c15_leasing,Motability,May 2021,2003,131,,,
+c15_leasing,Motability,May 2022,2003,134,,,
+c15_leasing,Motability,Sep 2026,2003,196,,,
+c15_leasing,Motability,Apr 2023,2004,143,,,
+c15_leasing,Motability,Apr 2024,2004,140,,,
+c15_leasing,Motability,Apr 2025,2004,139,,,
+c15_leasing,Motability,Dec 2018,2004,180,,,
+c15_leasing,Motability,Dec 2019,2004,144,,,
+c15_leasing,Motability,May 2021,2004,144,,,
+c15_leasing,Motability,May 2022,2004,146,,,
+c15_leasing,Motability,Sep 2026,2004,209,,,
+c15_leasing,Motability,Apr 2023,2005,146,,,
+c15_leasing,Motability,Apr 2024,2005,142,,,
+c15_leasing,Motability,Apr 2025,2005,142,,,
+c15_leasing,Motability,Dec 2018,2005,186,,,
+c15_leasing,Motability,Dec 2019,2005,141,,,
+c15_leasing,Motability,May 2021,2005,141,,,
+c15_leasing,Motability,May 2022,2005,145,,,
+c15_leasing,Motability,Sep 2026,2005,218,,,
+c15_leasing,Motability,Apr 2023,2006,143,,,
+c15_leasing,Motability,Apr 2024,2006,139,,,
+c15_leasing,Motability,Apr 2025,2006,139,,,
+c15_leasing,Motability,Dec 2018,2006,176,,,
+c15_leasing,Motability,Dec 2019,2006,142,,,
+c15_leasing,Motability,May 2021,2006,143,,,
+c15_leasing,Motability,May 2022,2006,145,,,
+c15_leasing,Motability,Sep 2026,2006,215,,,
+c15_leasing,Motability,Apr 2023,2007,165,,,
+c15_leasing,Motability,Apr 2024,2007,161,,,
+c15_leasing,Motability,Apr 2025,2007,161,,,
+c15_leasing,Motability,Dec 2018,2007,202,,,
+c15_leasing,Motability,Dec 2019,2007,162,,,
+c15_leasing,Motability,May 2021,2007,163,,,
+c15_leasing,Motability,May 2022,2007,166,,,
+c15_leasing,Motability,Sep 2026,2007,242,,,
+c15_leasing,Motability,Apr 2023,2008,157,,,
+c15_leasing,Motability,Apr 2024,2008,154,,,
+c15_leasing,Motability,Apr 2025,2008,154,,,
+c15_leasing,Motability,Dec 2018,2008,214,,,
+c15_leasing,Motability,Dec 2019,2008,152,,,
+c15_leasing,Motability,May 2021,2008,152,,,
+c15_leasing,Motability,May 2022,2008,155,,,
+c15_leasing,Motability,Sep 2026,2008,232,,,
+c15_leasing,Motability,Apr 2023,2009,170,38.6,38.6,TRUE
+c15_leasing,Motability,Apr 2024,2009,167,38.6,38.6,TRUE
+c15_leasing,Motability,Apr 2025,2009,168,38.6,38.6,TRUE
+c15_leasing,Motability,Dec 2018,2009,233,38.6,38.6,TRUE
+c15_leasing,Motability,Dec 2019,2009,166,38.6,38.6,TRUE
+c15_leasing,Motability,May 2021,2009,166,38.6,38.6,TRUE
+c15_leasing,Motability,May 2022,2009,169,38.6,38.6,TRUE
+c15_leasing,Motability,Sep 2026,2009,244,38.6,38.6,TRUE
+c15_leasing,Motability,Apr 2023,2010,183,41.6,41.6,TRUE
+c15_leasing,Motability,Apr 2024,2010,176,41.6,41.6,TRUE
+c15_leasing,Motability,Apr 2025,2010,175,41.6,41.6,TRUE
+c15_leasing,Motability,Dec 2018,2010,254,41.6,41.6,TRUE
+c15_leasing,Motability,Dec 2019,2010,182,41.6,41.6,TRUE
+c15_leasing,Motability,May 2021,2010,183,41.6,41.6,TRUE
+c15_leasing,Motability,May 2022,2010,186,41.6,41.6,TRUE
+c15_leasing,Motability,Sep 2026,2010,250,41.6,41.6,TRUE
+c15_leasing,Motability,Apr 2023,2011,267,45.4,45.4,TRUE
+c15_leasing,Motability,Apr 2024,2011,257,45.4,45.4,TRUE
+c15_leasing,Motability,Apr 2025,2011,257,45.4,45.4,TRUE
+c15_leasing,Motability,Dec 2018,2011,408,45.4,45.4,TRUE
+c15_leasing,Motability,Dec 2019,2011,269,45.4,45.4,TRUE
+c15_leasing,Motability,May 2021,2011,269,45.4,45.4,TRUE
+c15_leasing,Motability,May 2022,2011,273,45.4,45.4,TRUE
+c15_leasing,Motability,Sep 2026,2011,351,45.4,45.4,TRUE
+c15_leasing,Motability,Apr 2023,2012,699,48.3,48.3,TRUE
+c15_leasing,Motability,Apr 2024,2012,671,48.3,48.3,TRUE
+c15_leasing,Motability,Apr 2025,2012,671,48.3,48.3,TRUE
+c15_leasing,Motability,Dec 2018,2012,809,48.3,48.3,TRUE
+c15_leasing,Motability,Dec 2019,2012,681,48.3,48.3,TRUE
+c15_leasing,Motability,May 2021,2012,716,48.3,48.3,TRUE
+c15_leasing,Motability,May 2022,2012,725,48.3,48.3,TRUE
+c15_leasing,Motability,Sep 2026,2012,674,48.3,48.3,TRUE
+c15_leasing,Motability,Apr 2023,2013,1026,53,53,TRUE
+c15_leasing,Motability,Apr 2024,2013,998,53,53,TRUE
+c15_leasing,Motability,Apr 2025,2013,999,53,53,TRUE
+c15_leasing,Motability,Dec 2018,2013,971,53,53,TRUE
+c15_leasing,Motability,Dec 2019,2013,793,53,53,TRUE
+c15_leasing,Motability,May 2021,2013,1052,53,53,TRUE
+c15_leasing,Motability,May 2022,2013,1064,53,53,TRUE
+c15_leasing,Motability,Sep 2026,2013,992,53,53,TRUE
+c15_leasing,Motability,Apr 2023,2014,1411,53.8,53.8,TRUE
+c15_leasing,Motability,Apr 2024,2014,1373,53.8,53.8,TRUE
+c15_leasing,Motability,Apr 2025,2014,1373,53.8,53.8,TRUE
+c15_leasing,Motability,Dec 2018,2014,1328,53.8,53.8,TRUE
+c15_leasing,Motability,Dec 2019,2014,1435,53.8,53.8,TRUE
+c15_leasing,Motability,May 2021,2014,1439,53.8,53.8,TRUE
+c15_leasing,Motability,May 2022,2014,1454,53.8,53.8,TRUE
+c15_leasing,Motability,Sep 2026,2014,1353,53.8,53.8,TRUE
+c15_leasing,Motability,Apr 2023,2015,1764,614.8,614.8,TRUE
+c15_leasing,Motability,Apr 2024,2015,1708,614.8,614.8,TRUE
+c15_leasing,Motability,Apr 2025,2015,1708,614.8,614.8,TRUE
+c15_leasing,Motability,Dec 2018,2015,1417,614.8,614.8,TRUE
+c15_leasing,Motability,Dec 2019,2015,1795,614.8,614.8,TRUE
+c15_leasing,Motability,May 2021,2015,1798,614.8,614.8,TRUE
+c15_leasing,Motability,May 2022,2015,1821,614.8,614.8,TRUE
+c15_leasing,Motability,Sep 2026,2015,1680,614.8,614.8,TRUE
+c15_leasing,Motability,Apr 2023,2016,1983,1184.3,1184.3,TRUE
+c15_leasing,Motability,Apr 2024,2016,1924,1184.3,1184.3,TRUE
+c15_leasing,Motability,Apr 2025,2016,1924,1184.3,1184.3,TRUE
+c15_leasing,Motability,Dec 2018,2016,1703,1184.3,1184.3,TRUE
+c15_leasing,Motability,Dec 2019,2016,2011,1184.3,1184.3,TRUE
+c15_leasing,Motability,May 2021,2016,2001,1184.3,1184.3,TRUE
+c15_leasing,Motability,May 2022,2016,2023,1184.3,1184.3,TRUE
+c15_leasing,Motability,Sep 2026,2016,1884,1184.3,1184.3,TRUE
+c15_leasing,Motability,Apr 2023,2017,2049,1145.8,1145.8,TRUE
+c15_leasing,Motability,Apr 2024,2017,1983,1145.8,1145.8,TRUE
+c15_leasing,Motability,Apr 2025,2017,1983,1145.8,1145.8,TRUE
+c15_leasing,Motability,Dec 2018,2017,1709,1145.8,1145.8,TRUE
+c15_leasing,Motability,Dec 2019,2017,1833,1145.8,1145.8,TRUE
+c15_leasing,Motability,May 2021,2017,2069,1145.8,1145.8,TRUE
+c15_leasing,Motability,May 2022,2017,2099,1145.8,1145.8,TRUE
+c15_leasing,Motability,Sep 2026,2017,1850,1145.8,1145.8,TRUE
+c15_leasing,Motability,Apr 2023,2018,2327,743.9,743.9,TRUE
+c15_leasing,Motability,Apr 2024,2018,2262,743.9,743.9,TRUE
+c15_leasing,Motability,Apr 2025,2018,2262,743.9,743.9,TRUE
+c15_leasing,Motability,Dec 2019,2018,2311,743.9,743.9,TRUE
+c15_leasing,Motability,May 2021,2018,2356,743.9,743.9,TRUE
+c15_leasing,Motability,May 2022,2018,2374,743.9,743.9,TRUE
+c15_leasing,Motability,Sep 2026,2018,2233,743.9,743.9,TRUE
+c15_leasing,Motability,Apr 2023,2019,2461,316.5,316.5,TRUE
+c15_leasing,Motability,Apr 2024,2019,2413,316.5,316.5,TRUE
+c15_leasing,Motability,Apr 2025,2019,2413,316.5,316.5,TRUE
+c15_leasing,Motability,May 2021,2019,2532,316.5,316.5,TRUE
+c15_leasing,Motability,May 2022,2019,2548,316.5,316.5,TRUE
+c15_leasing,Motability,Sep 2026,2019,2376,316.5,316.5,TRUE
+c15_leasing,Motability,Apr 2023,2020,2735,1162.2,1162.2,TRUE
+c15_leasing,Motability,Apr 2024,2020,2523,1162.2,1162.2,TRUE
+c15_leasing,Motability,Apr 2025,2020,2539,1162.2,1162.2,TRUE
+c15_leasing,Motability,May 2022,2020,2610,1162.2,1162.2,TRUE
+c15_leasing,Motability,Sep 2026,2020,2492,1162.2,1162.2,TRUE
+c15_leasing,Motability,Apr 2023,2021,3039,990.4,990.4,TRUE
+c15_leasing,Motability,Apr 2024,2021,2781,990.4,990.4,TRUE
+c15_leasing,Motability,Apr 2025,2021,2764,990.4,990.4,TRUE
+c15_leasing,Motability,Sep 2026,2021,2827,990.4,990.4,TRUE
+c15_leasing,Motability,Apr 2024,2022,3392,961.8,961.8,TRUE
+c15_leasing,Motability,Apr 2025,2022,2919,961.8,961.8,TRUE
+c15_leasing,Motability,Sep 2026,2022,3429,961.8,961.8,TRUE
+c15_leasing,Motability,Apr 2025,2023,3246,889.7,889.7,TRUE
+c15_leasing,Motability,Sep 2026,2023,3759,889.7,889.7,TRUE
+c15_leasing,Motability,Sep 2026,2024,3951,1448.9,1448.9,TRUE
+c18_luton,Airlines,Apr 2023,1998,150,,,
+c18_luton,Airlines,Apr 2024,1998,150,,,
+c18_luton,Airlines,Apr 2025,1998,150,,,
+c18_luton,Airlines,Dec 2018,1998,198,,,
+c18_luton,Airlines,Dec 2019,1998,138,,,
+c18_luton,Airlines,May 2021,1998,145,,,
+c18_luton,Airlines,May 2022,1998,171,,,
+c18_luton,Airlines,Sep 2026,1998,148,,,
+c18_luton,Airlines,Apr 2023,1999,237,,,
+c18_luton,Airlines,Apr 2024,1999,237,,,
+c18_luton,Airlines,Apr 2025,1999,237,,,
+c18_luton,Airlines,Dec 2018,1999,288,,,
+c18_luton,Airlines,Dec 2019,1999,210,,,
+c18_luton,Airlines,May 2021,1999,226,,,
+c18_luton,Airlines,May 2022,1999,270,,,
+c18_luton,Airlines,Sep 2026,1999,236,,,
+c18_luton,Airlines,Apr 2023,2000,329,,,
+c18_luton,Airlines,Apr 2024,2000,327,,,
+c18_luton,Airlines,Apr 2025,2000,327,,,
+c18_luton,Airlines,Dec 2018,2000,407,,,
+c18_luton,Airlines,Dec 2019,2000,262,,,
+c18_luton,Airlines,May 2021,2000,291,,,
+c18_luton,Airlines,May 2022,2000,350,,,
+c18_luton,Airlines,Sep 2026,2000,326,,,
+c18_luton,Airlines,Apr 2023,2001,352,,,
+c18_luton,Airlines,Apr 2024,2001,350,,,
+c18_luton,Airlines,Apr 2025,2001,350,,,
+c18_luton,Airlines,Dec 2018,2001,435,,,
+c18_luton,Airlines,Dec 2019,2001,275,,,
+c18_luton,Airlines,May 2021,2001,308,,,
+c18_luton,Airlines,May 2022,2001,379,,,
+c18_luton,Airlines,Sep 2026,2001,349,,,
+c18_luton,Airlines,Apr 2023,2002,357,,,
+c18_luton,Airlines,Apr 2024,2002,356,,,
+c18_luton,Airlines,Apr 2025,2002,356,,,
+c18_luton,Airlines,Dec 2018,2002,430,,,
+c18_luton,Airlines,Dec 2019,2002,290,,,
+c18_luton,Airlines,May 2021,2002,313,,,
+c18_luton,Airlines,May 2022,2002,378,,,
+c18_luton,Airlines,Sep 2026,2002,355,,,
+c18_luton,Airlines,Apr 2023,2003,382,,,
+c18_luton,Airlines,Apr 2024,2003,381,,,
+c18_luton,Airlines,Apr 2025,2003,381,,,
+c18_luton,Airlines,Dec 2018,2003,473,,,
+c18_luton,Airlines,Dec 2019,2003,313,,,
+c18_luton,Airlines,May 2021,2003,336,,,
+c18_luton,Airlines,May 2022,2003,400,,,
+c18_luton,Airlines,Sep 2026,2003,379,,,
+c18_luton,Airlines,Apr 2023,2004,331,,,
+c18_luton,Airlines,Apr 2024,2004,329,,,
+c18_luton,Airlines,Apr 2025,2004,329,,,
+c18_luton,Airlines,Dec 2018,2004,429,,,
+c18_luton,Airlines,Dec 2019,2004,284,,,
+c18_luton,Airlines,May 2021,2004,298,,,
+c18_luton,Airlines,May 2022,2004,356,,,
+c18_luton,Airlines,Sep 2026,2004,328,,,
+c18_luton,Airlines,Apr 2023,2005,311,,,
+c18_luton,Airlines,Apr 2024,2005,309,,,
+c18_luton,Airlines,Apr 2025,2005,309,,,
+c18_luton,Airlines,Dec 2018,2005,425,,,
+c18_luton,Airlines,Dec 2019,2005,285,,,
+c18_luton,Airlines,May 2021,2005,285,,,
+c18_luton,Airlines,May 2022,2005,340,,,
+c18_luton,Airlines,Sep 2026,2005,307,,,
+c18_luton,Airlines,Apr 2023,2006,299,,,
+c18_luton,Airlines,Apr 2024,2006,297,,,
+c18_luton,Airlines,Apr 2025,2006,297,,,
+c18_luton,Airlines,Dec 2018,2006,450,,,
+c18_luton,Airlines,Dec 2019,2006,326,,,
+c18_luton,Airlines,May 2021,2006,327,,,
+c18_luton,Airlines,May 2022,2006,344,,,
+c18_luton,Airlines,Sep 2026,2006,296,,,
+c18_luton,Airlines,Apr 2023,2007,305,,,
+c18_luton,Airlines,Apr 2024,2007,302,,,
+c18_luton,Airlines,Apr 2025,2007,302,,,
+c18_luton,Airlines,Dec 2018,2007,490,,,
+c18_luton,Airlines,Dec 2019,2007,324,,,
+c18_luton,Airlines,May 2021,2007,325,,,
+c18_luton,Airlines,May 2022,2007,335,,,
+c18_luton,Airlines,Sep 2026,2007,302,,,
+c18_luton,Airlines,Apr 2023,2008,301,,,
+c18_luton,Airlines,Apr 2024,2008,298,,,
+c18_luton,Airlines,Apr 2025,2008,298,,,
+c18_luton,Airlines,Dec 2018,2008,487,,,
+c18_luton,Airlines,Dec 2019,2008,314,,,
+c18_luton,Airlines,May 2021,2008,317,,,
+c18_luton,Airlines,May 2022,2008,320,,,
+c18_luton,Airlines,Sep 2026,2008,297,,,
+c18_luton,Airlines,Apr 2023,2009,220,,,
+c18_luton,Airlines,Apr 2024,2009,217,,,
+c18_luton,Airlines,Apr 2025,2009,217,,,
+c18_luton,Airlines,Dec 2018,2009,456,,,
+c18_luton,Airlines,Dec 2019,2009,236,,,
+c18_luton,Airlines,May 2021,2009,244,,,
+c18_luton,Airlines,May 2022,2009,243,,,
+c18_luton,Airlines,Sep 2026,2009,218,,,
+c18_luton,Airlines,Apr 2023,2010,214,,,
+c18_luton,Airlines,Apr 2024,2010,210,,,
+c18_luton,Airlines,Apr 2025,2010,210,,,
+c18_luton,Airlines,Dec 2018,2010,363,,,
+c18_luton,Airlines,Dec 2019,2010,227,,,
+c18_luton,Airlines,May 2021,2010,239,,,
+c18_luton,Airlines,May 2022,2010,237,,,
+c18_luton,Airlines,Sep 2026,2010,210,,,
+c18_luton,Airlines,Apr 2023,2011,165,,,
+c18_luton,Airlines,Apr 2024,2011,163,,,
+c18_luton,Airlines,Apr 2025,2011,163,,,
+c18_luton,Airlines,Dec 2018,2011,299,,,
+c18_luton,Airlines,Dec 2019,2011,182,,,
+c18_luton,Airlines,May 2021,2011,191,,,
+c18_luton,Airlines,May 2022,2011,191,,,
+c18_luton,Airlines,Sep 2026,2011,163,,,
+c18_luton,Airlines,Apr 2023,2012,183,,,
+c18_luton,Airlines,Apr 2024,2012,181,,,
+c18_luton,Airlines,Apr 2025,2012,181,,,
+c18_luton,Airlines,Dec 2018,2012,322,,,
+c18_luton,Airlines,Dec 2019,2012,189,,,
+c18_luton,Airlines,May 2021,2012,196,,,
+c18_luton,Airlines,May 2022,2012,196,,,
+c18_luton,Airlines,Sep 2026,2012,181,,,
+c18_luton,Airlines,Apr 2023,2013,245,,,
+c18_luton,Airlines,Apr 2024,2013,242,,,
+c18_luton,Airlines,Apr 2025,2013,242,,,
+c18_luton,Airlines,Dec 2018,2013,422,,,
+c18_luton,Airlines,Dec 2019,2013,253,,,
+c18_luton,Airlines,May 2021,2013,253,,,
+c18_luton,Airlines,May 2022,2013,252,,,
+c18_luton,Airlines,Sep 2026,2013,238,,,
+c18_luton,Airlines,Apr 2023,2014,289,,,
+c18_luton,Airlines,Apr 2024,2014,286,,,
+c18_luton,Airlines,Apr 2025,2014,286,,,
+c18_luton,Airlines,Dec 2018,2014,496,,,
+c18_luton,Airlines,Dec 2019,2014,293,,,
+c18_luton,Airlines,May 2021,2014,290,,,
+c18_luton,Airlines,May 2022,2014,288,,,
+c18_luton,Airlines,Sep 2026,2014,289,,,
+c18_luton,Airlines,Apr 2023,2015,332,,,
+c18_luton,Airlines,Apr 2024,2015,328,,,
+c18_luton,Airlines,Apr 2025,2015,328,,,
+c18_luton,Airlines,Dec 2018,2015,560,,,
+c18_luton,Airlines,Dec 2019,2015,344,,,
+c18_luton,Airlines,May 2021,2015,341,,,
+c18_luton,Airlines,May 2022,2015,342,,,
+c18_luton,Airlines,Sep 2026,2015,331,,,
+c18_luton,Airlines,Apr 2023,2016,361,,,
+c18_luton,Airlines,Apr 2024,2016,357,,,
+c18_luton,Airlines,Apr 2025,2016,357,,,
+c18_luton,Airlines,Dec 2018,2016,582,,,
+c18_luton,Airlines,Dec 2019,2016,392,,,
+c18_luton,Airlines,May 2021,2016,389,,,
+c18_luton,Airlines,May 2022,2016,388,,,
+c18_luton,Airlines,Sep 2026,2016,357,,,
+c18_luton,Airlines,Apr 2023,2017,398,0,0,FALSE
+c18_luton,Airlines,Apr 2024,2017,394,0,0,FALSE
+c18_luton,Airlines,Apr 2025,2017,394,0,0,FALSE
+c18_luton,Airlines,Dec 2018,2017,555,0,0,FALSE
+c18_luton,Airlines,Dec 2019,2017,400,0,0,FALSE
+c18_luton,Airlines,May 2021,2017,435,0,0,FALSE
+c18_luton,Airlines,May 2022,2017,425,0,0,FALSE
+c18_luton,Airlines,Sep 2026,2017,395,0,0,FALSE
+c18_luton,Airlines,Apr 2023,2018,418,2039.8,2039.8,TRUE
+c18_luton,Airlines,Apr 2024,2018,407,2039.8,2039.8,TRUE
+c18_luton,Airlines,Apr 2025,2018,407,2039.8,2039.8,TRUE
+c18_luton,Airlines,Dec 2019,2018,453,2039.8,2039.8,TRUE
+c18_luton,Airlines,May 2021,2018,481,2039.8,2039.8,TRUE
+c18_luton,Airlines,May 2022,2018,448,2039.8,2039.8,TRUE
+c18_luton,Airlines,Sep 2026,2018,407,2039.8,2039.8,TRUE
+c18_luton,Airlines,Apr 2023,2019,494,2028.3,2028.3,TRUE
+c18_luton,Airlines,Apr 2024,2019,492,2028.3,2028.3,TRUE
+c18_luton,Airlines,Apr 2025,2019,492,2028.3,2028.3,TRUE
+c18_luton,Airlines,May 2021,2019,512,2028.3,2028.3,TRUE
+c18_luton,Airlines,May 2022,2019,523,2028.3,2028.3,TRUE
+c18_luton,Airlines,Sep 2026,2019,488,2028.3,2028.3,TRUE
+c18_luton,Airlines,Apr 2023,2020,204,690.3,690.3,TRUE
+c18_luton,Airlines,Apr 2024,2020,596,690.3,690.3,TRUE
+c18_luton,Airlines,Apr 2025,2020,594,690.3,690.3,TRUE
+c18_luton,Airlines,May 2022,2020,183,690.3,690.3,TRUE
+c18_luton,Airlines,Sep 2026,2020,595,690.3,690.3,TRUE
+c18_luton,Airlines,Apr 2023,2021,-164,235.1,235.1,TRUE
+c18_luton,Airlines,Apr 2024,2021,592,235.1,235.1,TRUE
+c18_luton,Airlines,Apr 2025,2021,644,235.1,235.1,TRUE
+c18_luton,Airlines,Sep 2026,2021,612,235.1,235.1,TRUE
+c18_luton,Airlines,Apr 2024,2022,1042,1927,1927,TRUE
+c18_luton,Airlines,Apr 2025,2022,663,1927,1927,TRUE
+c18_luton,Airlines,Sep 2026,2022,546,1927,1927,TRUE
+c18_luton,Airlines,Apr 2025,2023,610,,,
+c18_luton,Airlines,Sep 2026,2023,494,,,
+c18_luton,Airlines,Sep 2026,2024,576,,,
+c18_luton,Tour operators,Apr 2023,1998,192,,,
+c18_luton,Tour operators,Apr 2024,1998,192,,,
+c18_luton,Tour operators,Apr 2025,1998,192,,,
+c18_luton,Tour operators,Dec 2018,1998,145,,,
+c18_luton,Tour operators,Dec 2019,1998,194,,,
+c18_luton,Tour operators,May 2021,1998,195,,,
+c18_luton,Tour operators,May 2022,1998,193,,,
+c18_luton,Tour operators,Sep 2026,1998,191,,,
+c18_luton,Tour operators,Apr 2023,1999,169,,,
+c18_luton,Tour operators,Apr 2024,1999,169,,,
+c18_luton,Tour operators,Apr 2025,1999,169,,,
+c18_luton,Tour operators,Dec 2018,1999,141,,,
+c18_luton,Tour operators,Dec 2019,1999,172,,,
+c18_luton,Tour operators,May 2021,1999,173,,,
+c18_luton,Tour operators,May 2022,1999,170,,,
+c18_luton,Tour operators,Sep 2026,1999,168,,,
+c18_luton,Tour operators,Apr 2023,2000,168,,,
+c18_luton,Tour operators,Apr 2024,2000,168,,,
+c18_luton,Tour operators,Apr 2025,2000,168,,,
+c18_luton,Tour operators,Dec 2018,2000,137,,,
+c18_luton,Tour operators,Dec 2019,2000,170,,,
+c18_luton,Tour operators,May 2021,2000,171,,,
+c18_luton,Tour operators,May 2022,2000,168,,,
+c18_luton,Tour operators,Sep 2026,2000,166,,,
+c18_luton,Tour operators,Apr 2023,2001,195,,,
+c18_luton,Tour operators,Apr 2024,2001,194,,,
+c18_luton,Tour operators,Apr 2025,2001,194,,,
+c18_luton,Tour operators,Dec 2018,2001,164,,,
+c18_luton,Tour operators,Dec 2019,2001,197,,,
+c18_luton,Tour operators,May 2021,2001,198,,,
+c18_luton,Tour operators,May 2022,2001,195,,,
+c18_luton,Tour operators,Sep 2026,2001,191,,,
+c18_luton,Tour operators,Apr 2023,2002,207,,,
+c18_luton,Tour operators,Apr 2024,2002,207,,,
+c18_luton,Tour operators,Apr 2025,2002,207,,,
+c18_luton,Tour operators,Dec 2018,2002,178,,,
+c18_luton,Tour operators,Dec 2019,2002,211,,,
+c18_luton,Tour operators,May 2021,2002,212,,,
+c18_luton,Tour operators,May 2022,2002,209,,,
+c18_luton,Tour operators,Sep 2026,2002,203,,,
+c18_luton,Tour operators,Apr 2023,2003,213,,,
+c18_luton,Tour operators,Apr 2024,2003,213,,,
+c18_luton,Tour operators,Apr 2025,2003,213,,,
+c18_luton,Tour operators,Dec 2018,2003,182,,,
+c18_luton,Tour operators,Dec 2019,2003,217,,,
+c18_luton,Tour operators,May 2021,2003,218,,,
+c18_luton,Tour operators,May 2022,2003,215,,,
+c18_luton,Tour operators,Sep 2026,2003,210,,,
+c18_luton,Tour operators,Apr 2023,2004,234,,,
+c18_luton,Tour operators,Apr 2024,2004,233,,,
+c18_luton,Tour operators,Apr 2025,2004,233,,,
+c18_luton,Tour operators,Dec 2018,2004,189,,,
+c18_luton,Tour operators,Dec 2019,2004,237,,,
+c18_luton,Tour operators,May 2021,2004,238,,,
+c18_luton,Tour operators,May 2022,2004,235,,,
+c18_luton,Tour operators,Sep 2026,2004,229,,,
+c18_luton,Tour operators,Apr 2023,2005,257,,,
+c18_luton,Tour operators,Apr 2024,2005,256,,,
+c18_luton,Tour operators,Apr 2025,2005,256,,,
+c18_luton,Tour operators,Dec 2018,2005,230,,,
+c18_luton,Tour operators,Dec 2019,2005,259,,,
+c18_luton,Tour operators,May 2021,2005,261,,,
+c18_luton,Tour operators,May 2022,2005,258,,,
+c18_luton,Tour operators,Sep 2026,2005,252,,,
+c18_luton,Tour operators,Apr 2023,2006,262,,,
+c18_luton,Tour operators,Apr 2024,2006,260,,,
+c18_luton,Tour operators,Apr 2025,2006,260,,,
+c18_luton,Tour operators,Dec 2018,2006,248,,,
+c18_luton,Tour operators,Dec 2019,2006,267,,,
+c18_luton,Tour operators,May 2021,2006,269,,,
+c18_luton,Tour operators,May 2022,2006,266,,,
+c18_luton,Tour operators,Sep 2026,2006,255,,,
+c18_luton,Tour operators,Apr 2023,2007,311,,,
+c18_luton,Tour operators,Apr 2024,2007,308,,,
+c18_luton,Tour operators,Apr 2025,2007,308,,,
+c18_luton,Tour operators,Dec 2018,2007,268,,,
+c18_luton,Tour operators,Dec 2019,2007,315,,,
+c18_luton,Tour operators,May 2021,2007,316,,,
+c18_luton,Tour operators,May 2022,2007,313,,,
+c18_luton,Tour operators,Sep 2026,2007,303,,,
+c18_luton,Tour operators,Apr 2023,2008,357,,,
+c18_luton,Tour operators,Apr 2024,2008,355,,,
+c18_luton,Tour operators,Apr 2025,2008,355,,,
+c18_luton,Tour operators,Dec 2018,2008,322,,,
+c18_luton,Tour operators,Dec 2019,2008,360,,,
+c18_luton,Tour operators,May 2021,2008,361,,,
+c18_luton,Tour operators,May 2022,2008,357,,,
+c18_luton,Tour operators,Sep 2026,2008,349,,,
+c18_luton,Tour operators,Apr 2023,2009,365,,,
+c18_luton,Tour operators,Apr 2024,2009,362,,,
+c18_luton,Tour operators,Apr 2025,2009,362,,,
+c18_luton,Tour operators,Dec 2018,2009,328,,,
+c18_luton,Tour operators,Dec 2019,2009,369,,,
+c18_luton,Tour operators,May 2021,2009,372,,,
+c18_luton,Tour operators,May 2022,2009,369,,,
+c18_luton,Tour operators,Sep 2026,2009,357,,,
+c18_luton,Tour operators,Apr 2023,2010,357,,,
+c18_luton,Tour operators,Apr 2024,2010,352,,,
+c18_luton,Tour operators,Apr 2025,2010,352,,,
+c18_luton,Tour operators,Dec 2018,2010,296,,,
+c18_luton,Tour operators,Dec 2019,2010,356,,,
+c18_luton,Tour operators,May 2021,2010,361,,,
+c18_luton,Tour operators,May 2022,2010,358,,,
+c18_luton,Tour operators,Sep 2026,2010,348,,,
+c18_luton,Tour operators,Apr 2023,2011,361,,,
+c18_luton,Tour operators,Apr 2024,2011,357,,,
+c18_luton,Tour operators,Apr 2025,2011,357,,,
+c18_luton,Tour operators,Dec 2018,2011,304,,,
+c18_luton,Tour operators,Dec 2019,2011,364,,,
+c18_luton,Tour operators,May 2021,2011,365,,,
+c18_luton,Tour operators,May 2022,2011,362,,,
+c18_luton,Tour operators,Sep 2026,2011,354,,,
+c18_luton,Tour operators,Apr 2023,2012,369,,,
+c18_luton,Tour operators,Apr 2024,2012,366,,,
+c18_luton,Tour operators,Apr 2025,2012,366,,,
+c18_luton,Tour operators,Dec 2018,2012,288,,,
+c18_luton,Tour operators,Dec 2019,2012,363,,,
+c18_luton,Tour operators,May 2021,2012,365,,,
+c18_luton,Tour operators,May 2022,2012,361,,,
+c18_luton,Tour operators,Sep 2026,2012,373,,,
+c18_luton,Tour operators,Apr 2023,2013,397,,,
+c18_luton,Tour operators,Apr 2024,2013,394,,,
+c18_luton,Tour operators,Apr 2025,2013,394,,,
+c18_luton,Tour operators,Dec 2018,2013,322,,,
+c18_luton,Tour operators,Dec 2019,2013,398,,,
+c18_luton,Tour operators,May 2021,2013,402,,,
+c18_luton,Tour operators,May 2022,2013,398,,,
+c18_luton,Tour operators,Sep 2026,2013,399,,,
+c18_luton,Tour operators,Apr 2023,2014,433,,,
+c18_luton,Tour operators,Apr 2024,2014,430,,,
+c18_luton,Tour operators,Apr 2025,2014,430,,,
+c18_luton,Tour operators,Dec 2018,2014,349,,,
+c18_luton,Tour operators,Dec 2019,2014,433,,,
+c18_luton,Tour operators,May 2021,2014,432,,,
+c18_luton,Tour operators,May 2022,2014,432,,,
+c18_luton,Tour operators,Sep 2026,2014,434,,,
+c18_luton,Tour operators,Apr 2023,2015,468,,,
+c18_luton,Tour operators,Apr 2024,2015,463,,,
+c18_luton,Tour operators,Apr 2025,2015,463,,,
+c18_luton,Tour operators,Dec 2018,2015,387,,,
+c18_luton,Tour operators,Dec 2019,2015,473,,,
+c18_luton,Tour operators,May 2021,2015,471,,,
+c18_luton,Tour operators,May 2022,2015,471,,,
+c18_luton,Tour operators,Sep 2026,2015,468,,,
+c18_luton,Tour operators,Apr 2023,2016,462,,,
+c18_luton,Tour operators,Apr 2024,2016,457,,,
+c18_luton,Tour operators,Apr 2025,2016,457,,,
+c18_luton,Tour operators,Dec 2018,2016,360,,,
+c18_luton,Tour operators,Dec 2019,2016,446,,,
+c18_luton,Tour operators,May 2021,2016,447,,,
+c18_luton,Tour operators,May 2022,2016,443,,,
+c18_luton,Tour operators,Sep 2026,2016,461,,,
+c18_luton,Tour operators,Apr 2023,2017,500,,,
+c18_luton,Tour operators,Apr 2024,2017,495,,,
+c18_luton,Tour operators,Apr 2025,2017,495,,,
+c18_luton,Tour operators,Dec 2018,2017,408,,,
+c18_luton,Tour operators,Dec 2019,2017,515,,,
+c18_luton,Tour operators,May 2021,2017,514,,,
+c18_luton,Tour operators,May 2022,2017,504,,,
+c18_luton,Tour operators,Sep 2026,2017,498,,,
+c18_luton,Tour operators,Apr 2023,2018,557,,,
+c18_luton,Tour operators,Apr 2024,2018,555,,,
+c18_luton,Tour operators,Apr 2025,2018,555,,,
+c18_luton,Tour operators,Dec 2019,2018,618,,,
+c18_luton,Tour operators,May 2021,2018,634,,,
+c18_luton,Tour operators,May 2022,2018,614,,,
+c18_luton,Tour operators,Sep 2026,2018,558,,,
+c18_luton,Tour operators,Apr 2023,2019,630,,,
+c18_luton,Tour operators,Apr 2024,2019,638,,,
+c18_luton,Tour operators,Apr 2025,2019,638,,,
+c18_luton,Tour operators,May 2021,2019,622,,,
+c18_luton,Tour operators,May 2022,2019,611,,,
+c18_luton,Tour operators,Sep 2026,2019,645,,,
+c18_luton,Tour operators,Apr 2023,2020,594,-414.1,-414.1,TRUE
+c18_luton,Tour operators,Apr 2024,2020,590,-414.1,-414.1,TRUE
+c18_luton,Tour operators,Apr 2025,2020,617,-414.1,-414.1,TRUE
+c18_luton,Tour operators,May 2022,2020,484,-414.1,-414.1,TRUE
+c18_luton,Tour operators,Sep 2026,2020,621,-414.1,-414.1,TRUE
+c18_luton,Tour operators,Apr 2023,2021,722,-234.7,-234.7,TRUE
+c18_luton,Tour operators,Apr 2024,2021,667,-234.7,-234.7,TRUE
+c18_luton,Tour operators,Apr 2025,2021,662,-234.7,-234.7,TRUE
+c18_luton,Tour operators,Sep 2026,2021,638,-234.7,-234.7,TRUE
+c18_luton,Tour operators,Apr 2024,2022,844,76.3,76.3,TRUE
+c18_luton,Tour operators,Apr 2025,2022,894,76.3,76.3,TRUE
+c18_luton,Tour operators,Sep 2026,2022,1038,76.3,76.3,TRUE
+c18_luton,Tour operators,Apr 2025,2023,935,174,174,TRUE
+c18_luton,Tour operators,Sep 2026,2023,1051,174,174,TRUE
+c18_luton,Tour operators,Sep 2026,2024,1179,325,325,TRUE
+c23_lambeth,Shell trading,Apr 2023,1998,613,,,
+c23_lambeth,Shell trading,Apr 2024,1998,614,,,
+c23_lambeth,Shell trading,Apr 2025,1998,614,,,
+c23_lambeth,Shell trading,Dec 2018,1998,376,,,
+c23_lambeth,Shell trading,Dec 2019,1998,520,,,
+c23_lambeth,Shell trading,May 2021,1998,559,,,
+c23_lambeth,Shell trading,May 2022,1998,558,,,
+c23_lambeth,Shell trading,Sep 2026,1998,637,,,
+c23_lambeth,Shell trading,Apr 2023,1999,590,,,
+c23_lambeth,Shell trading,Apr 2024,1999,588,,,
+c23_lambeth,Shell trading,Apr 2025,1999,588,,,
+c23_lambeth,Shell trading,Dec 2018,1999,365,,,
+c23_lambeth,Shell trading,Dec 2019,1999,500,,,
+c23_lambeth,Shell trading,May 2021,1999,538,,,
+c23_lambeth,Shell trading,May 2022,1999,538,,,
+c23_lambeth,Shell trading,Sep 2026,1999,608,,,
+c23_lambeth,Shell trading,Apr 2023,2000,621,,,
+c23_lambeth,Shell trading,Apr 2024,2000,623,,,
+c23_lambeth,Shell trading,Apr 2025,2000,623,,,
+c23_lambeth,Shell trading,Dec 2018,2000,389,,,
+c23_lambeth,Shell trading,Dec 2019,2000,527,,,
+c23_lambeth,Shell trading,May 2021,2000,567,,,
+c23_lambeth,Shell trading,May 2022,2000,566,,,
+c23_lambeth,Shell trading,Sep 2026,2000,644,,,
+c23_lambeth,Shell trading,Apr 2023,2001,653,,,
+c23_lambeth,Shell trading,Apr 2024,2001,657,,,
+c23_lambeth,Shell trading,Apr 2025,2001,657,,,
+c23_lambeth,Shell trading,Dec 2018,2001,426,,,
+c23_lambeth,Shell trading,Dec 2019,2001,555,,,
+c23_lambeth,Shell trading,May 2021,2001,596,,,
+c23_lambeth,Shell trading,May 2022,2001,596,,,
+c23_lambeth,Shell trading,Sep 2026,2001,680,,,
+c23_lambeth,Shell trading,Apr 2023,2002,607,,,
+c23_lambeth,Shell trading,Apr 2024,2002,609,,,
+c23_lambeth,Shell trading,Apr 2025,2002,609,,,
+c23_lambeth,Shell trading,Dec 2018,2002,393,,,
+c23_lambeth,Shell trading,Dec 2019,2002,514,,,
+c23_lambeth,Shell trading,May 2021,2002,555,,,
+c23_lambeth,Shell trading,May 2022,2002,556,,,
+c23_lambeth,Shell trading,Sep 2026,2002,637,,,
+c23_lambeth,Shell trading,Apr 2023,2003,570,,,
+c23_lambeth,Shell trading,Apr 2024,2003,569,,,
+c23_lambeth,Shell trading,Apr 2025,2003,569,,,
+c23_lambeth,Shell trading,Dec 2018,2003,374,,,
+c23_lambeth,Shell trading,Dec 2019,2003,480,,,
+c23_lambeth,Shell trading,May 2021,2003,515,,,
+c23_lambeth,Shell trading,May 2022,2003,520,,,
+c23_lambeth,Shell trading,Sep 2026,2003,591,,,
+c23_lambeth,Shell trading,Apr 2023,2004,646,,,
+c23_lambeth,Shell trading,Apr 2024,2004,646,,,
+c23_lambeth,Shell trading,Apr 2025,2004,646,,,
+c23_lambeth,Shell trading,Dec 2018,2004,417,,,
+c23_lambeth,Shell trading,Dec 2019,2004,549,,,
+c23_lambeth,Shell trading,May 2021,2004,590,,,
+c23_lambeth,Shell trading,May 2022,2004,590,,,
+c23_lambeth,Shell trading,Sep 2026,2004,675,,,
+c23_lambeth,Shell trading,Apr 2023,2005,771,,,
+c23_lambeth,Shell trading,Apr 2024,2005,771,,,
+c23_lambeth,Shell trading,Apr 2025,2005,771,,,
+c23_lambeth,Shell trading,Dec 2018,2005,467,,,
+c23_lambeth,Shell trading,Dec 2019,2005,649,,,
+c23_lambeth,Shell trading,May 2021,2005,700,,,
+c23_lambeth,Shell trading,May 2022,2005,703,,,
+c23_lambeth,Shell trading,Sep 2026,2005,804,,,
+c23_lambeth,Shell trading,Apr 2023,2006,780,,,
+c23_lambeth,Shell trading,Apr 2024,2006,782,,,
+c23_lambeth,Shell trading,Apr 2025,2006,782,,,
+c23_lambeth,Shell trading,Dec 2018,2006,458,,,
+c23_lambeth,Shell trading,Dec 2019,2006,671,,,
+c23_lambeth,Shell trading,May 2021,2006,721,,,
+c23_lambeth,Shell trading,May 2022,2006,723,,,
+c23_lambeth,Shell trading,Sep 2026,2006,819,,,
+c23_lambeth,Shell trading,Apr 2023,2007,910,,,
+c23_lambeth,Shell trading,Apr 2024,2007,908,,,
+c23_lambeth,Shell trading,Apr 2025,2007,908,,,
+c23_lambeth,Shell trading,Dec 2018,2007,503,,,
+c23_lambeth,Shell trading,Dec 2019,2007,770,,,
+c23_lambeth,Shell trading,May 2021,2007,833,,,
+c23_lambeth,Shell trading,May 2022,2007,832,,,
+c23_lambeth,Shell trading,Sep 2026,2007,978,,,
+c23_lambeth,Shell trading,Apr 2023,2008,926,,,
+c23_lambeth,Shell trading,Apr 2024,2008,916,,,
+c23_lambeth,Shell trading,Apr 2025,2008,916,,,
+c23_lambeth,Shell trading,Dec 2018,2008,499,,,
+c23_lambeth,Shell trading,Dec 2019,2008,773,,,
+c23_lambeth,Shell trading,May 2021,2008,838,,,
+c23_lambeth,Shell trading,May 2022,2008,843,,,
+c23_lambeth,Shell trading,Sep 2026,2008,986,,,
+c23_lambeth,Shell trading,Apr 2023,2009,1157,,,
+c23_lambeth,Shell trading,Apr 2024,2009,1146,,,
+c23_lambeth,Shell trading,Apr 2025,2009,1146,,,
+c23_lambeth,Shell trading,Dec 2018,2009,579,,,
+c23_lambeth,Shell trading,Dec 2019,2009,992,,,
+c23_lambeth,Shell trading,May 2021,2009,1058,,,
+c23_lambeth,Shell trading,May 2022,2009,1068,,,
+c23_lambeth,Shell trading,Sep 2026,2009,1211,,,
+c23_lambeth,Shell trading,Apr 2023,2010,1392,,,
+c23_lambeth,Shell trading,Apr 2024,2010,1381,,,
+c23_lambeth,Shell trading,Apr 2025,2010,1381,,,
+c23_lambeth,Shell trading,Dec 2018,2010,651,,,
+c23_lambeth,Shell trading,Dec 2019,2010,1179,,,
+c23_lambeth,Shell trading,May 2021,2010,1274,,,
+c23_lambeth,Shell trading,May 2022,2010,1275,,,
+c23_lambeth,Shell trading,Sep 2026,2010,1452,,,
+c23_lambeth,Shell trading,Apr 2023,2011,1525,204.1,204.1,FALSE
+c23_lambeth,Shell trading,Apr 2024,2011,1516,204.1,204.1,FALSE
+c23_lambeth,Shell trading,Apr 2025,2011,1516,204.1,204.1,FALSE
+c23_lambeth,Shell trading,Dec 2018,2011,743,204.1,204.1,FALSE
+c23_lambeth,Shell trading,Dec 2019,2011,1306,204.1,204.1,FALSE
+c23_lambeth,Shell trading,May 2021,2011,1394,204.1,204.1,FALSE
+c23_lambeth,Shell trading,May 2022,2011,1395,204.1,204.1,FALSE
+c23_lambeth,Shell trading,Sep 2026,2011,1570,204.1,204.1,FALSE
+c23_lambeth,Shell trading,Apr 2023,2012,1511,300.1,300.1,TRUE
+c23_lambeth,Shell trading,Apr 2024,2012,1510,300.1,300.1,TRUE
+c23_lambeth,Shell trading,Apr 2025,2012,1510,300.1,300.1,TRUE
+c23_lambeth,Shell trading,Dec 2018,2012,887,300.1,300.1,TRUE
+c23_lambeth,Shell trading,Dec 2019,2012,1530,300.1,300.1,TRUE
+c23_lambeth,Shell trading,May 2021,2012,1529,300.1,300.1,TRUE
+c23_lambeth,Shell trading,May 2022,2012,1533,300.1,300.1,TRUE
+c23_lambeth,Shell trading,Sep 2026,2012,1562,300.1,300.1,TRUE
+c23_lambeth,Shell trading,Apr 2023,2013,1446,213.7,213.7,TRUE
+c23_lambeth,Shell trading,Apr 2024,2013,1433,213.7,213.7,TRUE
+c23_lambeth,Shell trading,Apr 2025,2013,1433,213.7,213.7,TRUE
+c23_lambeth,Shell trading,Dec 2018,2013,1126,213.7,213.7,TRUE
+c23_lambeth,Shell trading,Dec 2019,2013,1617,213.7,213.7,TRUE
+c23_lambeth,Shell trading,May 2021,2013,1607,213.7,213.7,TRUE
+c23_lambeth,Shell trading,May 2022,2013,1611,213.7,213.7,TRUE
+c23_lambeth,Shell trading,Sep 2026,2013,1478,213.7,213.7,TRUE
+c23_lambeth,Shell trading,Apr 2023,2014,1750,338.7,338.7,TRUE
+c23_lambeth,Shell trading,Apr 2024,2014,1749,338.7,338.7,TRUE
+c23_lambeth,Shell trading,Apr 2025,2014,1748,338.7,338.7,TRUE
+c23_lambeth,Shell trading,Dec 2018,2014,1429,338.7,338.7,TRUE
+c23_lambeth,Shell trading,Dec 2019,2014,2044,338.7,338.7,TRUE
+c23_lambeth,Shell trading,May 2021,2014,1919,338.7,338.7,TRUE
+c23_lambeth,Shell trading,May 2022,2014,1928,338.7,338.7,TRUE
+c23_lambeth,Shell trading,Sep 2026,2014,1811,338.7,338.7,TRUE
+c23_lambeth,Shell trading,Apr 2023,2015,1592,187.9,187.9,TRUE
+c23_lambeth,Shell trading,Apr 2024,2015,1556,187.9,187.9,TRUE
+c23_lambeth,Shell trading,Apr 2025,2015,1555,187.9,187.9,TRUE
+c23_lambeth,Shell trading,Dec 2018,2015,1191,187.9,187.9,TRUE
+c23_lambeth,Shell trading,Dec 2019,2015,1606,187.9,187.9,TRUE
+c23_lambeth,Shell trading,May 2021,2015,1599,187.9,187.9,TRUE
+c23_lambeth,Shell trading,May 2022,2015,1600,187.9,187.9,TRUE
+c23_lambeth,Shell trading,Sep 2026,2015,1630,187.9,187.9,TRUE
+c23_lambeth,Shell trading,Apr 2023,2016,1735,392.1,392.1,TRUE
+c23_lambeth,Shell trading,Apr 2024,2016,1673,392.1,392.1,TRUE
+c23_lambeth,Shell trading,Apr 2025,2016,1673,392.1,392.1,TRUE
+c23_lambeth,Shell trading,Dec 2018,2016,1259,392.1,392.1,TRUE
+c23_lambeth,Shell trading,Dec 2019,2016,1791,392.1,392.1,TRUE
+c23_lambeth,Shell trading,May 2021,2016,1753,392.1,392.1,TRUE
+c23_lambeth,Shell trading,May 2022,2016,1758,392.1,392.1,TRUE
+c23_lambeth,Shell trading,Sep 2026,2016,1758,392.1,392.1,TRUE
+c23_lambeth,Shell trading,Apr 2023,2017,1931,342.1,342.1,TRUE
+c23_lambeth,Shell trading,Apr 2024,2017,1880,342.1,342.1,TRUE
+c23_lambeth,Shell trading,Apr 2025,2017,1880,342.1,342.1,TRUE
+c23_lambeth,Shell trading,Dec 2018,2017,1513,342.1,342.1,TRUE
+c23_lambeth,Shell trading,Dec 2019,2017,2006,342.1,342.1,TRUE
+c23_lambeth,Shell trading,May 2021,2017,1947,342.1,342.1,TRUE
+c23_lambeth,Shell trading,May 2022,2017,1952,342.1,342.1,TRUE
+c23_lambeth,Shell trading,Sep 2026,2017,1965,342.1,342.1,TRUE
+c23_lambeth,Shell trading,Apr 2023,2018,2008,155.2,155.2,TRUE
+c23_lambeth,Shell trading,Apr 2024,2018,1943,155.2,155.2,TRUE
+c23_lambeth,Shell trading,Apr 2025,2018,1943,155.2,155.2,TRUE
+c23_lambeth,Shell trading,Dec 2019,2018,1622,155.2,155.2,TRUE
+c23_lambeth,Shell trading,May 2021,2018,1799,155.2,155.2,TRUE
+c23_lambeth,Shell trading,May 2022,2018,1895,155.2,155.2,TRUE
+c23_lambeth,Shell trading,Sep 2026,2018,2018,155.2,155.2,TRUE
+c23_lambeth,Shell trading,Apr 2023,2019,2030,633.5,633.5,TRUE
+c23_lambeth,Shell trading,Apr 2024,2019,1969,633.5,633.5,TRUE
+c23_lambeth,Shell trading,Apr 2025,2019,1969,633.5,633.5,TRUE
+c23_lambeth,Shell trading,May 2021,2019,1795,633.5,633.5,TRUE
+c23_lambeth,Shell trading,May 2022,2019,1929,633.5,633.5,TRUE
+c23_lambeth,Shell trading,Sep 2026,2019,2032,633.5,633.5,TRUE
+c23_lambeth,Shell trading,Apr 2023,2020,1445,799.3,799.3,FALSE
+c23_lambeth,Shell trading,Apr 2024,2020,1056,799.3,799.3,FALSE
+c23_lambeth,Shell trading,Apr 2025,2020,1055,799.3,799.3,FALSE
+c23_lambeth,Shell trading,May 2022,2020,1509,799.3,799.3,FALSE
+c23_lambeth,Shell trading,Sep 2026,2020,1088,799.3,799.3,FALSE
+c23_lambeth,Shell trading,Apr 2023,2021,1672,644.9,644.9,TRUE
+c23_lambeth,Shell trading,Apr 2024,2021,1379,644.9,644.9,TRUE
+c23_lambeth,Shell trading,Apr 2025,2021,1449,644.9,644.9,TRUE
+c23_lambeth,Shell trading,Sep 2026,2021,1490,644.9,644.9,TRUE
+c23_lambeth,Shell trading,Apr 2024,2022,1855,982.4,982.4,TRUE
+c23_lambeth,Shell trading,Apr 2025,2022,2366,982.4,982.4,TRUE
+c23_lambeth,Shell trading,Sep 2026,2022,3396,982.4,982.4,TRUE
+c23_lambeth,Shell trading,Apr 2025,2023,2317,1116.3,1116.3,TRUE
+c23_lambeth,Shell trading,Sep 2026,2023,2625,1116.3,1116.3,TRUE
+c23_lambeth,Shell trading,Sep 2026,2024,2229,736.1,736.1,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,1998,664,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,1998,666,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,1998,666,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,1998,569,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,1998,670,,,
+c24_milton_keynes,VW and Mercedes,May 2021,1998,668,,,
+c24_milton_keynes,VW and Mercedes,May 2022,1998,668,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,1998,729,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,1999,659,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,1999,659,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,1999,659,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,1999,610,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,1999,666,,,
+c24_milton_keynes,VW and Mercedes,May 2021,1999,665,,,
+c24_milton_keynes,VW and Mercedes,May 2022,1999,665,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,1999,718,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2000,817,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2000,815,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2000,815,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2000,671,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2000,829,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2000,825,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2000,824,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2000,894,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2001,1071,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2001,1069,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2001,1069,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2001,931,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2001,1076,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2001,1080,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2001,1080,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2001,1167,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2002,1225,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2002,1224,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2002,1224,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2002,1052,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2002,1237,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2002,1238,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2002,1238,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2002,1337,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2003,1355,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2003,1354,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2003,1354,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2003,1211,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2003,1368,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2003,1365,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2003,1367,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2003,1482,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2004,1168,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2004,1168,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2004,1168,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2004,1018,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2004,1177,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2004,1177,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2004,1177,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2004,1259,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2005,1164,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2005,1165,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2005,1165,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2005,1008,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2005,1179,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2005,1179,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2005,1181,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2005,1268,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2006,1301,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2006,1301,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2006,1301,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2006,1211,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2006,1373,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2006,1373,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2006,1375,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2006,1421,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2007,1439,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2007,1437,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2007,1437,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2007,1301,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2007,1485,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2007,1487,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2007,1491,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2007,1574,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2008,1595,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2008,1588,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2008,1588,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2008,1661,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2008,1609,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2008,1619,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2008,1627,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2008,1738,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2009,1290,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2009,1284,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2009,1284,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2009,1342,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2009,1436,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2009,1425,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2009,1429,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2009,1400,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2010,1429,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2010,1425,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2010,1425,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2010,1493,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2010,1498,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2010,1501,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2010,1503,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2010,1560,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2011,1486,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2011,1487,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2011,1487,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2011,1680,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2011,1583,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2011,1572,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2011,1575,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2011,1627,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2012,1480,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2012,1492,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2012,1492,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2012,1696,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2012,1559,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2012,1562,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2012,1566,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2012,1505,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2013,1427,,,
+c24_milton_keynes,VW and Mercedes,Apr 2024,2013,1417,,,
+c24_milton_keynes,VW and Mercedes,Apr 2025,2013,1417,,,
+c24_milton_keynes,VW and Mercedes,Dec 2018,2013,1697,,,
+c24_milton_keynes,VW and Mercedes,Dec 2019,2013,1543,,,
+c24_milton_keynes,VW and Mercedes,May 2021,2013,1507,,,
+c24_milton_keynes,VW and Mercedes,May 2022,2013,1532,,,
+c24_milton_keynes,VW and Mercedes,Sep 2026,2013,1427,,,
+c24_milton_keynes,VW and Mercedes,Apr 2023,2014,1740,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2014,1742,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2014,1742,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2018,2014,2091,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2019,2014,1909,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,May 2021,2014,1925,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2014,1929,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2014,1753,313.1,313.1,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2015,2141,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2015,2130,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2015,2130,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2018,2015,2484,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2019,2015,2208,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,May 2021,2015,2314,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2015,2322,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2015,2056,462.2,462.2,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2016,1771,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2016,1728,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2016,1728,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2018,2016,3059,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2019,2016,2111,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,May 2021,2016,2078,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2016,2080,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2016,1746,410.8,410.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2017,1983,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2017,2011,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2017,2011,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2018,2017,3659,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2019,2017,2507,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,May 2021,2017,2284,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2017,2262,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2017,2015,484.6,484.6,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2018,2022,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2018,2027,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2018,2027,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,Dec 2019,2018,2792,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,May 2021,2018,2399,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2018,2332,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2018,2039,443.8,443.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2019,1969,503.9,503.9,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2019,1939,503.9,503.9,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2019,1939,503.9,503.9,TRUE
+c24_milton_keynes,VW and Mercedes,May 2021,2019,2501,503.9,503.9,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2019,2428,503.9,503.9,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2019,1968,503.9,503.9,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2020,1441,385.8,385.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2020,1164,385.8,385.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2020,1164,385.8,385.8,TRUE
+c24_milton_keynes,VW and Mercedes,May 2022,2020,1794,385.8,385.8,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2020,1182,385.8,385.8,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2023,2021,1833,359.5,359.5,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2021,958,359.5,359.5,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2021,906,359.5,359.5,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2021,940,359.5,359.5,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2024,2022,949,370.2,370.2,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2022,2265,370.2,370.2,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2022,2456,370.2,370.2,TRUE
+c24_milton_keynes,VW and Mercedes,Apr 2025,2023,2211,481.1,481.1,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2023,2298,481.1,481.1,TRUE
+c24_milton_keynes,VW and Mercedes,Sep 2026,2024,2300,494.3,494.3,TRUE
+c26_humber,Refiners,Apr 2023,1998,425,,,
+c26_humber,Refiners,Apr 2024,1998,425,,,
+c26_humber,Refiners,Apr 2025,1998,425,,,
+c26_humber,Refiners,Dec 2018,1998,535,,,
+c26_humber,Refiners,Dec 2019,1998,373,,,
+c26_humber,Refiners,May 2021,1998,443,,,
+c26_humber,Refiners,May 2022,1998,423,,,
+c26_humber,Refiners,Sep 2026,1998,422,,,
+c26_humber,Refiners,Apr 2023,1999,482,,,
+c26_humber,Refiners,Apr 2024,1999,480,,,
+c26_humber,Refiners,Apr 2025,1999,480,,,
+c26_humber,Refiners,Dec 2018,1999,640,,,
+c26_humber,Refiners,Dec 2019,1999,477,,,
+c26_humber,Refiners,May 2021,1999,513,,,
+c26_humber,Refiners,May 2022,1999,480,,,
+c26_humber,Refiners,Sep 2026,1999,486,,,
+c26_humber,Refiners,Apr 2023,2000,461,,,
+c26_humber,Refiners,Apr 2024,2000,462,,,
+c26_humber,Refiners,Apr 2025,2000,462,,,
+c26_humber,Refiners,Dec 2018,2000,560,,,
+c26_humber,Refiners,Dec 2019,2000,527,,,
+c26_humber,Refiners,May 2021,2000,521,,,
+c26_humber,Refiners,May 2022,2000,458,,,
+c26_humber,Refiners,Sep 2026,2000,461,,,
+c26_humber,Refiners,Apr 2023,2001,443,,,
+c26_humber,Refiners,Apr 2024,2001,442,,,
+c26_humber,Refiners,Apr 2025,2001,442,,,
+c26_humber,Refiners,Dec 2018,2001,548,,,
+c26_humber,Refiners,Dec 2019,2001,445,,,
+c26_humber,Refiners,May 2021,2001,470,,,
+c26_humber,Refiners,May 2022,2001,436,,,
+c26_humber,Refiners,Sep 2026,2001,443,,,
+c26_humber,Refiners,Apr 2023,2002,401,,,
+c26_humber,Refiners,Apr 2024,2002,402,,,
+c26_humber,Refiners,Apr 2025,2002,402,,,
+c26_humber,Refiners,Dec 2018,2002,605,,,
+c26_humber,Refiners,Dec 2019,2002,520,,,
+c26_humber,Refiners,May 2021,2002,460,,,
+c26_humber,Refiners,May 2022,2002,408,,,
+c26_humber,Refiners,Sep 2026,2002,410,,,
+c26_humber,Refiners,Apr 2023,2003,549,,,
+c26_humber,Refiners,Apr 2024,2003,548,,,
+c26_humber,Refiners,Apr 2025,2003,548,,,
+c26_humber,Refiners,Dec 2018,2003,568,,,
+c26_humber,Refiners,Dec 2019,2003,581,,,
+c26_humber,Refiners,May 2021,2003,638,,,
+c26_humber,Refiners,May 2022,2003,568,,,
+c26_humber,Refiners,Sep 2026,2003,546,,,
+c26_humber,Refiners,Apr 2023,2004,635,,,
+c26_humber,Refiners,Apr 2024,2004,632,,,
+c26_humber,Refiners,Apr 2025,2004,632,,,
+c26_humber,Refiners,Dec 2018,2004,759,,,
+c26_humber,Refiners,Dec 2019,2004,648,,,
+c26_humber,Refiners,May 2021,2004,667,,,
+c26_humber,Refiners,May 2022,2004,650,,,
+c26_humber,Refiners,Sep 2026,2004,644,,,
+c26_humber,Refiners,Apr 2023,2005,611,,,
+c26_humber,Refiners,Apr 2024,2005,610,,,
+c26_humber,Refiners,Apr 2025,2005,610,,,
+c26_humber,Refiners,Dec 2018,2005,800,,,
+c26_humber,Refiners,Dec 2019,2005,636,,,
+c26_humber,Refiners,May 2021,2005,630,,,
+c26_humber,Refiners,May 2022,2005,618,,,
+c26_humber,Refiners,Sep 2026,2005,614,,,
+c26_humber,Refiners,Apr 2023,2006,413,,,
+c26_humber,Refiners,Apr 2024,2006,405,,,
+c26_humber,Refiners,Apr 2025,2006,405,,,
+c26_humber,Refiners,Dec 2018,2006,819,,,
+c26_humber,Refiners,Dec 2019,2006,624,,,
+c26_humber,Refiners,May 2021,2006,475,,,
+c26_humber,Refiners,May 2022,2006,464,,,
+c26_humber,Refiners,Sep 2026,2006,405,,,
+c26_humber,Refiners,Apr 2023,2007,663,,,
+c26_humber,Refiners,Apr 2024,2007,661,,,
+c26_humber,Refiners,Apr 2025,2007,661,,,
+c26_humber,Refiners,Dec 2018,2007,1094,,,
+c26_humber,Refiners,Dec 2019,2007,829,,,
+c26_humber,Refiners,May 2021,2007,689,,,
+c26_humber,Refiners,May 2022,2007,684,,,
+c26_humber,Refiners,Sep 2026,2007,668,,,
+c26_humber,Refiners,Apr 2023,2008,920,,,
+c26_humber,Refiners,Apr 2024,2008,910,,,
+c26_humber,Refiners,Apr 2025,2008,910,,,
+c26_humber,Refiners,Dec 2018,2008,863,,,
+c26_humber,Refiners,Dec 2019,2008,944,,,
+c26_humber,Refiners,May 2021,2008,942,,,
+c26_humber,Refiners,May 2022,2008,934,,,
+c26_humber,Refiners,Sep 2026,2008,912,,,
+c26_humber,Refiners,Apr 2023,2009,800,,,
+c26_humber,Refiners,Apr 2024,2009,800,,,
+c26_humber,Refiners,Apr 2025,2009,800,,,
+c26_humber,Refiners,Dec 2018,2009,1922,,,
+c26_humber,Refiners,Dec 2019,2009,562,,,
+c26_humber,Refiners,May 2021,2009,776,,,
+c26_humber,Refiners,May 2022,2009,885,,,
+c26_humber,Refiners,Sep 2026,2009,808,,,
+c26_humber,Refiners,Apr 2023,2010,927,,,
+c26_humber,Refiners,Apr 2024,2010,903,,,
+c26_humber,Refiners,Apr 2025,2010,903,,,
+c26_humber,Refiners,Dec 2018,2010,1396,,,
+c26_humber,Refiners,Dec 2019,2010,761,,,
+c26_humber,Refiners,May 2021,2010,858,,,
+c26_humber,Refiners,May 2022,2010,968,,,
+c26_humber,Refiners,Sep 2026,2010,889,,,
+c26_humber,Refiners,Apr 2023,2011,638,,,
+c26_humber,Refiners,Apr 2024,2011,639,,,
+c26_humber,Refiners,Apr 2025,2011,639,,,
+c26_humber,Refiners,Dec 2018,2011,1438,,,
+c26_humber,Refiners,Dec 2019,2011,677,,,
+c26_humber,Refiners,May 2021,2011,572,,,
+c26_humber,Refiners,May 2022,2011,715,,,
+c26_humber,Refiners,Sep 2026,2011,597,,,
+c26_humber,Refiners,Apr 2023,2012,554,,,
+c26_humber,Refiners,Apr 2024,2012,549,,,
+c26_humber,Refiners,Apr 2025,2012,549,,,
+c26_humber,Refiners,Dec 2018,2012,1120,,,
+c26_humber,Refiners,Dec 2019,2012,661,,,
+c26_humber,Refiners,May 2021,2012,519,,,
+c26_humber,Refiners,May 2022,2012,643,,,
+c26_humber,Refiners,Sep 2026,2012,545,,,
+c26_humber,Refiners,Apr 2023,2013,703,,,
+c26_humber,Refiners,Apr 2024,2013,701,,,
+c26_humber,Refiners,Apr 2025,2013,701,,,
+c26_humber,Refiners,Dec 2018,2013,809,,,
+c26_humber,Refiners,Dec 2019,2013,678,,,
+c26_humber,Refiners,May 2021,2013,671,,,
+c26_humber,Refiners,May 2022,2013,752,,,
+c26_humber,Refiners,Sep 2026,2013,685,,,
+c26_humber,Refiners,Apr 2023,2014,646,,,
+c26_humber,Refiners,Apr 2024,2014,646,,,
+c26_humber,Refiners,Apr 2025,2014,646,,,
+c26_humber,Refiners,Dec 2018,2014,783,,,
+c26_humber,Refiners,Dec 2019,2014,618,,,
+c26_humber,Refiners,May 2021,2014,586,,,
+c26_humber,Refiners,May 2022,2014,683,,,
+c26_humber,Refiners,Sep 2026,2014,634,,,
+c26_humber,Refiners,Apr 2023,2015,945,,,
+c26_humber,Refiners,Apr 2024,2015,946,,,
+c26_humber,Refiners,Apr 2025,2015,946,,,
+c26_humber,Refiners,Dec 2018,2015,924,,,
+c26_humber,Refiners,Dec 2019,2015,615,,,
+c26_humber,Refiners,May 2021,2015,1020,,,
+c26_humber,Refiners,May 2022,2015,973,,,
+c26_humber,Refiners,Sep 2026,2015,956,,,
+c26_humber,Refiners,Apr 2023,2016,977,177.9,182.3,FALSE
+c26_humber,Refiners,Apr 2024,2016,979,177.9,182.3,FALSE
+c26_humber,Refiners,Apr 2025,2016,979,177.9,182.3,FALSE
+c26_humber,Refiners,Dec 2018,2016,954,177.9,182.3,FALSE
+c26_humber,Refiners,Dec 2019,2016,690,177.9,182.3,FALSE
+c26_humber,Refiners,May 2021,2016,1105,177.9,182.3,FALSE
+c26_humber,Refiners,May 2022,2016,1014,177.9,182.3,FALSE
+c26_humber,Refiners,Sep 2026,2016,976,177.9,182.3,FALSE
+c26_humber,Refiners,Apr 2023,2017,1149,739.5,740.7,TRUE
+c26_humber,Refiners,Apr 2024,2017,1154,739.5,740.7,TRUE
+c26_humber,Refiners,Apr 2025,2017,1154,739.5,740.7,TRUE
+c26_humber,Refiners,Dec 2018,2017,995,739.5,740.7,TRUE
+c26_humber,Refiners,Dec 2019,2017,715,739.5,740.7,TRUE
+c26_humber,Refiners,May 2021,2017,1193,739.5,740.7,TRUE
+c26_humber,Refiners,May 2022,2017,1150,739.5,740.7,TRUE
+c26_humber,Refiners,Sep 2026,2017,1148,739.5,740.7,TRUE
+c26_humber,Refiners,Apr 2023,2018,1018,887.5,888.7,TRUE
+c26_humber,Refiners,Apr 2024,2018,1026,887.5,888.7,TRUE
+c26_humber,Refiners,Apr 2025,2018,1026,887.5,888.7,TRUE
+c26_humber,Refiners,Dec 2019,2018,804,887.5,888.7,TRUE
+c26_humber,Refiners,May 2021,2018,1137,887.5,888.7,TRUE
+c26_humber,Refiners,May 2022,2018,1322,887.5,888.7,TRUE
+c26_humber,Refiners,Sep 2026,2018,1038,887.5,888.7,TRUE
+c26_humber,Refiners,Apr 2023,2019,1655,673.4,674.3,TRUE
+c26_humber,Refiners,Apr 2024,2019,1660,673.4,674.3,TRUE
+c26_humber,Refiners,Apr 2025,2019,1660,673.4,674.3,TRUE
+c26_humber,Refiners,May 2021,2019,1106,673.4,674.3,TRUE
+c26_humber,Refiners,May 2022,2019,1590,673.4,674.3,TRUE
+c26_humber,Refiners,Sep 2026,2019,1600,673.4,674.3,TRUE
+c26_humber,Refiners,Apr 2023,2020,1541,-377.3,-376.5,TRUE
+c26_humber,Refiners,Apr 2024,2020,1188,-377.3,-376.5,TRUE
+c26_humber,Refiners,Apr 2025,2020,1179,-377.3,-376.5,TRUE
+c26_humber,Refiners,May 2022,2020,1057,-377.3,-376.5,TRUE
+c26_humber,Refiners,Sep 2026,2020,1192,-377.3,-376.5,TRUE
+c26_humber,Refiners,Apr 2023,2021,2028,373.6,373.6,TRUE
+c26_humber,Refiners,Apr 2024,2021,1979,373.6,373.6,TRUE
+c26_humber,Refiners,Apr 2025,2021,1958,373.6,373.6,TRUE
+c26_humber,Refiners,Sep 2026,2021,1892,373.6,373.6,TRUE
+c26_humber,Refiners,Apr 2024,2022,2665,1436.6,1437.2,TRUE
+c26_humber,Refiners,Apr 2025,2022,1900,1436.6,1437.2,TRUE
+c26_humber,Refiners,Sep 2026,2022,1459,1436.6,1437.2,TRUE
+c26_humber,Refiners,Apr 2025,2023,1364,716.1,716.1,TRUE
+c26_humber,Refiners,Sep 2026,2023,1493,716.1,716.1,TRUE
+c26_humber,Refiners,Sep 2026,2024,1623,383.3,383.3,TRUE
+new_southampton_cruise,Carnival plc (group only),Apr 2023,1998,173,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,1998,173,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,1998,173,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,1998,156,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,1998,166,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,1998,175,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,1998,175,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,1998,164,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,1999,176,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,1999,176,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,1999,176,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,1999,129,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,1999,146,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,1999,154,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,1999,179,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,1999,166,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2000,247,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2000,247,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2000,247,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2000,137,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2000,171,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2000,181,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2000,252,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2000,237,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2001,336,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2001,336,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2001,336,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2001,192,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2001,223,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2001,236,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2001,341,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2001,325,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2002,416,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2002,416,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2002,416,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2002,271,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2002,329,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2002,348,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2002,422,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2002,405,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2003,478,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2003,478,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2003,478,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2003,344,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2003,386,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2003,404,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2003,484,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2003,463,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2004,682,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2004,681,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2004,681,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2004,485,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2004,471,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2004,497,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2004,678,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2004,664,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2005,687,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2005,686,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2005,686,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2005,508,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2005,487,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2005,519,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2005,689,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2005,672,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2006,576,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2006,576,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2006,576,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2006,489,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2006,500,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2006,532,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2006,585,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2006,560,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2007,502,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2007,501,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2007,501,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2007,495,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2007,522,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2007,555,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2007,500,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2007,488,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2008,758,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2008,758,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2008,758,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2008,606,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2008,664,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2008,707,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2008,764,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2008,743,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2009,571,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2009,571,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2009,571,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2009,587,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2009,683,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2009,729,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2009,564,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2009,560,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2010,682,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2010,678,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2010,678,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2010,661,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2010,782,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2010,834,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2010,685,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2010,666,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2011,950,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2011,948,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2011,948,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2011,715,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2011,840,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2011,898,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2011,959,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2011,932,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2012,936,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2012,935,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2012,935,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2012,827,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2012,942,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2012,942,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2012,904,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2012,937,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2013,985,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2013,984,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2013,984,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2013,852,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2013,961,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2013,958,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2013,955,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2013,985,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2014,980,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2014,978,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2014,978,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2014,1014,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2014,995,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2014,981,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2014,946,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2014,979,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2015,1376,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2015,1375,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2015,1374,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2015,1347,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2015,1360,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2015,1272,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2015,1334,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2015,1377,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2016,1483,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2016,1481,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2016,1481,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2016,1317,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2016,1425,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2016,1405,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2016,1443,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2016,1482,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2017,1392,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2017,1394,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2017,1393,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2018,2017,1323,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2017,1301,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2017,1428,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2017,1376,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2017,1394,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2018,1427,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2018,1428,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2018,1428,,,
+new_southampton_cruise,Carnival plc (group only),Dec 2019,2018,1370,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2018,1570,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2018,1426,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2018,1428,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2019,1411,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2019,1409,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2019,1409,,,
+new_southampton_cruise,Carnival plc (group only),May 2021,2019,1663,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2019,1546,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2019,1412,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2020,654,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2020,585,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2020,585,,,
+new_southampton_cruise,Carnival plc (group only),May 2022,2020,1191,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2020,575,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2023,2021,547,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2021,580,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2021,540,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2021,550,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2024,2022,1048,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2022,660,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2022,598,,,
+new_southampton_cruise,Carnival plc (group only),Apr 2025,2023,869,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2023,1011,,,
+new_southampton_cruise,Carnival plc (group only),Sep 2026,2024,1170,,,
+new_swindon_energy,Npower,Apr 2023,1998,602,,,
+new_swindon_energy,Npower,Apr 2024,1998,603,,,
+new_swindon_energy,Npower,Apr 2025,1998,603,,,
+new_swindon_energy,Npower,Dec 2018,1998,370,,,
+new_swindon_energy,Npower,Dec 2019,1998,617,,,
+new_swindon_energy,Npower,May 2021,1998,624,,,
+new_swindon_energy,Npower,May 2022,1998,616,,,
+new_swindon_energy,Npower,Sep 2026,1998,566,,,
+new_swindon_energy,Npower,Apr 2023,1999,604,,,
+new_swindon_energy,Npower,Apr 2024,1999,606,,,
+new_swindon_energy,Npower,Apr 2025,1999,606,,,
+new_swindon_energy,Npower,Dec 2018,1999,369,,,
+new_swindon_energy,Npower,Dec 2019,1999,618,,,
+new_swindon_energy,Npower,May 2021,1999,626,,,
+new_swindon_energy,Npower,May 2022,1999,619,,,
+new_swindon_energy,Npower,Sep 2026,1999,564,,,
+new_swindon_energy,Npower,Apr 2023,2000,530,,,
+new_swindon_energy,Npower,Apr 2024,2000,533,,,
+new_swindon_energy,Npower,Apr 2025,2000,533,,,
+new_swindon_energy,Npower,Dec 2018,2000,367,,,
+new_swindon_energy,Npower,Dec 2019,2000,553,,,
+new_swindon_energy,Npower,May 2021,2000,549,,,
+new_swindon_energy,Npower,May 2022,2000,543,,,
+new_swindon_energy,Npower,Sep 2026,2000,517,,,
+new_swindon_energy,Npower,Apr 2023,2001,470,,,
+new_swindon_energy,Npower,Apr 2024,2001,470,,,
+new_swindon_energy,Npower,Apr 2025,2001,470,,,
+new_swindon_energy,Npower,Dec 2018,2001,305,,,
+new_swindon_energy,Npower,Dec 2019,2001,476,,,
+new_swindon_energy,Npower,May 2021,2001,485,,,
+new_swindon_energy,Npower,May 2022,2001,479,,,
+new_swindon_energy,Npower,Sep 2026,2001,441,,,
+new_swindon_energy,Npower,Apr 2023,2002,533,,,
+new_swindon_energy,Npower,Apr 2024,2002,535,,,
+new_swindon_energy,Npower,Apr 2025,2002,535,,,
+new_swindon_energy,Npower,Dec 2018,2002,405,,,
+new_swindon_energy,Npower,Dec 2019,2002,548,,,
+new_swindon_energy,Npower,May 2021,2002,552,,,
+new_swindon_energy,Npower,May 2022,2002,546,,,
+new_swindon_energy,Npower,Sep 2026,2002,514,,,
+new_swindon_energy,Npower,Apr 2023,2003,714,,,
+new_swindon_energy,Npower,Apr 2024,2003,713,,,
+new_swindon_energy,Npower,Apr 2025,2003,713,,,
+new_swindon_energy,Npower,Dec 2018,2003,470,,,
+new_swindon_energy,Npower,Dec 2019,2003,733,,,
+new_swindon_energy,Npower,May 2021,2003,737,,,
+new_swindon_energy,Npower,May 2022,2003,730,,,
+new_swindon_energy,Npower,Sep 2026,2003,687,,,
+new_swindon_energy,Npower,Apr 2023,2004,792,,,
+new_swindon_energy,Npower,Apr 2024,2004,792,,,
+new_swindon_energy,Npower,Apr 2025,2004,792,,,
+new_swindon_energy,Npower,Dec 2018,2004,435,,,
+new_swindon_energy,Npower,Dec 2019,2004,814,,,
+new_swindon_energy,Npower,May 2021,2004,816,,,
+new_swindon_energy,Npower,May 2022,2004,808,,,
+new_swindon_energy,Npower,Sep 2026,2004,735,,,
+new_swindon_energy,Npower,Apr 2023,2005,957,,,
+new_swindon_energy,Npower,Apr 2024,2005,960,,,
+new_swindon_energy,Npower,Apr 2025,2005,960,,,
+new_swindon_energy,Npower,Dec 2018,2005,616,,,
+new_swindon_energy,Npower,Dec 2019,2005,970,,,
+new_swindon_energy,Npower,May 2021,2005,983,,,
+new_swindon_energy,Npower,May 2022,2005,976,,,
+new_swindon_energy,Npower,Sep 2026,2005,871,,,
+new_swindon_energy,Npower,Apr 2023,2006,1256,,,
+new_swindon_energy,Npower,Apr 2024,2006,1257,,,
+new_swindon_energy,Npower,Apr 2025,2006,1257,,,
+new_swindon_energy,Npower,Dec 2018,2006,741,,,
+new_swindon_energy,Npower,Dec 2019,2006,1284,,,
+new_swindon_energy,Npower,May 2021,2006,1299,,,
+new_swindon_energy,Npower,May 2022,2006,1293,,,
+new_swindon_energy,Npower,Sep 2026,2006,1142,,,
+new_swindon_energy,Npower,Apr 2023,2007,1569,,,
+new_swindon_energy,Npower,Apr 2024,2007,1568,,,
+new_swindon_energy,Npower,Apr 2025,2007,1568,,,
+new_swindon_energy,Npower,Dec 2018,2007,863,,,
+new_swindon_energy,Npower,Dec 2019,2007,1607,,,
+new_swindon_energy,Npower,May 2021,2007,1607,,,
+new_swindon_energy,Npower,May 2022,2007,1603,,,
+new_swindon_energy,Npower,Sep 2026,2007,1430,,,
+new_swindon_energy,Npower,Apr 2023,2008,1740,,,
+new_swindon_energy,Npower,Apr 2024,2008,1738,,,
+new_swindon_energy,Npower,Apr 2025,2008,1738,,,
+new_swindon_energy,Npower,Dec 2018,2008,803,,,
+new_swindon_energy,Npower,Dec 2019,2008,1773,,,
+new_swindon_energy,Npower,May 2021,2008,1773,,,
+new_swindon_energy,Npower,May 2022,2008,1771,,,
+new_swindon_energy,Npower,Sep 2026,2008,1652,,,
+new_swindon_energy,Npower,Apr 2023,2009,1796,,,
+new_swindon_energy,Npower,Apr 2024,2009,1796,,,
+new_swindon_energy,Npower,Apr 2025,2009,1796,,,
+new_swindon_energy,Npower,Dec 2018,2009,818,,,
+new_swindon_energy,Npower,Dec 2019,2009,1792,,,
+new_swindon_energy,Npower,May 2021,2009,1838,,,
+new_swindon_energy,Npower,May 2022,2009,1835,,,
+new_swindon_energy,Npower,Sep 2026,2009,1651,,,
+new_swindon_energy,Npower,Apr 2023,2010,1455,,,
+new_swindon_energy,Npower,Apr 2024,2010,1448,,,
+new_swindon_energy,Npower,Apr 2025,2010,1448,,,
+new_swindon_energy,Npower,Dec 2018,2010,591,,,
+new_swindon_energy,Npower,Dec 2019,2010,1479,,,
+new_swindon_energy,Npower,May 2021,2010,1498,,,
+new_swindon_energy,Npower,May 2022,2010,1478,,,
+new_swindon_energy,Npower,Sep 2026,2010,1353,,,
+new_swindon_energy,Npower,Apr 2023,2011,1206,,,
+new_swindon_energy,Npower,Apr 2024,2011,1202,,,
+new_swindon_energy,Npower,Apr 2025,2011,1202,,,
+new_swindon_energy,Npower,Dec 2018,2011,503,,,
+new_swindon_energy,Npower,Dec 2019,2011,1236,,,
+new_swindon_energy,Npower,May 2021,2011,1241,,,
+new_swindon_energy,Npower,May 2022,2011,1222,,,
+new_swindon_energy,Npower,Sep 2026,2011,1152,,,
+new_swindon_energy,Npower,Apr 2023,2012,1176,238.1,238.1,TRUE
+new_swindon_energy,Npower,Apr 2024,2012,1178,238.1,238.1,TRUE
+new_swindon_energy,Npower,Apr 2025,2012,1178,238.1,238.1,TRUE
+new_swindon_energy,Npower,Dec 2018,2012,476,238.1,238.1,TRUE
+new_swindon_energy,Npower,Dec 2019,2012,1157,238.1,238.1,TRUE
+new_swindon_energy,Npower,May 2021,2012,1195,238.1,238.1,TRUE
+new_swindon_energy,Npower,May 2022,2012,1174,238.1,238.1,TRUE
+new_swindon_energy,Npower,Sep 2026,2012,1156,238.1,238.1,TRUE
+new_swindon_energy,Npower,Apr 2023,2013,1228,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,Apr 2024,2013,1229,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,Apr 2025,2013,1229,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,Dec 2018,2013,487,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,Dec 2019,2013,1220,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,May 2021,2013,1233,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,May 2022,2013,1222,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,Sep 2026,2013,1230,-5.7,-5.7,TRUE
+new_swindon_energy,Npower,Apr 2023,2014,1342,169.8,169.8,TRUE
+new_swindon_energy,Npower,Apr 2024,2014,1342,169.8,169.8,TRUE
+new_swindon_energy,Npower,Apr 2025,2014,1342,169.8,169.8,TRUE
+new_swindon_energy,Npower,Dec 2018,2014,566,169.8,169.8,TRUE
+new_swindon_energy,Npower,Dec 2019,2014,1345,169.8,169.8,TRUE
+new_swindon_energy,Npower,May 2021,2014,1350,169.8,169.8,TRUE
+new_swindon_energy,Npower,May 2022,2014,1333,169.8,169.8,TRUE
+new_swindon_energy,Npower,Sep 2026,2014,1373,169.8,169.8,TRUE
+new_swindon_energy,Npower,Apr 2023,2015,1418,235,235,TRUE
+new_swindon_energy,Npower,Apr 2024,2015,1415,235,235,TRUE
+new_swindon_energy,Npower,Apr 2025,2015,1415,235,235,TRUE
+new_swindon_energy,Npower,Dec 2018,2015,477,235,235,TRUE
+new_swindon_energy,Npower,Dec 2019,2015,1374,235,235,TRUE
+new_swindon_energy,Npower,May 2021,2015,1419,235,235,TRUE
+new_swindon_energy,Npower,May 2022,2015,1407,235,235,TRUE
+new_swindon_energy,Npower,Sep 2026,2015,1424,235,235,TRUE
+new_swindon_energy,Npower,Apr 2023,2016,1053,193,193,TRUE
+new_swindon_energy,Npower,Apr 2024,2016,1057,193,193,TRUE
+new_swindon_energy,Npower,Apr 2025,2016,1057,193,193,TRUE
+new_swindon_energy,Npower,Dec 2018,2016,499,193,193,TRUE
+new_swindon_energy,Npower,Dec 2019,2016,1057,193,193,TRUE
+new_swindon_energy,Npower,May 2021,2016,1050,193,193,TRUE
+new_swindon_energy,Npower,May 2022,2016,1045,193,193,TRUE
+new_swindon_energy,Npower,Sep 2026,2016,1065,193,193,TRUE
+new_swindon_energy,Npower,Apr 2023,2017,718,171,171,TRUE
+new_swindon_energy,Npower,Apr 2024,2017,721,171,171,TRUE
+new_swindon_energy,Npower,Apr 2025,2017,721,171,171,TRUE
+new_swindon_energy,Npower,Dec 2018,2017,492,171,171,TRUE
+new_swindon_energy,Npower,Dec 2019,2017,729,171,171,TRUE
+new_swindon_energy,Npower,May 2021,2017,721,171,171,TRUE
+new_swindon_energy,Npower,May 2022,2017,712,171,171,TRUE
+new_swindon_energy,Npower,Sep 2026,2017,715,171,171,TRUE
+new_swindon_energy,Npower,Apr 2023,2018,959,201,201,TRUE
+new_swindon_energy,Npower,Apr 2024,2018,965,201,201,TRUE
+new_swindon_energy,Npower,Apr 2025,2018,965,201,201,TRUE
+new_swindon_energy,Npower,Dec 2019,2018,805,201,201,TRUE
+new_swindon_energy,Npower,May 2021,2018,909,201,201,TRUE
+new_swindon_energy,Npower,May 2022,2018,969,201,201,TRUE
+new_swindon_energy,Npower,Sep 2026,2018,967,201,201,TRUE
+new_swindon_energy,Npower,Apr 2023,2019,1190,517,517,TRUE
+new_swindon_energy,Npower,Apr 2024,2019,1208,517,517,TRUE
+new_swindon_energy,Npower,Apr 2025,2019,1208,517,517,TRUE
+new_swindon_energy,Npower,May 2021,2019,1116,517,517,TRUE
+new_swindon_energy,Npower,May 2022,2019,1150,517,517,TRUE
+new_swindon_energy,Npower,Sep 2026,2019,1181,517,517,TRUE
+new_swindon_energy,Npower,Apr 2023,2020,815,220,220,TRUE
+new_swindon_energy,Npower,Apr 2024,2020,886,220,220,TRUE
+new_swindon_energy,Npower,Apr 2025,2020,883,220,220,TRUE
+new_swindon_energy,Npower,May 2022,2020,872,220,220,TRUE
+new_swindon_energy,Npower,Sep 2026,2020,715,220,220,TRUE
+new_swindon_energy,Npower,Apr 2023,2021,645,-81,-81,TRUE
+new_swindon_energy,Npower,Apr 2024,2021,566,-81,-81,TRUE
+new_swindon_energy,Npower,Apr 2025,2021,516,-81,-81,TRUE
+new_swindon_energy,Npower,Sep 2026,2021,372,-81,-81,TRUE
+new_swindon_energy,Npower,Apr 2024,2022,980,7,7,TRUE
+new_swindon_energy,Npower,Apr 2025,2022,1162,7,7,TRUE
+new_swindon_energy,Npower,Sep 2026,2022,826,7,7,TRUE
+new_swindon_energy,Npower,Apr 2025,2023,1685,-3,-3,TRUE
+new_swindon_energy,Npower,Sep 2026,2023,1437,-3,-3,TRUE
+new_swindon_energy,Npower,Sep 2026,2024,1581,,,
+new_swindon_machinery,Honda,Apr 2023,1998,359,,,
+new_swindon_machinery,Honda,Apr 2024,1998,361,,,
+new_swindon_machinery,Honda,Apr 2025,1998,361,,,
+new_swindon_machinery,Honda,Dec 2018,1998,408,,,
+new_swindon_machinery,Honda,Dec 2019,1998,365,,,
+new_swindon_machinery,Honda,May 2021,1998,364,,,
+new_swindon_machinery,Honda,May 2022,1998,362,,,
+new_swindon_machinery,Honda,Sep 2026,1998,330,,,
+new_swindon_machinery,Honda,Apr 2023,1999,304,,,
+new_swindon_machinery,Honda,Apr 2024,1999,303,,,
+new_swindon_machinery,Honda,Apr 2025,1999,303,,,
+new_swindon_machinery,Honda,Dec 2018,1999,338,,,
+new_swindon_machinery,Honda,Dec 2019,1999,310,,,
+new_swindon_machinery,Honda,May 2021,1999,311,,,
+new_swindon_machinery,Honda,May 2022,1999,308,,,
+new_swindon_machinery,Honda,Sep 2026,1999,265,,,
+new_swindon_machinery,Honda,Apr 2023,2000,337,,,
+new_swindon_machinery,Honda,Apr 2024,2000,337,,,
+new_swindon_machinery,Honda,Apr 2025,2000,337,,,
+new_swindon_machinery,Honda,Dec 2018,2000,391,,,
+new_swindon_machinery,Honda,Dec 2019,2000,342,,,
+new_swindon_machinery,Honda,May 2021,2000,343,,,
+new_swindon_machinery,Honda,May 2022,2000,340,,,
+new_swindon_machinery,Honda,Sep 2026,2000,302,,,
+new_swindon_machinery,Honda,Apr 2023,2001,430,,,
+new_swindon_machinery,Honda,Apr 2024,2001,430,,,
+new_swindon_machinery,Honda,Apr 2025,2001,430,,,
+new_swindon_machinery,Honda,Dec 2018,2001,441,,,
+new_swindon_machinery,Honda,Dec 2019,2001,428,,,
+new_swindon_machinery,Honda,May 2021,2001,440,,,
+new_swindon_machinery,Honda,May 2022,2001,431,,,
+new_swindon_machinery,Honda,Sep 2026,2001,370,,,
+new_swindon_machinery,Honda,Apr 2023,2002,517,,,
+new_swindon_machinery,Honda,Apr 2024,2002,516,,,
+new_swindon_machinery,Honda,Apr 2025,2002,516,,,
+new_swindon_machinery,Honda,Dec 2018,2002,504,,,
+new_swindon_machinery,Honda,Dec 2019,2002,536,,,
+new_swindon_machinery,Honda,May 2021,2002,534,,,
+new_swindon_machinery,Honda,May 2022,2002,525,,,
+new_swindon_machinery,Honda,Sep 2026,2002,456,,,
+new_swindon_machinery,Honda,Apr 2023,2003,552,,,
+new_swindon_machinery,Honda,Apr 2024,2003,553,,,
+new_swindon_machinery,Honda,Apr 2025,2003,553,,,
+new_swindon_machinery,Honda,Dec 2018,2003,503,,,
+new_swindon_machinery,Honda,Dec 2019,2003,570,,,
+new_swindon_machinery,Honda,May 2021,2003,575,,,
+new_swindon_machinery,Honda,May 2022,2003,564,,,
+new_swindon_machinery,Honda,Sep 2026,2003,478,,,
+new_swindon_machinery,Honda,Apr 2023,2004,522,,,
+new_swindon_machinery,Honda,Apr 2024,2004,521,,,
+new_swindon_machinery,Honda,Apr 2025,2004,521,,,
+new_swindon_machinery,Honda,Dec 2018,2004,490,,,
+new_swindon_machinery,Honda,Dec 2019,2004,534,,,
+new_swindon_machinery,Honda,May 2021,2004,543,,,
+new_swindon_machinery,Honda,May 2022,2004,533,,,
+new_swindon_machinery,Honda,Sep 2026,2004,453,,,
+new_swindon_machinery,Honda,Apr 2023,2005,539,,,
+new_swindon_machinery,Honda,Apr 2024,2005,539,,,
+new_swindon_machinery,Honda,Apr 2025,2005,539,,,
+new_swindon_machinery,Honda,Dec 2018,2005,558,,,
+new_swindon_machinery,Honda,Dec 2019,2005,560,,,
+new_swindon_machinery,Honda,May 2021,2005,556,,,
+new_swindon_machinery,Honda,May 2022,2005,546,,,
+new_swindon_machinery,Honda,Sep 2026,2005,488,,,
+new_swindon_machinery,Honda,Apr 2023,2006,537,,,
+new_swindon_machinery,Honda,Apr 2024,2006,535,,,
+new_swindon_machinery,Honda,Apr 2025,2006,535,,,
+new_swindon_machinery,Honda,Dec 2018,2006,546,,,
+new_swindon_machinery,Honda,Dec 2019,2006,565,,,
+new_swindon_machinery,Honda,May 2021,2006,572,,,
+new_swindon_machinery,Honda,May 2022,2006,564,,,
+new_swindon_machinery,Honda,Sep 2026,2006,461,,,
+new_swindon_machinery,Honda,Apr 2023,2007,549,,,
+new_swindon_machinery,Honda,Apr 2024,2007,548,,,
+new_swindon_machinery,Honda,Apr 2025,2007,548,,,
+new_swindon_machinery,Honda,Dec 2018,2007,531,,,
+new_swindon_machinery,Honda,Dec 2019,2007,578,,,
+new_swindon_machinery,Honda,May 2021,2007,570,,,
+new_swindon_machinery,Honda,May 2022,2007,561,,,
+new_swindon_machinery,Honda,Sep 2026,2007,467,,,
+new_swindon_machinery,Honda,Apr 2023,2008,558,,,
+new_swindon_machinery,Honda,Apr 2024,2008,546,,,
+new_swindon_machinery,Honda,Apr 2025,2008,546,,,
+new_swindon_machinery,Honda,Dec 2018,2008,527,,,
+new_swindon_machinery,Honda,Dec 2019,2008,561,,,
+new_swindon_machinery,Honda,May 2021,2008,568,,,
+new_swindon_machinery,Honda,May 2022,2008,562,,,
+new_swindon_machinery,Honda,Sep 2026,2008,452,,,
+new_swindon_machinery,Honda,Apr 2023,2009,433,,,
+new_swindon_machinery,Honda,Apr 2024,2009,428,,,
+new_swindon_machinery,Honda,Apr 2025,2009,428,,,
+new_swindon_machinery,Honda,Dec 2018,2009,352,,,
+new_swindon_machinery,Honda,Dec 2019,2009,446,,,
+new_swindon_machinery,Honda,May 2021,2009,459,,,
+new_swindon_machinery,Honda,May 2022,2009,452,,,
+new_swindon_machinery,Honda,Sep 2026,2009,392,,,
+new_swindon_machinery,Honda,Apr 2023,2010,592,,,
+new_swindon_machinery,Honda,Apr 2024,2010,591,,,
+new_swindon_machinery,Honda,Apr 2025,2010,591,,,
+new_swindon_machinery,Honda,Dec 2018,2010,490,,,
+new_swindon_machinery,Honda,Dec 2019,2010,595,,,
+new_swindon_machinery,Honda,May 2021,2010,605,,,
+new_swindon_machinery,Honda,May 2022,2010,599,,,
+new_swindon_machinery,Honda,Sep 2026,2010,540,,,
+new_swindon_machinery,Honda,Apr 2023,2011,496,204.3,204.3,TRUE
+new_swindon_machinery,Honda,Apr 2024,2011,499,204.3,204.3,TRUE
+new_swindon_machinery,Honda,Apr 2025,2011,499,204.3,204.3,TRUE
+new_swindon_machinery,Honda,Dec 2018,2011,417,204.3,204.3,TRUE
+new_swindon_machinery,Honda,Dec 2019,2011,503,204.3,204.3,TRUE
+new_swindon_machinery,Honda,May 2021,2011,512,204.3,204.3,TRUE
+new_swindon_machinery,Honda,May 2022,2011,505,204.3,204.3,TRUE
+new_swindon_machinery,Honda,Sep 2026,2011,445,204.3,204.3,TRUE
+new_swindon_machinery,Honda,Apr 2023,2012,634,340.1,340.1,TRUE
+new_swindon_machinery,Honda,Apr 2024,2012,622,340.1,340.1,TRUE
+new_swindon_machinery,Honda,Apr 2025,2012,622,340.1,340.1,TRUE
+new_swindon_machinery,Honda,Dec 2018,2012,522,340.1,340.1,TRUE
+new_swindon_machinery,Honda,Dec 2019,2012,637,340.1,340.1,TRUE
+new_swindon_machinery,Honda,May 2021,2012,653,340.1,340.1,TRUE
+new_swindon_machinery,Honda,May 2022,2012,647,340.1,340.1,TRUE
+new_swindon_machinery,Honda,Sep 2026,2012,562,340.1,340.1,TRUE
+new_swindon_machinery,Honda,Apr 2023,2013,737,338.7,338.7,TRUE
+new_swindon_machinery,Honda,Apr 2024,2013,714,338.7,338.7,TRUE
+new_swindon_machinery,Honda,Apr 2025,2013,714,338.7,338.7,TRUE
+new_swindon_machinery,Honda,Dec 2018,2013,565,338.7,338.7,TRUE
+new_swindon_machinery,Honda,Dec 2019,2013,762,338.7,338.7,TRUE
+new_swindon_machinery,Honda,May 2021,2013,753,338.7,338.7,TRUE
+new_swindon_machinery,Honda,May 2022,2013,748,338.7,338.7,TRUE
+new_swindon_machinery,Honda,Sep 2026,2013,638,338.7,338.7,TRUE
+new_swindon_machinery,Honda,Apr 2023,2014,786,259.8,259.8,TRUE
+new_swindon_machinery,Honda,Apr 2024,2014,762,259.8,259.8,TRUE
+new_swindon_machinery,Honda,Apr 2025,2014,762,259.8,259.8,TRUE
+new_swindon_machinery,Honda,Dec 2018,2014,648,259.8,259.8,TRUE
+new_swindon_machinery,Honda,Dec 2019,2014,807,259.8,259.8,TRUE
+new_swindon_machinery,Honda,May 2021,2014,802,259.8,259.8,TRUE
+new_swindon_machinery,Honda,May 2022,2014,795,259.8,259.8,TRUE
+new_swindon_machinery,Honda,Sep 2026,2014,664,259.8,259.8,TRUE
+new_swindon_machinery,Honda,Apr 2023,2015,728,198,198,TRUE
+new_swindon_machinery,Honda,Apr 2024,2015,694,198,198,TRUE
+new_swindon_machinery,Honda,Apr 2025,2015,694,198,198,TRUE
+new_swindon_machinery,Honda,Dec 2018,2015,546,198,198,TRUE
+new_swindon_machinery,Honda,Dec 2019,2015,702,198,198,TRUE
+new_swindon_machinery,Honda,May 2021,2015,740,198,198,TRUE
+new_swindon_machinery,Honda,May 2022,2015,734,198,198,TRUE
+new_swindon_machinery,Honda,Sep 2026,2015,596,198,198,TRUE
+new_swindon_machinery,Honda,Apr 2023,2016,872,246,246,TRUE
+new_swindon_machinery,Honda,Apr 2024,2016,858,246,246,TRUE
+new_swindon_machinery,Honda,Apr 2025,2016,858,246,246,TRUE
+new_swindon_machinery,Honda,Dec 2018,2016,728,246,246,TRUE
+new_swindon_machinery,Honda,Dec 2019,2016,861,246,246,TRUE
+new_swindon_machinery,Honda,May 2021,2016,884,246,246,TRUE
+new_swindon_machinery,Honda,May 2022,2016,879,246,246,TRUE
+new_swindon_machinery,Honda,Sep 2026,2016,758,246,246,TRUE
+new_swindon_machinery,Honda,Apr 2023,2017,878,237.8,237.8,TRUE
+new_swindon_machinery,Honda,Apr 2024,2017,913,237.8,237.8,TRUE
+new_swindon_machinery,Honda,Apr 2025,2017,913,237.8,237.8,TRUE
+new_swindon_machinery,Honda,Dec 2018,2017,754,237.8,237.8,TRUE
+new_swindon_machinery,Honda,Dec 2019,2017,816,237.8,237.8,TRUE
+new_swindon_machinery,Honda,May 2021,2017,836,237.8,237.8,TRUE
+new_swindon_machinery,Honda,May 2022,2017,879,237.8,237.8,TRUE
+new_swindon_machinery,Honda,Sep 2026,2017,784,237.8,237.8,TRUE
+new_swindon_machinery,Honda,Apr 2023,2018,812,238.8,238.8,TRUE
+new_swindon_machinery,Honda,Apr 2024,2018,808,238.8,238.8,TRUE
+new_swindon_machinery,Honda,Apr 2025,2018,808,238.8,238.8,TRUE
+new_swindon_machinery,Honda,Dec 2019,2018,848,238.8,238.8,TRUE
+new_swindon_machinery,Honda,May 2021,2018,843,238.8,238.8,TRUE
+new_swindon_machinery,Honda,May 2022,2018,857,238.8,238.8,TRUE
+new_swindon_machinery,Honda,Sep 2026,2018,682,238.8,238.8,TRUE
+new_swindon_machinery,Honda,Apr 2023,2019,881,310.9,310.9,TRUE
+new_swindon_machinery,Honda,Apr 2024,2019,854,310.9,310.9,TRUE
+new_swindon_machinery,Honda,Apr 2025,2019,854,310.9,310.9,TRUE
+new_swindon_machinery,Honda,May 2021,2019,778,310.9,310.9,TRUE
+new_swindon_machinery,Honda,May 2022,2019,865,310.9,310.9,TRUE
+new_swindon_machinery,Honda,Sep 2026,2019,742,310.9,310.9,TRUE
+new_swindon_machinery,Honda,Apr 2023,2020,640,273.1,273.1,TRUE
+new_swindon_machinery,Honda,Apr 2024,2020,739,273.1,273.1,TRUE
+new_swindon_machinery,Honda,Apr 2025,2020,732,273.1,273.1,TRUE
+new_swindon_machinery,Honda,May 2022,2020,656,273.1,273.1,TRUE
+new_swindon_machinery,Honda,Sep 2026,2020,595,273.1,273.1,TRUE
+new_swindon_machinery,Honda,Apr 2023,2021,626,,,
+new_swindon_machinery,Honda,Apr 2024,2021,418,,,
+new_swindon_machinery,Honda,Apr 2025,2021,420,,,
+new_swindon_machinery,Honda,Sep 2026,2021,277,,,
+new_swindon_machinery,Honda,Apr 2024,2022,561,,,
+new_swindon_machinery,Honda,Apr 2025,2022,657,,,
+new_swindon_machinery,Honda,Sep 2026,2022,262,,,
+new_swindon_machinery,Honda,Apr 2025,2023,761,,,
+new_swindon_machinery,Honda,Sep 2026,2023,285,,,
+new_swindon_machinery,Honda,Sep 2026,2024,239,,,
+pharma,AstraZeneca,Apr 2023,1998,1411,,,
+pharma,AstraZeneca,Apr 2024,1998,1403,,,
+pharma,AstraZeneca,Apr 2025,1998,1407,,,
+pharma,AstraZeneca,Dec 2018,1998,1337,,,
+pharma,AstraZeneca,Dec 2019,1998,1406,,,
+pharma,AstraZeneca,May 2021,1998,1397,,,
+pharma,AstraZeneca,May 2022,1998,1393,,,
+pharma,AstraZeneca,Sep 2026,1998,1424,,,
+pharma,AstraZeneca,Apr 2023,1999,1562,,,
+pharma,AstraZeneca,Apr 2024,1999,1562,,,
+pharma,AstraZeneca,Apr 2025,1999,1565,,,
+pharma,AstraZeneca,Dec 2018,1999,1384,,,
+pharma,AstraZeneca,Dec 2019,1999,1553,,,
+pharma,AstraZeneca,May 2021,1999,1551,,,
+pharma,AstraZeneca,May 2022,1999,1546,,,
+pharma,AstraZeneca,Sep 2026,1999,1589,,,
+pharma,AstraZeneca,Apr 2023,2000,1621,,,
+pharma,AstraZeneca,Apr 2024,2000,1616,,,
+pharma,AstraZeneca,Apr 2025,2000,1620,,,
+pharma,AstraZeneca,Dec 2018,2000,1275,,,
+pharma,AstraZeneca,Dec 2019,2000,1646,,,
+pharma,AstraZeneca,May 2021,2000,1617,,,
+pharma,AstraZeneca,May 2022,2000,1610,,,
+pharma,AstraZeneca,Sep 2026,2000,1638,,,
+pharma,AstraZeneca,Apr 2023,2001,2279,,,
+pharma,AstraZeneca,Apr 2024,2001,2269,,,
+pharma,AstraZeneca,Apr 2025,2001,2272,,,
+pharma,AstraZeneca,Dec 2018,2001,2092,,,
+pharma,AstraZeneca,Dec 2019,2001,2317,,,
+pharma,AstraZeneca,May 2021,2001,2262,,,
+pharma,AstraZeneca,May 2022,2001,2255,,,
+pharma,AstraZeneca,Sep 2026,2001,2214,,,
+pharma,AstraZeneca,Apr 2023,2002,2286,,,
+pharma,AstraZeneca,Apr 2024,2002,2272,,,
+pharma,AstraZeneca,Apr 2025,2002,2277,,,
+pharma,AstraZeneca,Dec 2018,2002,1966,,,
+pharma,AstraZeneca,Dec 2019,2002,2331,,,
+pharma,AstraZeneca,May 2021,2002,2286,,,
+pharma,AstraZeneca,May 2022,2002,2278,,,
+pharma,AstraZeneca,Sep 2026,2002,2184,,,
+pharma,AstraZeneca,Apr 2023,2003,1729,,,
+pharma,AstraZeneca,Apr 2024,2003,1731,,,
+pharma,AstraZeneca,Apr 2025,2003,1739,,,
+pharma,AstraZeneca,Dec 2018,2003,1786,,,
+pharma,AstraZeneca,Dec 2019,2003,1880,,,
+pharma,AstraZeneca,May 2021,2003,1735,,,
+pharma,AstraZeneca,May 2022,2003,1728,,,
+pharma,AstraZeneca,Sep 2026,2003,1647,,,
+pharma,AstraZeneca,Apr 2023,2004,2362,,,
+pharma,AstraZeneca,Apr 2024,2004,2368,,,
+pharma,AstraZeneca,Apr 2025,2004,2377,,,
+pharma,AstraZeneca,Dec 2018,2004,1936,,,
+pharma,AstraZeneca,Dec 2019,2004,2493,,,
+pharma,AstraZeneca,May 2021,2004,2373,,,
+pharma,AstraZeneca,May 2022,2004,2360,,,
+pharma,AstraZeneca,Sep 2026,2004,2322,,,
+pharma,AstraZeneca,Apr 2023,2005,2629,,,
+pharma,AstraZeneca,Apr 2024,2005,2622,,,
+pharma,AstraZeneca,Apr 2025,2005,2629,,,
+pharma,AstraZeneca,Dec 2018,2005,2015,,,
+pharma,AstraZeneca,Dec 2019,2005,2747,,,
+pharma,AstraZeneca,May 2021,2005,2644,,,
+pharma,AstraZeneca,May 2022,2005,2636,,,
+pharma,AstraZeneca,Sep 2026,2005,2513,,,
+pharma,AstraZeneca,Apr 2023,2006,2888,,,
+pharma,AstraZeneca,Apr 2024,2006,2873,,,
+pharma,AstraZeneca,Apr 2025,2006,2882,,,
+pharma,AstraZeneca,Dec 2018,2006,2282,,,
+pharma,AstraZeneca,Dec 2019,2006,3044,,,
+pharma,AstraZeneca,May 2021,2006,2913,,,
+pharma,AstraZeneca,May 2022,2006,2910,,,
+pharma,AstraZeneca,Sep 2026,2006,2779,,,
+pharma,AstraZeneca,Apr 2023,2007,2777,,,
+pharma,AstraZeneca,Apr 2024,2007,2771,,,
+pharma,AstraZeneca,Apr 2025,2007,2786,,,
+pharma,AstraZeneca,Dec 2018,2007,2334,,,
+pharma,AstraZeneca,Dec 2019,2007,2922,,,
+pharma,AstraZeneca,May 2021,2007,2793,,,
+pharma,AstraZeneca,May 2022,2007,2799,,,
+pharma,AstraZeneca,Sep 2026,2007,2657,,,
+pharma,AstraZeneca,Apr 2023,2008,2589,,,
+pharma,AstraZeneca,Apr 2024,2008,2604,,,
+pharma,AstraZeneca,Apr 2025,2008,2608,,,
+pharma,AstraZeneca,Dec 2018,2008,2295,,,
+pharma,AstraZeneca,Dec 2019,2008,2718,,,
+pharma,AstraZeneca,May 2021,2008,2616,,,
+pharma,AstraZeneca,May 2022,2008,2631,,,
+pharma,AstraZeneca,Sep 2026,2008,2716,,,
+pharma,AstraZeneca,Apr 2023,2009,2606,,,
+pharma,AstraZeneca,Apr 2024,2009,2614,,,
+pharma,AstraZeneca,Apr 2025,2009,2617,,,
+pharma,AstraZeneca,Dec 2018,2009,2530,,,
+pharma,AstraZeneca,Dec 2019,2009,2888,,,
+pharma,AstraZeneca,May 2021,2009,2687,,,
+pharma,AstraZeneca,May 2022,2009,2679,,,
+pharma,AstraZeneca,Sep 2026,2009,2623,,,
+pharma,AstraZeneca,Apr 2023,2010,2700,,,
+pharma,AstraZeneca,Apr 2024,2010,2652,,,
+pharma,AstraZeneca,Apr 2025,2010,2648,,,
+pharma,AstraZeneca,Dec 2018,2010,2507,,,
+pharma,AstraZeneca,Dec 2019,2010,2720,,,
+pharma,AstraZeneca,May 2021,2010,2736,,,
+pharma,AstraZeneca,May 2022,2010,2722,,,
+pharma,AstraZeneca,Sep 2026,2010,2680,,,
+pharma,AstraZeneca,Apr 2023,2011,2942,,,
+pharma,AstraZeneca,Apr 2024,2011,2952,,,
+pharma,AstraZeneca,Apr 2025,2011,2937,,,
+pharma,AstraZeneca,Dec 2018,2011,2641,,,
+pharma,AstraZeneca,Dec 2019,2011,2911,,,
+pharma,AstraZeneca,May 2021,2011,2985,,,
+pharma,AstraZeneca,May 2022,2011,2975,,,
+pharma,AstraZeneca,Sep 2026,2011,3158,,,
+pharma,AstraZeneca,Apr 2023,2012,3213,1401.8,2850.4,TRUE
+pharma,AstraZeneca,Apr 2024,2012,3211,1401.8,2850.4,TRUE
+pharma,AstraZeneca,Apr 2025,2012,3205,1401.8,2850.4,TRUE
+pharma,AstraZeneca,Dec 2018,2012,3286,1401.8,2850.4,TRUE
+pharma,AstraZeneca,Dec 2019,2012,3545,1401.8,2850.4,TRUE
+pharma,AstraZeneca,May 2021,2012,3246,1401.8,2850.4,TRUE
+pharma,AstraZeneca,May 2022,2012,3223,1401.8,2850.4,TRUE
+pharma,AstraZeneca,Sep 2026,2012,3463,1401.8,2850.4,TRUE
+pharma,AstraZeneca,Apr 2023,2013,3187,1042.7,2294.4,TRUE
+pharma,AstraZeneca,Apr 2024,2013,3202,1042.7,2294.4,TRUE
+pharma,AstraZeneca,Apr 2025,2013,3200,1042.7,2294.4,TRUE
+pharma,AstraZeneca,Dec 2018,2013,3521,1042.7,2294.4,TRUE
+pharma,AstraZeneca,Dec 2019,2013,3576,1042.7,2294.4,TRUE
+pharma,AstraZeneca,May 2021,2013,3209,1042.7,2294.4,TRUE
+pharma,AstraZeneca,May 2022,2013,3188,1042.7,2294.4,TRUE
+pharma,AstraZeneca,Sep 2026,2013,3833,1042.7,2294.4,TRUE
+pharma,AstraZeneca,Apr 2023,2014,3167,900.6,2146.4,TRUE
+pharma,AstraZeneca,Apr 2024,2014,3184,900.6,2146.4,TRUE
+pharma,AstraZeneca,Apr 2025,2014,3183,900.6,2146.4,TRUE
+pharma,AstraZeneca,Dec 2018,2014,3401,900.6,2146.4,TRUE
+pharma,AstraZeneca,Dec 2019,2014,3673,900.6,2146.4,TRUE
+pharma,AstraZeneca,May 2021,2014,3187,900.6,2146.4,TRUE
+pharma,AstraZeneca,May 2022,2014,3166,900.6,2146.4,TRUE
+pharma,AstraZeneca,Sep 2026,2014,3809,900.6,2146.4,TRUE
+pharma,AstraZeneca,Apr 2023,2015,3391,816.1,2611.2,TRUE
+pharma,AstraZeneca,Apr 2024,2015,3431,816.1,2611.2,TRUE
+pharma,AstraZeneca,Apr 2025,2015,3428,816.1,2611.2,TRUE
+pharma,AstraZeneca,Dec 2018,2015,3306,816.1,2611.2,TRUE
+pharma,AstraZeneca,Dec 2019,2015,3607,816.1,2611.2,TRUE
+pharma,AstraZeneca,May 2021,2015,3428,816.1,2611.2,TRUE
+pharma,AstraZeneca,May 2022,2015,3411,816.1,2611.2,TRUE
+pharma,AstraZeneca,Sep 2026,2015,5163,816.1,2611.2,TRUE
+pharma,AstraZeneca,Apr 2023,2016,3757,688.7,2989.4,TRUE
+pharma,AstraZeneca,Apr 2024,2016,3813,688.7,2989.4,TRUE
+pharma,AstraZeneca,Apr 2025,2016,3806,688.7,2989.4,TRUE
+pharma,AstraZeneca,Dec 2018,2016,3723,688.7,2989.4,TRUE
+pharma,AstraZeneca,Dec 2019,2016,4125,688.7,2989.4,TRUE
+pharma,AstraZeneca,May 2021,2016,3810,688.7,2989.4,TRUE
+pharma,AstraZeneca,May 2022,2016,3786,688.7,2989.4,TRUE
+pharma,AstraZeneca,Sep 2026,2016,6049,688.7,2989.4,TRUE
+pharma,AstraZeneca,Apr 2023,2017,3230,-64.3,2437.1,TRUE
+pharma,AstraZeneca,Apr 2024,2017,3243,-64.3,2437.1,TRUE
+pharma,AstraZeneca,Apr 2025,2017,3232,-64.3,2437.1,TRUE
+pharma,AstraZeneca,Dec 2018,2017,4133,-64.3,2437.1,TRUE
+pharma,AstraZeneca,Dec 2019,2017,3979,-64.3,2437.1,TRUE
+pharma,AstraZeneca,May 2021,2017,3271,-64.3,2437.1,TRUE
+pharma,AstraZeneca,May 2022,2017,3237,-64.3,2437.1,TRUE
+pharma,AstraZeneca,Sep 2026,2017,5179,-64.3,2437.1,TRUE
+pharma,AstraZeneca,Apr 2023,2018,3034,881.4,3196,TRUE
+pharma,AstraZeneca,Apr 2024,2018,3119,881.4,3196,TRUE
+pharma,AstraZeneca,Apr 2025,2018,3108,881.4,3196,TRUE
+pharma,AstraZeneca,Dec 2019,2018,4435,881.4,3196,TRUE
+pharma,AstraZeneca,May 2021,2018,3300,881.4,3196,TRUE
+pharma,AstraZeneca,May 2022,2018,3031,881.4,3196,TRUE
+pharma,AstraZeneca,Sep 2026,2018,5608,881.4,3196,TRUE
+pharma,AstraZeneca,Apr 2023,2019,2902,1132.3,3590.4,TRUE
+pharma,AstraZeneca,Apr 2024,2019,2893,1132.3,3590.4,TRUE
+pharma,AstraZeneca,Apr 2025,2019,2891,1132.3,3590.4,TRUE
+pharma,AstraZeneca,May 2021,2019,3683,1132.3,3590.4,TRUE
+pharma,AstraZeneca,May 2022,2019,3066,1132.3,3590.4,TRUE
+pharma,AstraZeneca,Sep 2026,2019,5609,1132.3,3590.4,TRUE
+pharma,AstraZeneca,Apr 2023,2020,3058,1531,4354,TRUE
+pharma,AstraZeneca,Apr 2024,2020,2909,1531,4354,TRUE
+pharma,AstraZeneca,Apr 2025,2020,2893,1531,4354,TRUE
+pharma,AstraZeneca,May 2022,2020,3669,1531,4354,TRUE
+pharma,AstraZeneca,Sep 2026,2020,4603,1531,4354,TRUE
+pharma,AstraZeneca,Apr 2023,2021,3504,536,4275,TRUE
+pharma,AstraZeneca,Apr 2024,2021,2112,536,4275,TRUE
+pharma,AstraZeneca,Apr 2025,2021,2050,536,4275,TRUE
+pharma,AstraZeneca,Sep 2026,2021,4608,536,4275,TRUE
+pharma,AstraZeneca,Apr 2024,2022,2635,2551,6944,TRUE
+pharma,AstraZeneca,Apr 2025,2022,2659,2551,6944,TRUE
+pharma,AstraZeneca,Sep 2026,2022,4717,2551,6944,TRUE
+pharma,AstraZeneca,Apr 2025,2023,3210,3229,7589,TRUE
+pharma,AstraZeneca,Sep 2026,2023,6041,3229,7589,TRUE
+pharma,AstraZeneca,Sep 2026,2024,6204,4758,9091,TRUE
+pharma,GSK,Apr 2023,1998,2443,,,
+pharma,GSK,Apr 2024,1998,2432,,,
+pharma,GSK,Apr 2025,1998,2432,,,
+pharma,GSK,Dec 2018,1998,2370,,,
+pharma,GSK,Dec 2019,1998,2399,,,
+pharma,GSK,May 2021,1998,2353,,,
+pharma,GSK,May 2022,1998,2351,,,
+pharma,GSK,Sep 2026,1998,2356,,,
+pharma,GSK,Apr 2023,1999,2846,,,
+pharma,GSK,Apr 2024,1999,2845,,,
+pharma,GSK,Apr 2025,1999,2850,,,
+pharma,GSK,Dec 2018,1999,2518,,,
+pharma,GSK,Dec 2019,1999,2708,,,
+pharma,GSK,May 2021,1999,2702,,,
+pharma,GSK,May 2022,1999,2700,,,
+pharma,GSK,Sep 2026,1999,2698,,,
+pharma,GSK,Apr 2023,2000,3056,,,
+pharma,GSK,Apr 2024,2000,3049,,,
+pharma,GSK,Apr 2025,2000,3053,,,
+pharma,GSK,Dec 2018,2000,2505,,,
+pharma,GSK,Dec 2019,2000,2905,,,
+pharma,GSK,May 2021,2000,2903,,,
+pharma,GSK,May 2022,2000,2898,,,
+pharma,GSK,Sep 2026,2000,2908,,,
+pharma,GSK,Apr 2023,2001,2981,,,
+pharma,GSK,Apr 2024,2001,2976,,,
+pharma,GSK,Apr 2025,2001,2978,,,
+pharma,GSK,Dec 2018,2001,2647,,,
+pharma,GSK,Dec 2019,2001,2888,,,
+pharma,GSK,May 2021,2001,2835,,,
+pharma,GSK,May 2022,2001,2832,,,
+pharma,GSK,Sep 2026,2001,2903,,,
+pharma,GSK,Apr 2023,2002,3081,,,
+pharma,GSK,Apr 2024,2002,3068,,,
+pharma,GSK,Apr 2025,2002,3070,,,
+pharma,GSK,Dec 2018,2002,2586,,,
+pharma,GSK,Dec 2019,2002,2966,,,
+pharma,GSK,May 2021,2002,2907,,,
+pharma,GSK,May 2022,2002,2902,,,
+pharma,GSK,Sep 2026,2002,3005,,,
+pharma,GSK,Apr 2023,2003,3409,,,
+pharma,GSK,Apr 2024,2003,3414,,,
+pharma,GSK,Apr 2025,2003,3416,,,
+pharma,GSK,Dec 2018,2003,3043,,,
+pharma,GSK,Dec 2019,2003,3304,,,
+pharma,GSK,May 2021,2003,3245,,,
+pharma,GSK,May 2022,2003,3232,,,
+pharma,GSK,Sep 2026,2003,3304,,,
+pharma,GSK,Apr 2023,2004,3302,,,
+pharma,GSK,Apr 2024,2004,3308,,,
+pharma,GSK,Apr 2025,2004,3308,,,
+pharma,GSK,Dec 2018,2004,2607,,,
+pharma,GSK,Dec 2019,2004,3235,,,
+pharma,GSK,May 2021,2004,3147,,,
+pharma,GSK,May 2022,2004,3132,,,
+pharma,GSK,Sep 2026,2004,3227,,,
+pharma,GSK,Apr 2023,2005,3481,,,
+pharma,GSK,Apr 2024,2005,3475,,,
+pharma,GSK,Apr 2025,2005,3474,,,
+pharma,GSK,Dec 2018,2005,2718,,,
+pharma,GSK,Dec 2019,2005,3457,,,
+pharma,GSK,May 2021,2005,3333,,,
+pharma,GSK,May 2022,2005,3325,,,
+pharma,GSK,Sep 2026,2005,3683,,,
+pharma,GSK,Apr 2023,2006,3878,,,
+pharma,GSK,Apr 2024,2006,3864,,,
+pharma,GSK,Apr 2025,2006,3863,,,
+pharma,GSK,Dec 2018,2006,2970,,,
+pharma,GSK,Dec 2019,2006,3881,,,
+pharma,GSK,May 2021,2006,3746,,,
+pharma,GSK,May 2022,2006,3752,,,
+pharma,GSK,Sep 2026,2006,4144,,,
+pharma,GSK,Apr 2023,2007,4172,,,
+pharma,GSK,Apr 2024,2007,4173,,,
+pharma,GSK,Apr 2025,2007,4170,,,
+pharma,GSK,Dec 2018,2007,3367,,,
+pharma,GSK,Dec 2019,2007,4075,,,
+pharma,GSK,May 2021,2007,3991,,,
+pharma,GSK,May 2022,2007,4006,,,
+pharma,GSK,Sep 2026,2007,4307,,,
+pharma,GSK,Apr 2023,2008,4858,,,
+pharma,GSK,Apr 2024,2008,4880,,,
+pharma,GSK,Apr 2025,2008,4881,,,
+pharma,GSK,Dec 2018,2008,4420,,,
+pharma,GSK,Dec 2019,2008,4835,,,
+pharma,GSK,May 2021,2008,4671,,,
+pharma,GSK,May 2022,2008,4688,,,
+pharma,GSK,Sep 2026,2008,5087,,,
+pharma,GSK,Apr 2023,2009,4508,,,
+pharma,GSK,Apr 2024,2009,4520,,,
+pharma,GSK,Apr 2025,2009,4518,,,
+pharma,GSK,Dec 2018,2009,4267,,,
+pharma,GSK,Dec 2019,2009,4480,,,
+pharma,GSK,May 2021,2009,4420,,,
+pharma,GSK,May 2022,2009,4427,,,
+pharma,GSK,Sep 2026,2009,4752,,,
+pharma,GSK,Apr 2023,2010,4440,,,
+pharma,GSK,Apr 2024,2010,4384,,,
+pharma,GSK,Apr 2025,2010,4384,,,
+pharma,GSK,Dec 2018,2010,4273,,,
+pharma,GSK,Dec 2019,2010,4341,,,
+pharma,GSK,May 2021,2010,4272,,,
+pharma,GSK,May 2022,2010,4269,,,
+pharma,GSK,Sep 2026,2010,4449,,,
+pharma,GSK,Apr 2023,2011,4095,,,
+pharma,GSK,Apr 2024,2011,4105,,,
+pharma,GSK,Apr 2025,2011,4108,,,
+pharma,GSK,Dec 2018,2011,3966,,,
+pharma,GSK,Dec 2019,2011,4073,,,
+pharma,GSK,May 2021,2011,3947,,,
+pharma,GSK,May 2022,2011,3943,,,
+pharma,GSK,Sep 2026,2011,4160,,,
+pharma,GSK,Apr 2023,2012,3709,1651.1,2692.9,TRUE
+pharma,GSK,Apr 2024,2012,3709,1651.1,2692.9,TRUE
+pharma,GSK,Apr 2025,2012,3711,1651.1,2692.9,TRUE
+pharma,GSK,Dec 2018,2012,4070,1651.1,2692.9,TRUE
+pharma,GSK,Dec 2019,2012,3972,1651.1,2692.9,TRUE
+pharma,GSK,May 2021,2012,3798,1651.1,2692.9,TRUE
+pharma,GSK,May 2022,2012,3833,1651.1,2692.9,TRUE
+pharma,GSK,Sep 2026,2012,3737,1651.1,2692.9,TRUE
+pharma,GSK,Apr 2023,2013,3864,1903.8,2901,TRUE
+pharma,GSK,Apr 2024,2013,3872,1903.8,2901,TRUE
+pharma,GSK,Apr 2025,2013,3874,1903.8,2901,TRUE
+pharma,GSK,Dec 2018,2013,3779,1903.8,2901,TRUE
+pharma,GSK,Dec 2019,2013,4018,1903.8,2901,TRUE
+pharma,GSK,May 2021,2013,3929,1903.8,2901,TRUE
+pharma,GSK,May 2022,2013,3962,1903.8,2901,TRUE
+pharma,GSK,Sep 2026,2013,4141,1903.8,2901,TRUE
+pharma,GSK,Apr 2023,2014,3919,1828.6,2837.2,TRUE
+pharma,GSK,Apr 2024,2014,3925,1828.6,2837.2,TRUE
+pharma,GSK,Apr 2025,2014,3928,1828.6,2837.2,TRUE
+pharma,GSK,Dec 2018,2014,3744,1828.6,2837.2,TRUE
+pharma,GSK,Dec 2019,2014,4077,1828.6,2837.2,TRUE
+pharma,GSK,May 2021,2014,3906,1828.6,2837.2,TRUE
+pharma,GSK,May 2022,2014,3972,1828.6,2837.2,TRUE
+pharma,GSK,Sep 2026,2014,4405,1828.6,2837.2,TRUE
+pharma,GSK,Apr 2023,2015,3844,1656.1,2626.4,TRUE
+pharma,GSK,Apr 2024,2015,3872,1656.1,2626.4,TRUE
+pharma,GSK,Apr 2025,2015,3875,1656.1,2626.4,TRUE
+pharma,GSK,Dec 2018,2015,3683,1656.1,2626.4,TRUE
+pharma,GSK,Dec 2019,2015,4187,1656.1,2626.4,TRUE
+pharma,GSK,May 2021,2015,3870,1656.1,2626.4,TRUE
+pharma,GSK,May 2022,2015,3857,1656.1,2626.4,TRUE
+pharma,GSK,Sep 2026,2015,4350,1656.1,2626.4,TRUE
+pharma,GSK,Apr 2023,2016,4234,1672.7,2619.7,TRUE
+pharma,GSK,Apr 2024,2016,4262,1672.7,2619.7,TRUE
+pharma,GSK,Apr 2025,2016,4265,1672.7,2619.7,TRUE
+pharma,GSK,Dec 2018,2016,3948,1672.7,2619.7,TRUE
+pharma,GSK,Dec 2019,2016,4562,1672.7,2619.7,TRUE
+pharma,GSK,May 2021,2016,4265,1672.7,2619.7,TRUE
+pharma,GSK,May 2022,2016,4263,1672.7,2619.7,TRUE
+pharma,GSK,Sep 2026,2016,4766,1672.7,2619.7,TRUE
+pharma,GSK,Apr 2023,2017,4472,1654.2,2672.3,TRUE
+pharma,GSK,Apr 2024,2017,4486,1654.2,2672.3,TRUE
+pharma,GSK,Apr 2025,2017,4488,1654.2,2672.3,TRUE
+pharma,GSK,Dec 2018,2017,3821,1654.2,2672.3,TRUE
+pharma,GSK,Dec 2019,2017,4675,1654.2,2672.3,TRUE
+pharma,GSK,May 2021,2017,4552,1654.2,2672.3,TRUE
+pharma,GSK,May 2022,2017,4478,1654.2,2672.3,TRUE
+pharma,GSK,Sep 2026,2017,4901,1654.2,2672.3,TRUE
+pharma,GSK,Apr 2023,2018,4606,1785.6,2779.2,TRUE
+pharma,GSK,Apr 2024,2018,4665,1785.6,2779.2,TRUE
+pharma,GSK,Apr 2025,2018,4669,1785.6,2779.2,TRUE
+pharma,GSK,Dec 2019,2018,5018,1785.6,2779.2,TRUE
+pharma,GSK,May 2021,2018,4469,1785.6,2779.2,TRUE
+pharma,GSK,May 2022,2018,4601,1785.6,2779.2,TRUE
+pharma,GSK,Sep 2026,2018,5206,1785.6,2779.2,TRUE
+pharma,GSK,Apr 2023,2019,5125,1967,3008.4,TRUE
+pharma,GSK,Apr 2024,2019,5110,1967,3008.4,TRUE
+pharma,GSK,Apr 2025,2019,5113,1967,3008.4,TRUE
+pharma,GSK,May 2021,2019,4785,1967,3008.4,TRUE
+pharma,GSK,May 2022,2019,4779,1967,3008.4,TRUE
+pharma,GSK,Sep 2026,2019,6423,1967,3008.4,TRUE
+pharma,GSK,Apr 2023,2020,5132,1508.2,2692.5,TRUE
+pharma,GSK,Apr 2024,2020,6084,1508.2,2692.5,TRUE
+pharma,GSK,Apr 2025,2020,6048,1508.2,2692.5,TRUE
+pharma,GSK,May 2022,2020,4982,1508.2,2692.5,TRUE
+pharma,GSK,Sep 2026,2020,7592,1508.2,2692.5,TRUE
+pharma,GSK,Apr 2023,2021,5607,1497.3,2832.7,TRUE
+pharma,GSK,Apr 2024,2021,6184,1497.3,2832.7,TRUE
+pharma,GSK,Apr 2025,2021,6372,1497.3,2832.7,TRUE
+pharma,GSK,Sep 2026,2021,8032,1497.3,2832.7,TRUE
+pharma,GSK,Apr 2024,2022,6121,1537.8,2897.2,TRUE
+pharma,GSK,Apr 2025,2022,6170,1537.8,2897.2,TRUE
+pharma,GSK,Sep 2026,2022,7999,1537.8,2897.2,TRUE
+pharma,GSK,Apr 2025,2023,7675,1622.3,3010.6,TRUE
+pharma,GSK,Sep 2026,2023,7905,1622.3,3010.6,TRUE
+pharma,GSK,Sep 2026,2024,8440,2155.1,3688.8,TRUE
+pharma,Unexplained,Apr 2023,1998,172,,,
+pharma,Unexplained,Apr 2024,1998,171,,,
+pharma,Unexplained,Apr 2025,1998,170,,,
+pharma,Unexplained,Dec 2018,1998,167,,,
+pharma,Unexplained,Dec 2019,1998,149,,,
+pharma,Unexplained,May 2021,1998,174,,,
+pharma,Unexplained,May 2022,1998,174,,,
+pharma,Unexplained,Sep 2026,1998,127,,,
+pharma,Unexplained,Apr 2023,1999,174,,,
+pharma,Unexplained,Apr 2024,1999,173,,,
+pharma,Unexplained,Apr 2025,1999,173,,,
+pharma,Unexplained,Dec 2018,1999,165,,,
+pharma,Unexplained,Dec 2019,1999,167,,,
+pharma,Unexplained,May 2021,1999,176,,,
+pharma,Unexplained,May 2022,1999,176,,,
+pharma,Unexplained,Sep 2026,1999,138,,,
+pharma,Unexplained,Apr 2023,2000,174,,,
+pharma,Unexplained,Apr 2024,2000,173,,,
+pharma,Unexplained,Apr 2025,2000,174,,,
+pharma,Unexplained,Dec 2018,2000,160,,,
+pharma,Unexplained,Dec 2019,2000,180,,,
+pharma,Unexplained,May 2021,2000,177,,,
+pharma,Unexplained,May 2022,2000,175,,,
+pharma,Unexplained,Sep 2026,2000,146,,,
+pharma,Unexplained,Apr 2023,2001,143,,,
+pharma,Unexplained,Apr 2024,2001,143,,,
+pharma,Unexplained,Apr 2025,2001,143,,,
+pharma,Unexplained,Dec 2018,2001,143,,,
+pharma,Unexplained,Dec 2019,2001,173,,,
+pharma,Unexplained,May 2021,2001,145,,,
+pharma,Unexplained,May 2022,2001,145,,,
+pharma,Unexplained,Sep 2026,2001,140,,,
+pharma,Unexplained,Apr 2023,2002,149,,,
+pharma,Unexplained,Apr 2024,2002,148,,,
+pharma,Unexplained,Apr 2025,2002,149,,,
+pharma,Unexplained,Dec 2018,2002,147,,,
+pharma,Unexplained,Dec 2019,2002,187,,,
+pharma,Unexplained,May 2021,2002,150,,,
+pharma,Unexplained,May 2022,2002,149,,,
+pharma,Unexplained,Sep 2026,2002,142,,,
+pharma,Unexplained,Apr 2023,2003,133,,,
+pharma,Unexplained,Apr 2024,2003,133,,,
+pharma,Unexplained,Apr 2025,2003,133,,,
+pharma,Unexplained,Dec 2018,2003,136,,,
+pharma,Unexplained,Dec 2019,2003,172,,,
+pharma,Unexplained,May 2021,2003,136,,,
+pharma,Unexplained,May 2022,2003,134,,,
+pharma,Unexplained,Sep 2026,2003,127,,,
+pharma,Unexplained,Apr 2023,2004,117,,,
+pharma,Unexplained,Apr 2024,2004,117,,,
+pharma,Unexplained,Apr 2025,2004,117,,,
+pharma,Unexplained,Dec 2018,2004,110,,,
+pharma,Unexplained,Dec 2019,2004,142,,,
+pharma,Unexplained,May 2021,2004,118,,,
+pharma,Unexplained,May 2022,2004,117,,,
+pharma,Unexplained,Sep 2026,2004,115,,,
+pharma,Unexplained,Apr 2023,2005,123,,,
+pharma,Unexplained,Apr 2024,2005,123,,,
+pharma,Unexplained,Apr 2025,2005,123,,,
+pharma,Unexplained,Dec 2018,2005,110,,,
+pharma,Unexplained,Dec 2019,2005,147,,,
+pharma,Unexplained,May 2021,2005,124,,,
+pharma,Unexplained,May 2022,2005,124,,,
+pharma,Unexplained,Sep 2026,2005,119,,,
+pharma,Unexplained,Apr 2023,2006,141,,,
+pharma,Unexplained,Apr 2024,2006,141,,,
+pharma,Unexplained,Apr 2025,2006,142,,,
+pharma,Unexplained,Dec 2018,2006,125,,,
+pharma,Unexplained,Dec 2019,2006,169,,,
+pharma,Unexplained,May 2021,2006,145,,,
+pharma,Unexplained,May 2022,2006,145,,,
+pharma,Unexplained,Sep 2026,2006,138,,,
+pharma,Unexplained,Apr 2023,2007,144,,,
+pharma,Unexplained,Apr 2024,2007,144,,,
+pharma,Unexplained,Apr 2025,2007,144,,,
+pharma,Unexplained,Dec 2018,2007,137,,,
+pharma,Unexplained,Dec 2019,2007,154,,,
+pharma,Unexplained,May 2021,2007,146,,,
+pharma,Unexplained,May 2022,2007,146,,,
+pharma,Unexplained,Sep 2026,2007,132,,,
+pharma,Unexplained,Apr 2023,2008,134,,,
+pharma,Unexplained,Apr 2024,2008,134,,,
+pharma,Unexplained,Apr 2025,2008,134,,,
+pharma,Unexplained,Dec 2018,2008,131,,,
+pharma,Unexplained,Dec 2019,2008,139,,,
+pharma,Unexplained,May 2021,2008,134,,,
+pharma,Unexplained,May 2022,2008,134,,,
+pharma,Unexplained,Sep 2026,2008,122,,,
+pharma,Unexplained,Apr 2023,2009,140,,,
+pharma,Unexplained,Apr 2024,2009,140,,,
+pharma,Unexplained,Apr 2025,2009,139,,,
+pharma,Unexplained,Dec 2018,2009,140,,,
+pharma,Unexplained,Dec 2019,2009,142,,,
+pharma,Unexplained,May 2021,2009,142,,,
+pharma,Unexplained,May 2022,2009,143,,,
+pharma,Unexplained,Sep 2026,2009,126,,,
+pharma,Unexplained,Apr 2023,2010,112,,,
+pharma,Unexplained,Apr 2024,2010,112,,,
+pharma,Unexplained,Apr 2025,2010,111,,,
+pharma,Unexplained,Dec 2018,2010,116,,,
+pharma,Unexplained,Dec 2019,2010,112,,,
+pharma,Unexplained,May 2021,2010,113,,,
+pharma,Unexplained,May 2022,2010,113,,,
+pharma,Unexplained,Sep 2026,2010,102,,,
+pharma,Unexplained,Apr 2023,2011,76,,,
+pharma,Unexplained,Apr 2024,2011,76,,,
+pharma,Unexplained,Apr 2025,2011,77,,,
+pharma,Unexplained,Dec 2018,2011,113,,,
+pharma,Unexplained,Dec 2019,2011,117,,,
+pharma,Unexplained,May 2021,2011,78,,,
+pharma,Unexplained,May 2022,2011,79,,,
+pharma,Unexplained,Sep 2026,2011,68,,,
+pharma,Unexplained,Apr 2023,2012,58,,,
+pharma,Unexplained,Apr 2024,2012,59,,,
+pharma,Unexplained,Apr 2025,2012,58,,,
+pharma,Unexplained,Dec 2018,2012,69,,,
+pharma,Unexplained,Dec 2019,2012,77,,,
+pharma,Unexplained,May 2021,2012,57,,,
+pharma,Unexplained,May 2022,2012,57,,,
+pharma,Unexplained,Sep 2026,2012,57,,,
+pharma,Unexplained,Apr 2023,2013,97,,,
+pharma,Unexplained,Apr 2024,2013,97,,,
+pharma,Unexplained,Apr 2025,2013,96,,,
+pharma,Unexplained,Dec 2018,2013,78,,,
+pharma,Unexplained,Dec 2019,2013,100,,,
+pharma,Unexplained,May 2021,2013,93,,,
+pharma,Unexplained,May 2022,2013,98,,,
+pharma,Unexplained,Sep 2026,2013,92,,,
+pharma,Unexplained,Apr 2023,2014,97,,,
+pharma,Unexplained,Apr 2024,2014,96,,,
+pharma,Unexplained,Apr 2025,2014,96,,,
+pharma,Unexplained,Dec 2018,2014,95,,,
+pharma,Unexplained,Dec 2019,2014,109,,,
+pharma,Unexplained,May 2021,2014,91,,,
+pharma,Unexplained,May 2022,2014,95,,,
+pharma,Unexplained,Sep 2026,2014,91,,,
+pharma,Unexplained,Apr 2023,2015,159,,,
+pharma,Unexplained,Apr 2024,2015,158,,,
+pharma,Unexplained,Apr 2025,2015,159,,,
+pharma,Unexplained,Dec 2018,2015,178,,,
+pharma,Unexplained,Dec 2019,2015,140,,,
+pharma,Unexplained,May 2021,2015,167,,,
+pharma,Unexplained,May 2022,2015,161,,,
+pharma,Unexplained,Sep 2026,2015,360,,,
+pharma,Unexplained,Apr 2023,2016,172,,,
+pharma,Unexplained,Apr 2024,2016,172,,,
+pharma,Unexplained,Apr 2025,2016,172,,,
+pharma,Unexplained,Dec 2018,2016,200,,,
+pharma,Unexplained,Dec 2019,2016,154,,,
+pharma,Unexplained,May 2021,2016,183,,,
+pharma,Unexplained,May 2022,2016,175,,,
+pharma,Unexplained,Sep 2026,2016,609,,,
+pharma,Unexplained,Apr 2023,2017,174,,,
+pharma,Unexplained,Apr 2024,2017,173,,,
+pharma,Unexplained,Apr 2025,2017,173,,,
+pharma,Unexplained,Dec 2018,2017,127,,,
+pharma,Unexplained,Dec 2019,2017,156,,,
+pharma,Unexplained,May 2021,2017,178,,,
+pharma,Unexplained,May 2022,2017,174,,,
+pharma,Unexplained,Sep 2026,2017,353,,,
+pharma,Unexplained,Apr 2023,2018,164,,,
+pharma,Unexplained,Apr 2024,2018,165,,,
+pharma,Unexplained,Apr 2025,2018,165,,,
+pharma,Unexplained,Dec 2019,2018,155,,,
+pharma,Unexplained,May 2021,2018,163,,,
+pharma,Unexplained,May 2022,2018,176,,,
+pharma,Unexplained,Sep 2026,2018,564,,,
+pharma,Unexplained,Apr 2023,2019,212,,,
+pharma,Unexplained,Apr 2024,2019,211,,,
+pharma,Unexplained,Apr 2025,2019,212,,,
+pharma,Unexplained,May 2021,2019,151,,,
+pharma,Unexplained,May 2022,2019,189,,,
+pharma,Unexplained,Sep 2026,2019,465,,,
+pharma,Unexplained,Apr 2023,2020,234,,,
+pharma,Unexplained,Apr 2024,2020,269,,,
+pharma,Unexplained,Apr 2025,2020,269,,,
+pharma,Unexplained,May 2022,2020,179,,,
+pharma,Unexplained,Sep 2026,2020,2442,,,
+pharma,Unexplained,Apr 2023,2021,229,,,
+pharma,Unexplained,Apr 2024,2021,280,,,
+pharma,Unexplained,Apr 2025,2021,300,,,
+pharma,Unexplained,Sep 2026,2021,2194,,,
+pharma,Unexplained,Apr 2024,2022,379,,,
+pharma,Unexplained,Apr 2025,2022,393,,,
+pharma,Unexplained,Sep 2026,2022,3486,,,
+pharma,Unexplained,Apr 2025,2023,226,,,
+pharma,Unexplained,Sep 2026,2023,1899,,,
+pharma,Unexplained,Sep 2026,2024,2612,,,

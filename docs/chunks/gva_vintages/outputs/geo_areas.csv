@@ -1,0 +1,1042 @@
+break_name,level,side,code,name,group,type,series
+NUTS 2013 to NUTS 2016,2,old,UKC1,Tees Valley and Durham,1,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKC2,Northumberland and Tyne and Wear,2,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKD1,Cumbria,3,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKD3,Greater Manchester,4,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKD4,Lancashire,5,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKD6,Cheshire,6,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKD7,Merseyside,7,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKE1,East Yorkshire and Northern Lincolnshire,8,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKE2,North Yorkshire,9,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKE3,South Yorkshire,10,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKE4,West Yorkshire,11,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKF1,Derbyshire and Nottinghamshire,12,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKF2,"Leicestershire, Rutland and Northamptonshire",13,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKF3,Lincolnshire,14,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKG1,"Herefordshire, Worcestershire and Warwickshire",15,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKG2,Shropshire and Staffordshire,16,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKG3,West Midlands,17,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKH1,East Anglia,18,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKH2,Bedfordshire and Hertfordshire,19,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKH3,Essex,20,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKI3,Inner London - West,21,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKI4,Inner London - East,22,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKI5,Outer London - East and North East,23,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKI6,Outer London - South,24,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKI7,Outer London - West and North West,25,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",26,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKJ2,"Surrey, East and West Sussex",27,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKJ3,Hampshire and Isle of Wight,28,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKJ4,Kent,29,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKK1,"Gloucestershire, Wiltshire and Bristol/Bath area",30,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKK2,Dorset and Somerset,31,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKK3,Cornwall and Isles of Scilly,32,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKK4,Devon,33,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKL1,West Wales and The Valleys,34,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKL2,East Wales,35,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKM2,Eastern Scotland,36,tangled,only within its group
+NUTS 2013 to NUTS 2016,2,old,UKM3,South Western Scotland,36,tangled,only within its group
+NUTS 2013 to NUTS 2016,2,old,UKM5,North Eastern Scotland,37,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKM6,Highlands and Islands,38,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,old,UKN0,Northern Ireland,39,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKC,North East,1,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKD,North West,2,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKE,Yorkshire and The Humber,3,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKF,East Midlands,4,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKG,West Midlands,5,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKH,East of England,6,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKI,London,7,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKJ,South East,8,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKK,South West,9,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKL,Wales,10,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKM,Scotland,11,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,old,UKN,Northern Ireland,12,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC11,Hartlepool and Stockton-on-Tees,1,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC12,South Teesside,2,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC13,Darlington,3,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC14,Durham CC,4,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC21,Northumberland,5,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC22,Tyneside,6,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKC23,Sunderland,7,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD11,West Cumbria,8,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD12,East Cumbria,9,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD33,Manchester,10,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD34,Greater Manchester South West,11,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD35,Greater Manchester South East,12,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD36,Greater Manchester North West,13,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD37,Greater Manchester North East,14,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD41,Blackburn with Darwen,15,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD42,Blackpool,16,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD44,Lancaster and Wyre,17,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD45,Mid Lancashire,18,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD46,East Lancashire,19,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD47,Chorley and West Lancashire,20,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD61,Warrington,21,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD62,Cheshire East,22,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD63,Cheshire West and Chester,23,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD71,East Merseyside,24,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD72,Liverpool,25,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD73,Sefton,26,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKD74,Wirral,27,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE11,"Kingston upon Hull, City of",28,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE12,East Riding of Yorkshire,29,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE13,North and North East Lincolnshire,30,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE21,York,31,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE22,North Yorkshire CC,32,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE31,"Barnsley, Doncaster and Rotherham",33,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE32,Sheffield,34,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE41,Bradford,35,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE42,Leeds,36,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE44,Calderdale and Kirklees,37,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKE45,Wakefield,38,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF11,Derby,39,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF12,East Derbyshire,40,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF13,South and West Derbyshire,41,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF14,Nottingham,42,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF15,North Nottinghamshire,43,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF16,South Nottinghamshire,44,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF21,Leicester,45,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF22,Leicestershire CC and Rutland,46,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF24,West Northamptonshire,47,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF25,North Northamptonshire,48,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKF30,Lincolnshire,49,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG11,"Herefordshire, County of",50,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG12,Worcestershire,51,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG13,Warwickshire,52,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG21,Telford and Wrekin,53,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG22,Shropshire CC,54,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG23,Stoke-on-Trent,55,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG24,Staffordshire CC,56,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG31,Birmingham,57,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG32,Solihull,58,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG33,Coventry,59,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG36,Dudley,60,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG37,Sandwell,61,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG38,Walsall,62,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKG39,Wolverhampton,63,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH11,Peterborough,64,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH12,Cambridgeshire CC,65,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH14,Suffolk,66,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH15,Norwich and East Norfolk,67,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH16,North and West Norfolk,68,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH17,Breckland and South Norfolk,69,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH21,Luton,70,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH23,Hertfordshire,71,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH24,Bedford,72,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH25,Central Bedfordshire,73,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH31,Southend-on-Sea,74,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH32,Thurrock,75,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH34,Essex Haven Gateway,76,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH35,West Essex,77,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH36,Heart of Essex,78,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKH37,Essex Thames Gateway,79,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI31,Camden and City of London,80,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI32,Westminster,81,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI33,Kensington & Chelsea and Hammersmith & Fulham,82,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI34,Wandsworth,83,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI41,Hackney and Newham,84,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI42,Tower Hamlets,85,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI43,Haringey and Islington,86,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI44,Lewisham and Southwark,87,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI45,Lambeth,88,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI51,Bexley and Greenwich,89,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI52,Barking & Dagenham and Havering,90,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI53,Redbridge and Waltham Forest,91,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI54,Enfield,92,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI61,Bromley,93,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI62,Croydon,94,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI63,"Merton, Kingston upon Thames and Sutton",95,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI71,Barnet,96,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI72,Brent,97,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI73,Ealing,98,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI74,Harrow and Hillingdon,99,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKI75,Hounslow and Richmond upon Thames,100,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ11,Berkshire,101,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ12,Milton Keynes,102,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ13,Buckinghamshire CC,103,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ14,Oxfordshire,104,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ21,Brighton and Hove,105,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ22,East Sussex CC,106,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ25,West Surrey,107,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ26,East Surrey,108,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ27,West Sussex (South West),109,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ28,West Sussex (North East),110,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ31,Portsmouth,111,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ32,Southampton,112,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ34,Isle of Wight,113,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ35,South Hampshire,114,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ36,Central Hampshire,115,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ37,North Hampshire,116,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ41,Medway,117,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ43,Kent Thames Gateway,118,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ44,East Kent,119,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ45,Mid Kent,120,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKJ46,West Kent,121,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK11,"Bristol, City of",122,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",123,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK13,Gloucestershire,124,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK14,Swindon,125,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK15,Wiltshire,126,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK21,Bournemouth and Poole,127,tangled,only within its group
+NUTS 2016 to ITL 2021,3,old,UKK22,Dorset CC,127,tangled,only within its group
+NUTS 2016 to ITL 2021,3,old,UKK23,Somerset,128,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK30,Cornwall and Isles of Scilly,129,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK41,Plymouth,130,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK42,Torbay,131,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKK43,Devon CC,132,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL11,Isle of Anglesey,133,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL12,Gwynedd,134,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL13,Conwy and Denbighshire,135,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL14,South West Wales,136,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL15,Central Valleys,137,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL16,Gwent Valleys,138,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL17,Bridgend and Neath Port Talbot,139,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL18,Swansea,140,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL21,Monmouthshire and Newport,141,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL22,Cardiff and Vale of Glamorgan,142,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL23,Flintshire and Wrexham,143,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKL24,Powys,144,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM50,Aberdeen City and Aberdeenshire,145,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM61,Caithness & Sutherland and Ross & Cromarty,146,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM62,"Inverness & Nairn and Moray, Badenoch & Strathspey",147,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM63,"Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute",148,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM64,Na h-Eileanan Siar (Western Isles),149,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM65,Orkney Islands,150,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM66,Shetland Islands,151,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM71,Angus and Dundee City,152,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM72,Clackmannanshire and Fife,153,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM73,East Lothian and Midlothian,154,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM75,"Edinburgh, City of",155,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM76,Falkirk,156,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM77,Perth & Kinross and Stirling,157,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM78,West Lothian,158,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM81,"East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond",159,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM82,Glasgow City,160,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM83,"Inverclyde, East Renfrewshire and Renfrewshire",161,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM84,North Lanarkshire,162,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM91,Scottish Borders,163,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM92,Dumfries & Galloway,164,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM93,East Ayrshire and North Ayrshire mainland,165,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM94,South Ayrshire,166,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKM95,South Lanarkshire,167,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN06,Belfast,168,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN07,"Armagh City, Banbridge and Craigavon",169,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN08,"Newry, Mourne and Down",170,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN09,Ards and North Down,171,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN10,Derry City and Strabane,172,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN11,Mid Ulster,173,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN12,Causeway Coast and Glens,174,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN13,Antrim and Newtownabbey,175,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN14,Lisburn and Castlereagh,176,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN15,Mid and East Antrim,177,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,old,UKN16,Fermanagh and Omagh,178,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKC1,Tees Valley and Durham,1,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKC2,Northumberland and Tyne and Wear,2,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKD1,Cumbria,3,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKD3,Greater Manchester,4,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKD4,Lancashire,5,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKD6,Cheshire,6,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKD7,Merseyside,7,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKE1,East Yorkshire and Northern Lincolnshire,8,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKE2,North Yorkshire,9,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKE3,South Yorkshire,10,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKE4,West Yorkshire,11,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKF1,Derbyshire and Nottinghamshire,12,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKF2,"Leicestershire, Rutland and Northamptonshire",13,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKF3,Lincolnshire,14,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKG1,"Herefordshire, Worcestershire and Warwickshire",15,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKG2,Shropshire and Staffordshire,16,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKG3,West Midlands,17,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKH1,East Anglia,18,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKH2,Bedfordshire and Hertfordshire,19,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKH3,Essex,20,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKI3,Inner London - West,21,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKI4,Inner London - East,22,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKI5,Outer London - East and North East,23,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKI6,Outer London - South,24,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKI7,Outer London - West and North West,25,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",26,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKJ2,"Surrey, East and West Sussex",27,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKJ3,Hampshire and Isle of Wight,28,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKJ4,Kent,29,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKK1,"Gloucestershire, Wiltshire and Bath/Bristol area",30,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKK2,Dorset and Somerset,31,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKK3,Cornwall and Isles of Scilly,32,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKK4,Devon,33,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKL1,West Wales and The Valleys,34,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKL2,East Wales,35,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKM5,North Eastern Scotland,36,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKM6,Highlands and Islands,37,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKM7,Eastern Scotland,38,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKM8,West Central Scotland,39,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKM9,Southern Scotland,40,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,old,UKN0,Northern Ireland,41,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKC,North East,1,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKD,North West,2,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKE,Yorkshire and The Humber,3,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKF,East Midlands,4,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKG,West Midlands,5,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKH,East of England,6,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKI,London,7,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKJ,South East,8,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKK,South West,9,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKL,Wales,10,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKM,Scotland,11,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,old,UKN,Northern Ireland,12,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC11,Hartlepool and Stockton-on-Tees,1,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC12,South Teesside,2,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC13,Darlington,3,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC14,Durham,4,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC21,Northumberland,5,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC22,Tyneside,6,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLC23,Sunderland,7,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD11,West Cumbria,8,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLD12,East Cumbria,8,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLD33,Manchester,9,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD34,Greater Manchester South West,10,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD35,Greater Manchester South East,11,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD36,Greater Manchester North West,12,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD37,Greater Manchester North East,13,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD41,Blackburn with Darwen,14,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD42,Blackpool,15,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD44,Lancaster and Wyre,16,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD45,Mid Lancashire,17,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD46,East Lancashire,18,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD47,Chorley and West Lancashire,19,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD61,Warrington,20,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD62,Cheshire East,21,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD63,Cheshire West and Chester,22,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD71,East Merseyside,23,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD72,Liverpool,24,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD73,Sefton,25,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLD74,Wirral,26,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE11,"Kingston upon Hull, City of",27,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE12,East Riding of Yorkshire,28,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE13,North and North East Lincolnshire,29,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE21,York,30,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE22,North Yorkshire CC,31,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE31,"Barnsley, Doncaster and Rotherham",32,split,only within its group
+ITL 2021 to ITL 2025,3,old,TLE32,Sheffield,33,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE41,Bradford,34,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE42,Leeds,35,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE44,Calderdale and Kirklees,36,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLE45,Wakefield,37,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF11,Derby,38,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF12,East Derbyshire,39,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF13,South and West Derbyshire,40,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF14,Nottingham,41,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF15,North Nottinghamshire,42,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF16,South Nottinghamshire,43,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF21,Leicester,44,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF22,Leicestershire CC and Rutland,45,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF24,West Northamptonshire,46,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF25,North Northamptonshire,47,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLF30,Lincolnshire CC,48,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG11,"Herefordshire, County of",49,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG12,Worcestershire CC,50,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG13,Warwickshire CC,51,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG21,Telford and Wrekin,52,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG22,Shropshire,53,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG23,Stoke-on-Trent,54,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG24,Staffordshire CC,55,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG31,Birmingham,56,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG32,Solihull,57,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG33,Coventry,58,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG36,Dudley,59,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG37,Sandwell,60,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG38,Walsall,61,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLG39,Wolverhampton,62,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH11,Peterborough,63,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH12,Cambridgeshire CC,64,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH14,Suffolk CC,65,split,only within its group
+ITL 2021 to ITL 2025,3,old,TLH15,Norwich and East Norfolk,66,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH16,North and West Norfolk,67,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH17,Breckland and South Norfolk,68,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH21,Luton,69,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH23,Hertfordshire CC,70,split,only within its group
+ITL 2021 to ITL 2025,3,old,TLH24,Bedford,71,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH25,Central Bedfordshire,72,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH31,Southend-on-Sea,73,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH32,Thurrock,74,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH34,Essex Haven Gateway,75,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH35,West Essex,76,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH36,Heart of Essex,77,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLH37,Essex Thames Gateway,78,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI31,Camden and City of London,79,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLI32,Westminster,79,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLI33,Kensington & Chelsea and Hammersmith & Fulham,80,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI34,Wandsworth,81,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI41,Hackney and Newham,82,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI42,Tower Hamlets,83,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI43,Haringey and Islington,84,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI44,Lewisham and Southwark,85,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI45,Lambeth,86,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI51,Bexley and Greenwich,87,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI52,Barking & Dagenham and Havering,88,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI53,Redbridge and Waltham Forest,89,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI54,Enfield,90,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI61,Bromley,91,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI62,Croydon,92,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI63,"Merton, Kingston upon Thames and Sutton",93,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI71,Barnet,94,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI72,Brent,95,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI73,Ealing,96,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI74,Harrow and Hillingdon,97,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLI75,Hounslow and Richmond upon Thames,98,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ11,Berkshire,99,split,only within its group
+ITL 2021 to ITL 2025,3,old,TLJ12,Milton Keynes,100,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ13,Buckinghamshire,101,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ14,Oxfordshire CC,102,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ21,Brighton and Hove,103,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ22,East Sussex CC,104,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ25,West Surrey,105,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ26,East Surrey,106,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ27,West Sussex (South West),107,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ28,West Sussex (North East),108,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ31,Portsmouth,109,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ32,Southampton,110,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ34,Isle of Wight,111,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ35,South Hampshire,112,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ36,Central Hampshire,113,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ37,North Hampshire,114,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ41,Medway,115,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ43,Kent Thames Gateway,116,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ44,East Kent,117,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ45,Mid Kent,118,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLJ46,West Kent,119,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK11,"Bristol, City of",120,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",121,split,only within its group
+ITL 2021 to ITL 2025,3,old,TLK13,Gloucestershire CC,122,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK14,Swindon,123,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK15,Wiltshire,124,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK23,Somerset CC,125,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK30,Cornwall and Isles of Scilly,126,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK41,Plymouth,127,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK42,Torbay,128,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK43,Devon CC,129,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL11,Isle of Anglesey,130,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL12,Gwynedd,131,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL13,Conwy and Denbighshire,132,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL14,South West Wales,133,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLL24,Powys,133,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLL15,Central Valleys,134,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLL17,Bridgend and Neath Port Talbot,134,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLL16,Gwent Valleys,135,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL18,Swansea,136,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL21,Monmouthshire and Newport,137,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL22,Cardiff and Vale of Glamorgan,138,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLL23,Flintshire and Wrexham,139,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM50,Aberdeen City and Aberdeenshire,140,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM61,"Caithness and Sutherland, and Ross and Cromarty",141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM62,"Inverness and Nairn, Moray, and Badenoch and Strathspey",141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM63,"Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute",141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM64,Na h-Eileanan Siar,141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM65,Orkney Islands,141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM66,Shetland Islands,141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM81,"East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond",141,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM71,Angus and Dundee City,142,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM72,Clackmannanshire and Fife,143,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM73,East Lothian and Midlothian,144,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM75,City of Edinburgh,145,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM76,Falkirk,146,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM77,"Perth and Kinross, and Stirling",147,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM78,West Lothian,148,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM82,Glasgow City,149,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM84,North Lanarkshire,149,tangled,only within its group
+ITL 2021 to ITL 2025,3,old,TLM83,"Inverclyde, East Renfrewshire, and Renfrewshire",150,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM91,Scottish Borders,151,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM92,Dumfries and Galloway,152,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM93,East Ayrshire and North Ayrshire mainland,153,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM94,South Ayrshire,154,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLM95,South Lanarkshire,155,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN06,Belfast,156,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN07,"Armagh City, Banbridge and Craigavon",157,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN08,"Newry, Mourne and Down",158,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN09,Ards and North Down,159,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0A,Derry City and Strabane,160,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0B,Mid Ulster,161,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0C,Causeway Coast and Glens,162,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0D,Antrim and Newtownabbey,163,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0E,Lisburn and Castlereagh,164,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0F,Mid and East Antrim,165,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLN0G,Fermanagh and Omagh,166,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK24,"Bournemouth, Christchurch and Poole",167,one to one,own series across the break
+ITL 2021 to ITL 2025,3,old,TLK25,Dorset,168,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLC1,Tees Valley and Durham,1,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLC2,Northumberland and Tyne and Wear,1,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLD1,Cumbria,2,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLD3,Greater Manchester,3,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLD4,Lancashire,4,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLD6,Cheshire,5,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLD7,Merseyside,6,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLE1,East Yorkshire and Northern Lincolnshire,7,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLE2,North Yorkshire,8,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLE3,South Yorkshire,9,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLE4,West Yorkshire,10,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLF1,Derbyshire and Nottinghamshire,11,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLF2,"Leicestershire, Rutland and Northamptonshire",12,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLF3,Lincolnshire,13,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLG1,"Herefordshire, Worcestershire and Warwickshire",14,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLG2,Shropshire and Staffordshire,15,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLG3,West Midlands,16,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLH1,East Anglia,17,split,only within its group
+ITL 2021 to ITL 2025,2,old,TLH2,Bedfordshire and Hertfordshire,18,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLH3,Essex,19,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLI3,Inner London - West,20,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLI4,Inner London - East,21,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLI5,Outer London - East and North East,22,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLI6,Outer London - South,23,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLI7,Outer London - West and North West,24,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLJ1,"Berkshire, Buckinghamshire and Oxfordshire",25,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLJ2,"Surrey, East and West Sussex",26,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLJ3,Hampshire and Isle of Wight,27,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLJ4,Kent,28,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLK1,"Gloucestershire, Wiltshire and Bath/Bristol area",29,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLK2,Dorset and Somerset,29,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLK3,Cornwall and Isles of Scilly,30,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLK4,Devon,31,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLL1,West Wales and The Valleys,32,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLL2,East Wales,32,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLM5,North Eastern Scotland,33,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLM6,Highlands and Islands,34,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLM8,West Central Scotland,34,tangled,only within its group
+ITL 2021 to ITL 2025,2,old,TLM7,Eastern Scotland,35,split,only within its group
+ITL 2021 to ITL 2025,2,old,TLM9,Southern Scotland,36,one to one,own series across the break
+ITL 2021 to ITL 2025,2,old,TLN0,Northern Ireland,37,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLC,North East,1,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLD,North West,2,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLE,Yorkshire and The Humber,3,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLF,East Midlands,4,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLG,West Midlands,5,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLH,East of England,6,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLI,London,7,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLJ,South East,8,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLK,South West,9,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLL,Wales,10,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLM,Scotland,11,one to one,own series across the break
+ITL 2021 to ITL 2025,1,old,TLN,Northern Ireland,12,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKC1,Tees Valley and Durham,1,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKC2,Northumberland and Tyne and Wear,2,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKD1,Cumbria,3,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKD3,Greater Manchester,4,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKD4,Lancashire,5,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKD6,Cheshire,6,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKD7,Merseyside,7,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKE1,East Yorkshire and Northern Lincolnshire,8,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKE2,North Yorkshire,9,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKE3,South Yorkshire,10,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKE4,West Yorkshire,11,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKF1,Derbyshire and Nottinghamshire,12,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKF2,"Leicestershire, Rutland and Northamptonshire",13,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKF3,Lincolnshire,14,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKG1,"Herefordshire, Worcestershire and Warwickshire",15,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKG2,Shropshire and Staffordshire,16,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKG3,West Midlands,17,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKH1,East Anglia,18,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKH2,Bedfordshire and Hertfordshire,19,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKH3,Essex,20,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKI3,Inner London - West,21,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKI4,Inner London - East,22,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKI5,Outer London - East and North East,23,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKI6,Outer London - South,24,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKI7,Outer London - West and North West,25,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",26,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKJ2,"Surrey, East and West Sussex",27,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKJ3,Hampshire and Isle of Wight,28,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKJ4,Kent,29,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKK1,"Gloucestershire, Wiltshire and Bath/Bristol area",30,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKK2,Dorset and Somerset,31,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKK3,Cornwall and Isles of Scilly,32,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKK4,Devon,33,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKL1,West Wales and The Valleys,34,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKL2,East Wales,35,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKM7,Eastern Scotland,36,tangled,only within its group
+NUTS 2013 to NUTS 2016,2,new,UKM8,West Central Scotland,36,tangled,only within its group
+NUTS 2013 to NUTS 2016,2,new,UKM9,Southern Scotland,36,tangled,only within its group
+NUTS 2013 to NUTS 2016,2,new,UKM5,North Eastern Scotland,37,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKM6,Highlands and Islands,38,one to one,own series across the break
+NUTS 2013 to NUTS 2016,2,new,UKN0,Northern Ireland,39,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKC,North East,1,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKD,North West,2,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKE,Yorkshire and The Humber,3,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKF,East Midlands,4,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKG,West Midlands,5,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKH,East of England,6,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKI,London,7,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKJ,South East,8,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKK,South West,9,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKL,Wales,10,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKM,Scotland,11,one to one,own series across the break
+NUTS 2013 to NUTS 2016,1,new,UKN,Northern Ireland,12,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC11,Hartlepool and Stockton-on-Tees,1,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC12,South Teesside,2,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC13,Darlington,3,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC14,Durham,4,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC21,Northumberland,5,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC22,Tyneside,6,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLC23,Sunderland,7,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD11,West Cumbria,8,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD12,East Cumbria,9,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD33,Manchester,10,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD34,Greater Manchester South West,11,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD35,Greater Manchester South East,12,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD36,Greater Manchester North West,13,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD37,Greater Manchester North East,14,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD41,Blackburn with Darwen,15,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD42,Blackpool,16,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD44,Lancaster and Wyre,17,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD45,Mid Lancashire,18,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD46,East Lancashire,19,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD47,Chorley and West Lancashire,20,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD61,Warrington,21,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD62,Cheshire East,22,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD63,Cheshire West and Chester,23,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD71,East Merseyside,24,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD72,Liverpool,25,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD73,Sefton,26,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLD74,Wirral,27,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE11,"Kingston upon Hull, City of",28,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE12,East Riding of Yorkshire,29,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE13,North and North East Lincolnshire,30,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE21,York,31,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE22,North Yorkshire CC,32,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE31,"Barnsley, Doncaster and Rotherham",33,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE32,Sheffield,34,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE41,Bradford,35,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE42,Leeds,36,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE44,Calderdale and Kirklees,37,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLE45,Wakefield,38,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF11,Derby,39,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF12,East Derbyshire,40,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF13,South and West Derbyshire,41,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF14,Nottingham,42,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF15,North Nottinghamshire,43,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF16,South Nottinghamshire,44,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF21,Leicester,45,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF22,Leicestershire CC and Rutland,46,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF24,West Northamptonshire,47,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF25,North Northamptonshire,48,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLF30,Lincolnshire CC,49,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG11,"Herefordshire, County of",50,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG12,Worcestershire CC,51,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG13,Warwickshire CC,52,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG21,Telford and Wrekin,53,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG22,Shropshire,54,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG23,Stoke-on-Trent,55,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG24,Staffordshire CC,56,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG31,Birmingham,57,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG32,Solihull,58,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG33,Coventry,59,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG36,Dudley,60,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG37,Sandwell,61,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG38,Walsall,62,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLG39,Wolverhampton,63,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH11,Peterborough,64,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH12,Cambridgeshire CC,65,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH14,Suffolk CC,66,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH15,Norwich and East Norfolk,67,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH16,North and West Norfolk,68,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH17,Breckland and South Norfolk,69,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH21,Luton,70,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH23,Hertfordshire CC,71,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH24,Bedford,72,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH25,Central Bedfordshire,73,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH31,Southend-on-Sea,74,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH32,Thurrock,75,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH34,Essex Haven Gateway,76,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH35,West Essex,77,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH36,Heart of Essex,78,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLH37,Essex Thames Gateway,79,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI31,Camden and City of London,80,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI32,Westminster,81,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI33,Kensington & Chelsea and Hammersmith & Fulham,82,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI34,Wandsworth,83,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI41,Hackney and Newham,84,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI42,Tower Hamlets,85,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI43,Haringey and Islington,86,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI44,Lewisham and Southwark,87,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI45,Lambeth,88,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI51,Bexley and Greenwich,89,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI52,Barking & Dagenham and Havering,90,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI53,Redbridge and Waltham Forest,91,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI54,Enfield,92,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI61,Bromley,93,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI62,Croydon,94,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI63,"Merton, Kingston upon Thames and Sutton",95,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI71,Barnet,96,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI72,Brent,97,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI73,Ealing,98,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI74,Harrow and Hillingdon,99,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLI75,Hounslow and Richmond upon Thames,100,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ11,Berkshire,101,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ12,Milton Keynes,102,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ13,Buckinghamshire,103,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ14,Oxfordshire CC,104,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ21,Brighton and Hove,105,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ22,East Sussex CC,106,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ25,West Surrey,107,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ26,East Surrey,108,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ27,West Sussex (South West),109,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ28,West Sussex (North East),110,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ31,Portsmouth,111,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ32,Southampton,112,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ34,Isle of Wight,113,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ35,South Hampshire,114,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ36,Central Hampshire,115,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ37,North Hampshire,116,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ41,Medway,117,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ43,Kent Thames Gateway,118,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ44,East Kent,119,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ45,Mid Kent,120,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLJ46,West Kent,121,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK11,"Bristol, City of",122,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",123,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK13,Gloucestershire CC,124,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK14,Swindon,125,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK15,Wiltshire,126,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK24,"Bournemouth, Christchurch and Poole",127,tangled,only within its group
+NUTS 2016 to ITL 2021,3,new,TLK25,Dorset,127,tangled,only within its group
+NUTS 2016 to ITL 2021,3,new,TLK23,Somerset CC,128,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK30,Cornwall and Isles of Scilly,129,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK41,Plymouth,130,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK42,Torbay,131,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLK43,Devon CC,132,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL11,Isle of Anglesey,133,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL12,Gwynedd,134,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL13,Conwy and Denbighshire,135,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL14,South West Wales,136,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL15,Central Valleys,137,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL16,Gwent Valleys,138,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL17,Bridgend and Neath Port Talbot,139,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL18,Swansea,140,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL21,Monmouthshire and Newport,141,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL22,Cardiff and Vale of Glamorgan,142,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL23,Flintshire and Wrexham,143,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLL24,Powys,144,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM50,Aberdeen City and Aberdeenshire,145,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM61,"Caithness and Sutherland, and Ross and Cromarty",146,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM62,"Inverness and Nairn, Moray, and Badenoch and Strathspey",147,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM63,"Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute",148,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM64,Na h-Eileanan Siar,149,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM65,Orkney Islands,150,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM66,Shetland Islands,151,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM71,Angus and Dundee City,152,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM72,Clackmannanshire and Fife,153,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM73,East Lothian and Midlothian,154,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM75,City of Edinburgh,155,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM76,Falkirk,156,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM77,"Perth and Kinross, and Stirling",157,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM78,West Lothian,158,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM81,"East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond",159,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM82,Glasgow City,160,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM83,"Inverclyde, East Renfrewshire, and Renfrewshire",161,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM84,North Lanarkshire,162,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM91,Scottish Borders,163,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM92,Dumfries and Galloway,164,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM93,East Ayrshire and North Ayrshire mainland,165,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM94,South Ayrshire,166,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLM95,South Lanarkshire,167,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN06,Belfast,168,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN07,"Armagh City, Banbridge and Craigavon",169,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN08,"Newry, Mourne and Down",170,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN09,Ards and North Down,171,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0A,Derry City and Strabane,172,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0B,Mid Ulster,173,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0C,Causeway Coast and Glens,174,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0D,Antrim and Newtownabbey,175,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0E,Lisburn and Castlereagh,176,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0F,Mid and East Antrim,177,one to one,own series across the break
+NUTS 2016 to ITL 2021,3,new,TLN0G,Fermanagh and Omagh,178,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLC1,Tees Valley and Durham,1,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLC2,Northumberland and Tyne and Wear,2,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLD1,Cumbria,3,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLD3,Greater Manchester,4,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLD4,Lancashire,5,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLD6,Cheshire,6,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLD7,Merseyside,7,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLE1,East Yorkshire and Northern Lincolnshire,8,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLE2,North Yorkshire,9,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLE3,South Yorkshire,10,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLE4,West Yorkshire,11,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLF1,Derbyshire and Nottinghamshire,12,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLF2,"Leicestershire, Rutland and Northamptonshire",13,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLF3,Lincolnshire,14,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLG1,"Herefordshire, Worcestershire and Warwickshire",15,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLG2,Shropshire and Staffordshire,16,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLG3,West Midlands,17,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLH1,East Anglia,18,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLH2,Bedfordshire and Hertfordshire,19,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLH3,Essex,20,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLI3,Inner London - West,21,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLI4,Inner London - East,22,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLI5,Outer London - East and North East,23,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLI6,Outer London - South,24,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLI7,Outer London - West and North West,25,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLJ1,"Berkshire, Buckinghamshire and Oxfordshire",26,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLJ2,"Surrey, East and West Sussex",27,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLJ3,Hampshire and Isle of Wight,28,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLJ4,Kent,29,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLK1,"Gloucestershire, Wiltshire and Bath/Bristol area",30,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLK2,Dorset and Somerset,31,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLK3,Cornwall and Isles of Scilly,32,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLK4,Devon,33,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLL1,West Wales and The Valleys,34,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLL2,East Wales,35,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLM5,North Eastern Scotland,36,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLM6,Highlands and Islands,37,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLM7,Eastern Scotland,38,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLM8,West Central Scotland,39,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLM9,Southern Scotland,40,one to one,own series across the break
+NUTS 2016 to ITL 2021,2,new,TLN0,Northern Ireland,41,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLC,North East,1,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLD,North West,2,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLE,Yorkshire and The Humber,3,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLF,East Midlands,4,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLG,West Midlands,5,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLH,East of England,6,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLI,London,7,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLJ,South East,8,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLK,South West,9,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLL,Wales,10,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLM,Scotland,11,one to one,own series across the break
+NUTS 2016 to ITL 2021,1,new,TLN,Northern Ireland,12,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC31,Hartlepool and Stockton-on-Tees,1,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC32,South Teesside,2,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC33,Darlington,3,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC41,Durham,4,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC42,Northumberland,5,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC43,Tyneside,6,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLC44,Sunderland,7,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD13,Cumberland,8,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLD14,Westmorland and Furness,8,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLD33,Manchester,9,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD34,Greater Manchester South West,10,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD35,Greater Manchester South East,11,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD36,Greater Manchester North West,12,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD37,Greater Manchester North East,13,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD41,Blackburn with Darwen,14,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD42,Blackpool,15,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD44,Lancaster and Wyre,16,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD45,Mid Lancashire,17,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD46,East Lancashire,18,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD47,Chorley and West Lancashire,19,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD61,Warrington,20,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD62,Cheshire East,21,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD63,Cheshire West and Chester,22,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD71,East Merseyside,23,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD72,Liverpool,24,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD73,Sefton,25,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLD74,Wirral,26,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE11,"Kingston upon Hull, City of",27,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE12,East Riding of Yorkshire,28,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE13,North and North East Lincolnshire,29,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE21,York,30,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE22,North Yorkshire,31,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE33,Barnsley,32,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLE34,Rotherham,32,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLE35,Doncaster,32,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLE32,Sheffield,33,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE41,Bradford,34,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE42,Leeds,35,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE44,Calderdale and Kirklees,36,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLE45,Wakefield,37,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF11,Derby,38,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF12,East Derbyshire,39,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF13,South and West Derbyshire,40,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF14,Nottingham,41,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF15,North Nottinghamshire,42,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF16,South Nottinghamshire,43,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF21,Leicester,44,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF22,Leicestershire CC and Rutland,45,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF24,West Northamptonshire,46,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF25,North Northamptonshire,47,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLF30,Lincolnshire CC,48,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG11,"Herefordshire, County of",49,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG12,Worcestershire CC,50,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG13,Warwickshire CC,51,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG21,Telford and Wrekin,52,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG22,Shropshire,53,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG23,Stoke-on-Trent,54,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG24,Staffordshire CC,55,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG31,Birmingham,56,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG32,Solihull,57,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG33,Coventry,58,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG36,Dudley,59,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG37,Sandwell,60,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG38,Walsall,61,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLG39,Wolverhampton,62,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH41,Peterborough,63,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH42,Cambridgeshire CC,64,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH61,Babergh and Mid Suffolk,65,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLH62,Ipswich,65,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLH63,East Suffolk,65,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLH64,West Suffolk,65,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLH51,Norwich and East Norfolk,66,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH52,North and West Norfolk,67,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH53,Breckland and South Norfolk,68,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH21,Luton,69,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH26,North and East Hertfordshire,70,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLH27,South West Hertfordshire,70,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLH24,Bedford,71,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH25,Central Bedfordshire,72,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH31,Southend-on-Sea,73,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH32,Thurrock,74,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH34,Essex Haven Gateway,75,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH35,West Essex,76,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH36,Heart of Essex,77,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLH37,Essex Thames Gateway,78,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI35,Westminster and City of London,79,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLI36,Camden,79,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLI33,Kensington & Chelsea and Hammersmith & Fulham,80,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI34,Wandsworth,81,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI41,Hackney and Newham,82,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI42,Tower Hamlets,83,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI43,Haringey and Islington,84,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI44,Lewisham and Southwark,85,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI45,Lambeth,86,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI51,Bexley and Greenwich,87,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI52,Barking & Dagenham and Havering,88,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI53,Redbridge and Waltham Forest,89,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI54,Enfield,90,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI61,Bromley,91,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI62,Croydon,92,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI63,"Merton, Kingston upon Thames and Sutton",93,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI71,Barnet,94,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI72,Brent,95,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI73,Ealing,96,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI74,Harrow and Hillingdon,97,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLI75,Hounslow and Richmond upon Thames,98,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ15,Berkshire East,99,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLJ16,Berkshire West,99,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLJ12,Milton Keynes,100,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ13,Buckinghamshire,101,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ14,Oxfordshire CC,102,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ21,Brighton and Hove,103,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ22,East Sussex CC,104,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ25,West Surrey,105,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ26,East Surrey,106,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ27,West Sussex (South West),107,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ28,West Sussex (North East),108,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ31,Portsmouth,109,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ32,Southampton,110,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ34,Isle of Wight,111,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ35,South Hampshire,112,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ36,Central Hampshire,113,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ37,North Hampshire,114,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ41,Medway,115,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ43,Kent Thames Gateway,116,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ44,East Kent,117,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ45,Mid Kent,118,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLJ46,West Kent,119,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK51,"Bristol, City of",120,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK52,Bath & North East Somerset and South Gloucestershire,121,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLK61,North Somerset,121,split,only within its group
+ITL 2021 to ITL 2025,3,new,TLK73,Gloucestershire CC,122,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK71,Swindon,123,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK72,Wiltshire,124,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK62,Somerset,125,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK30,Cornwall and Isles of Scilly,126,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK41,Plymouth,127,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK42,Torbay,128,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK43,Devon CC,129,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL31,Isle of Anglesey,130,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL32,Gwynedd,131,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL33,Conwy and Denbighshire,132,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL41,Mid Wales,133,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLL42,South West Wales,133,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLL44,Neath Port Talbot,134,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLL51,Central Valleys and Bridgend,134,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLL53,Gwent Valleys,135,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL43,Swansea,136,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL54,Monmouthshire and Newport,137,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL52,Cardiff and Vale of Glamorgan,138,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLL34,Flintshire and Wrexham,139,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM50,Aberdeen City and Aberdeenshire,140,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM20,Highlands and Islands,141,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLM31,East Dunbartonshire and West Dunbartonshire,141,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLM03,Angus and Dundee City,142,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM01,Clackmannanshire and Fife,143,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM11,East Lothian and Midlothian,144,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM13,City of Edinburgh,145,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM12,Falkirk,146,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM02,"Perth and Kinross, and Stirling",147,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM14,West Lothian,148,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM32,Glasgow City,149,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLM34,North Lanarkshire,149,tangled,only within its group
+ITL 2021 to ITL 2025,3,new,TLM33,"Inverclyde, East Renfrewshire, and Renfrewshire",150,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM91,Scottish Borders,151,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM92,Dumfries and Galloway,152,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM93,North Ayrshire and East Ayrshire,153,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM94,South Ayrshire,154,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLM95,South Lanarkshire,155,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN06,Belfast,156,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN07,"Armagh City, Banbridge and Craigavon",157,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN08,"Newry, Mourne and Down",158,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN09,Ards and North Down,159,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0A,Derry City and Strabane,160,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0B,Mid Ulster,161,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0C,Causeway Coast and Glens,162,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0D,Antrim and Newtownabbey,163,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0E,Lisburn and Castlereagh,164,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0F,Mid and East Antrim,165,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLN0G,Fermanagh and Omagh,166,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK63,"Bournemouth, Christchurch and Poole",167,one to one,own series across the break
+ITL 2021 to ITL 2025,3,new,TLK64,Dorset,168,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLC3,Tees Valley,1,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLC4,"Northumberland, Durham and Tyne & Wear",1,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLD1,Cumbria,2,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLD3,Greater Manchester,3,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLD4,Lancashire,4,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLD6,Cheshire,5,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLD7,Merseyside,6,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLE1,East Yorkshire and Northern Lincolnshire,7,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLE2,North Yorkshire,8,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLE3,South Yorkshire,9,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLE4,West Yorkshire,10,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLF1,Derbyshire and Nottinghamshire,11,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLF2,"Leicestershire, Rutland and Northamptonshire",12,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLF3,Lincolnshire,13,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLG1,"Herefordshire, Worcestershire and Warwickshire",14,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLG2,Shropshire and Staffordshire,15,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLG3,West Midlands,16,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLH4,Cambridgeshire and Peterborough,17,split,only within its group
+ITL 2021 to ITL 2025,2,new,TLH5,Norfolk,17,split,only within its group
+ITL 2021 to ITL 2025,2,new,TLH6,Suffolk,17,split,only within its group
+ITL 2021 to ITL 2025,2,new,TLH2,Bedfordshire and Hertfordshire,18,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLH3,Essex,19,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLI3,Inner London - West,20,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLI4,Inner London - East,21,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLI5,Outer London - East and North East,22,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLI6,Outer London - South,23,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLI7,Outer London - West and North West,24,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLJ1,"Berkshire, Buckinghamshire and Oxfordshire",25,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLJ2,"Surrey, East and West Sussex",26,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLJ3,Hampshire and Isle of Wight,27,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLJ4,Kent,28,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLK5,West of England,29,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLK6,"North Somerset, Somerset and Dorset",29,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLK7,Gloucestershire and Wiltshire,29,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLK3,Cornwall and Isles of Scilly,30,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLK4,Devon,31,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLL3,North Wales,32,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLL4,Mid and South West Wales,32,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLL5,South East Wales,32,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLM5,North Eastern Scotland,33,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLM2,Highlands and Islands,34,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLM3,West Central Scotland,34,tangled,only within its group
+ITL 2021 to ITL 2025,2,new,TLM0,Eastern Scotland,35,split,only within its group
+ITL 2021 to ITL 2025,2,new,TLM1,East Central Scotland,35,split,only within its group
+ITL 2021 to ITL 2025,2,new,TLM9,Southern Scotland,36,one to one,own series across the break
+ITL 2021 to ITL 2025,2,new,TLN0,Northern Ireland,37,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLC,North East,1,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLD,North West,2,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLE,Yorkshire and The Humber,3,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLF,East Midlands,4,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLG,West Midlands,5,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLH,East,6,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLI,London,7,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLJ,South East,8,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLK,South West,9,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLL,Wales,10,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLM,Scotland,11,one to one,own series across the break
+ITL 2021 to ITL 2025,1,new,TLN,Northern Ireland,12,one to one,own series across the break

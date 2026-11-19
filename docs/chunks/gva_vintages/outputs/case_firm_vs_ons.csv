@@ -1,0 +1,369 @@
+case,firm_group,year,ons_old,ons_new,provisional_old,provisional_new,ons_change,left_out,companies,firm_gva,firm_gva_research,firm_pay,firm_people,firm_research_staff,complete,firm_over_ons_new,firm_over_ons_old,change_over_firm,research_over_ons_new,research_over_ons_old
+c13_cheshire_west,Shell Research,1998,65,58,FALSE,FALSE,-7,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,1999,91,85,FALSE,FALSE,-6,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2000,94,86,FALSE,FALSE,-8,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2001,124,119,FALSE,FALSE,-5,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2002,176,161,FALSE,FALSE,-15,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2003,157,153,FALSE,FALSE,-4,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2004,156,151,FALSE,FALSE,-5,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2005,160,157,FALSE,FALSE,-3,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2006,403,413,FALSE,FALSE,10,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2007,466,458,FALSE,FALSE,-8,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2008,479,462,FALSE,FALSE,-17,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2009,507,551,FALSE,FALSE,44,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2010,577,621,FALSE,FALSE,44,0,1,52,52,51.082,0,0,TRUE,0.084,0.09,0.846,0.084,0.09
+c13_cheshire_west,Shell Research,2011,574,627,FALSE,FALSE,53,0,1,75.119,75.119,63.72,0,0,TRUE,0.12,0.131,0.706,0.12,0.131
+c13_cheshire_west,Shell Research,2012,564,594,FALSE,FALSE,30,0,1,67.797,67.797,62.167,589,0,TRUE,0.114,0.12,0.442,0.114,0.12
+c13_cheshire_west,Shell Research,2013,484,552,FALSE,FALSE,68,0,1,68.618,68.618,61.694,552,0,TRUE,0.124,0.142,0.991,0.124,0.142
+c13_cheshire_west,Shell Research,2014,488,548,FALSE,FALSE,60,0,1,85.002,95.49,81.265,477,0,TRUE,0.155,0.174,0.706,0.174,0.196
+c13_cheshire_west,Shell Research,2015,25,26,FALSE,FALSE,1,0,1,77.192,88.565,73.558,454,0,TRUE,2.969,3.088,0.013,3.406,3.543
+c13_cheshire_west,Shell Research,2016,23,24,FALSE,FALSE,1,0,1,91.535,102.368,86.515,428,0,TRUE,3.814,3.98,0.011,4.265,4.451
+c13_cheshire_west,Shell Research,2017,29,30,FALSE,FALSE,1,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2018,51,53,FALSE,FALSE,2,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2019,34,37,FALSE,FALSE,3,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2020,39,48,FALSE,FALSE,9,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2021,43,53,FALSE,FALSE,10,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2022,64,92,FALSE,FALSE,28,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2023,78,147,TRUE,FALSE,69,,,,,,,,,,,,,
+c13_cheshire_west,Shell Research,2024,,169,,TRUE,,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,1998,62,92,FALSE,FALSE,30,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,1999,84,125,FALSE,FALSE,41,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2000,100,148,FALSE,FALSE,48,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2001,112,171,FALSE,FALSE,59,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2002,112,172,FALSE,FALSE,60,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2003,128,196,FALSE,FALSE,68,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2004,139,209,FALSE,FALSE,70,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2005,142,218,FALSE,FALSE,76,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2006,139,215,FALSE,FALSE,76,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2007,161,242,FALSE,FALSE,81,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2008,154,232,FALSE,FALSE,78,,,,,,,,,,,,,
+c15_leasing,ALD and Ford Fleet,2009,168,244,FALSE,FALSE,76,0,1,101.157,101.157,8.558,236,0,TRUE,0.415,0.602,0.751,0.415,0.602
+c15_leasing,ALD and Ford Fleet,2010,175,250,FALSE,FALSE,75,0,1,119.865,119.865,9.325,240,0,TRUE,0.479,0.685,0.626,0.479,0.685
+c15_leasing,ALD and Ford Fleet,2011,257,351,FALSE,FALSE,94,0,1,158.173,158.173,10.764,266,0,TRUE,0.451,0.615,0.594,0.451,0.615
+c15_leasing,ALD and Ford Fleet,2012,671,674,FALSE,FALSE,3,0,1,204.874,204.874,11.722,294,0,TRUE,0.304,0.305,0.015,0.304,0.305
+c15_leasing,ALD and Ford Fleet,2013,999,992,FALSE,FALSE,-7,0,1,253.378,253.378,14.067,332,0,TRUE,0.255,0.254,-0.028,0.255,0.254
+c15_leasing,ALD and Ford Fleet,2014,1373,1353,FALSE,FALSE,-20,0,1,268.952,268.952,15.944,355,0,TRUE,0.199,0.196,-0.074,0.199,0.196
+c15_leasing,ALD and Ford Fleet,2015,1708,1680,FALSE,FALSE,-28,0,1,306.351,306.351,17.32,376,0,TRUE,0.182,0.179,-0.091,0.182,0.179
+c15_leasing,ALD and Ford Fleet,2016,1924,1884,FALSE,FALSE,-40,0,1,323.851,323.851,19.345,435,0,TRUE,0.172,0.168,-0.124,0.172,0.168
+c15_leasing,ALD and Ford Fleet,2017,1983,1850,FALSE,FALSE,-133,0,1,345.57,345.57,21.679,479,0,TRUE,0.187,0.174,-0.385,0.187,0.174
+c15_leasing,ALD and Ford Fleet,2018,2262,2233,FALSE,FALSE,-29,0,1,350.607,350.607,23.361,514,0,TRUE,0.157,0.155,-0.083,0.157,0.155
+c15_leasing,ALD and Ford Fleet,2019,2413,2376,FALSE,FALSE,-37,0,1,379.279,379.279,25.88,589,0,TRUE,0.16,0.157,-0.098,0.16,0.157
+c15_leasing,ALD and Ford Fleet,2020,2539,2492,FALSE,FALSE,-47,0,1,362.988,362.988,28.126,628,0,TRUE,0.146,0.143,-0.129,0.146,0.143
+c15_leasing,ALD and Ford Fleet,2021,2764,2827,FALSE,FALSE,63,0,1,375.53,375.53,28.198,670,0,TRUE,0.133,0.136,0.168,0.133,0.136
+c15_leasing,ALD and Ford Fleet,2022,2919,3429,FALSE,FALSE,510,0,2,411.578,411.578,35.068,729,0,TRUE,0.12,0.141,1.239,0.12,0.141
+c15_leasing,ALD and Ford Fleet,2023,3246,3759,TRUE,FALSE,513,0,2,471.016,471.016,37.22,752,0,TRUE,0.125,0.145,1.089,0.125,0.145
+c15_leasing,ALD and Ford Fleet,2024,,3951,,TRUE,,0,2,540.263,540.263,37.463,589,0,TRUE,0.137,,,0.137,
+c15_leasing,Motability,1998,62,92,FALSE,FALSE,30,,,,,,,,,,,,,
+c15_leasing,Motability,1999,84,125,FALSE,FALSE,41,,,,,,,,,,,,,
+c15_leasing,Motability,2000,100,148,FALSE,FALSE,48,,,,,,,,,,,,,
+c15_leasing,Motability,2001,112,171,FALSE,FALSE,59,,,,,,,,,,,,,
+c15_leasing,Motability,2002,112,172,FALSE,FALSE,60,,,,,,,,,,,,,
+c15_leasing,Motability,2003,128,196,FALSE,FALSE,68,,,,,,,,,,,,,
+c15_leasing,Motability,2004,139,209,FALSE,FALSE,70,,,,,,,,,,,,,
+c15_leasing,Motability,2005,142,218,FALSE,FALSE,76,,,,,,,,,,,,,
+c15_leasing,Motability,2006,139,215,FALSE,FALSE,76,,,,,,,,,,,,,
+c15_leasing,Motability,2007,161,242,FALSE,FALSE,81,,,,,,,,,,,,,
+c15_leasing,Motability,2008,154,232,FALSE,FALSE,78,,,,,,,,,,,,,
+c15_leasing,Motability,2009,168,244,FALSE,FALSE,76,0,1,38.569,38.569,33.219,662,0,TRUE,0.158,0.23,1.97,0.158,0.23
+c15_leasing,Motability,2010,175,250,FALSE,FALSE,75,0,1,41.563,41.563,35.276,664,0,TRUE,0.166,0.238,1.804,0.166,0.238
+c15_leasing,Motability,2011,257,351,FALSE,FALSE,94,0,1,45.374,45.374,38.886,729,0,TRUE,0.129,0.177,2.072,0.129,0.177
+c15_leasing,Motability,2012,671,674,FALSE,FALSE,3,0,1,48.345,48.345,41.701,762,0,TRUE,0.072,0.072,0.062,0.072,0.072
+c15_leasing,Motability,2013,999,992,FALSE,FALSE,-7,0,1,52.982,52.982,43.684,763,0,TRUE,0.053,0.053,-0.132,0.053,0.053
+c15_leasing,Motability,2014,1373,1353,FALSE,FALSE,-20,0,1,53.751,53.751,43.445,807,0,TRUE,0.04,0.039,-0.372,0.04,0.039
+c15_leasing,Motability,2015,1708,1680,FALSE,FALSE,-28,0,1,614.823,614.823,47.014,830,0,TRUE,0.366,0.36,-0.046,0.366,0.36
+c15_leasing,Motability,2016,1924,1884,FALSE,FALSE,-40,0,1,1184.275,1184.275,50.005,834,0,TRUE,0.629,0.616,-0.034,0.629,0.616
+c15_leasing,Motability,2017,1983,1850,FALSE,FALSE,-133,0,1,1145.807,1145.807,49.774,858,0,TRUE,0.619,0.578,-0.116,0.619,0.578
+c15_leasing,Motability,2018,2262,2233,FALSE,FALSE,-29,0,1,743.9,743.9,54.2,890,0,TRUE,0.333,0.329,-0.039,0.333,0.329
+c15_leasing,Motability,2019,2413,2376,FALSE,FALSE,-37,0,1,316.5,316.5,58.4,939,0,TRUE,0.133,0.131,-0.117,0.133,0.131
+c15_leasing,Motability,2020,2539,2492,FALSE,FALSE,-47,0,1,1162.2,1162.2,64.1,1076,0,TRUE,0.466,0.458,-0.04,0.466,0.458
+c15_leasing,Motability,2021,2764,2827,FALSE,FALSE,63,0,1,990.4,990.4,69.3,1095,0,TRUE,0.35,0.358,0.064,0.35,0.358
+c15_leasing,Motability,2022,2919,3429,FALSE,FALSE,510,0,1,961.8,961.8,82.5,1175,0,TRUE,0.28,0.329,0.53,0.28,0.329
+c15_leasing,Motability,2023,3246,3759,TRUE,FALSE,513,0,1,889.7,889.7,105.1,1395,0,TRUE,0.237,0.274,0.577,0.237,0.274
+c15_leasing,Motability,2024,,3951,,TRUE,,0,1,1448.9,1448.9,123.8,1559,0,TRUE,0.367,,,0.367,
+c18_luton,Airlines,1998,150,150,FALSE,FALSE,0,,,,,,,,,,,,,
+c18_luton,Airlines,1999,237,237,FALSE,FALSE,0,,,,,,,,,,,,,
+c18_luton,Airlines,2000,329,327,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2001,352,350,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2002,357,356,FALSE,FALSE,-1,,,,,,,,,,,,,
+c18_luton,Airlines,2003,382,381,FALSE,FALSE,-1,,,,,,,,,,,,,
+c18_luton,Airlines,2004,331,329,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2005,311,309,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2006,299,297,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2007,305,302,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Airlines,2008,301,298,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Airlines,2009,220,217,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Airlines,2010,214,210,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Airlines,2011,165,163,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2012,183,181,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Airlines,2013,245,242,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Airlines,2014,289,286,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Airlines,2015,332,328,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Airlines,2016,361,357,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Airlines,2017,398,394,FALSE,FALSE,-4,0,1,0,0,0,0,0,FALSE,0,0,-Inf,0,0
+c18_luton,Airlines,2018,418,407,FALSE,FALSE,-11,0,3,2039.8,2039.8,1043.7,16229,0,TRUE,5.012,4.88,-0.005,5.012,4.88
+c18_luton,Airlines,2019,494,492,FALSE,FALSE,-2,0,3,2028.3,2028.3,1129.2,18233,0,TRUE,4.123,4.106,-0.001,4.123,4.106
+c18_luton,Airlines,2020,204,596,FALSE,FALSE,392,0,3,690.3,690.3,1034.7,17261,0,TRUE,1.158,3.384,0.568,1.158,3.384
+c18_luton,Airlines,2021,-164,592,TRUE,FALSE,756,0,3,235.072,235.072,805.177,14778,0,TRUE,0.397,-1.433,3.216,0.397,-1.433
+c18_luton,Airlines,2022,,1042,,TRUE,,0,2,1927,1927,1101,16250,0,TRUE,1.849,,,1.849,
+c18_luton,Tour operators,1998,192,191,FALSE,FALSE,-1,,,,,,,,,,,,,
+c18_luton,Tour operators,1999,169,168,FALSE,FALSE,-1,,,,,,,,,,,,,
+c18_luton,Tour operators,2000,168,166,FALSE,FALSE,-2,,,,,,,,,,,,,
+c18_luton,Tour operators,2001,194,191,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Tour operators,2002,207,203,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Tour operators,2003,213,210,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Tour operators,2004,233,229,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Tour operators,2005,256,252,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Tour operators,2006,260,255,FALSE,FALSE,-5,,,,,,,,,,,,,
+c18_luton,Tour operators,2007,308,303,FALSE,FALSE,-5,,,,,,,,,,,,,
+c18_luton,Tour operators,2008,355,349,FALSE,FALSE,-6,,,,,,,,,,,,,
+c18_luton,Tour operators,2009,362,357,FALSE,FALSE,-5,,,,,,,,,,,,,
+c18_luton,Tour operators,2010,352,348,FALSE,FALSE,-4,,,,,,,,,,,,,
+c18_luton,Tour operators,2011,357,354,FALSE,FALSE,-3,,,,,,,,,,,,,
+c18_luton,Tour operators,2012,366,373,FALSE,FALSE,7,,,,,,,,,,,,,
+c18_luton,Tour operators,2013,394,399,FALSE,FALSE,5,,,,,,,,,,,,,
+c18_luton,Tour operators,2014,430,434,FALSE,FALSE,4,,,,,,,,,,,,,
+c18_luton,Tour operators,2015,463,468,FALSE,FALSE,5,,,,,,,,,,,,,
+c18_luton,Tour operators,2016,457,461,FALSE,FALSE,4,,,,,,,,,,,,,
+c18_luton,Tour operators,2017,495,498,FALSE,FALSE,3,,,,,,,,,,,,,
+c18_luton,Tour operators,2018,555,558,FALSE,FALSE,3,,,,,,,,,,,,,
+c18_luton,Tour operators,2019,638,645,FALSE,FALSE,7,,,,,,,,,,,,,
+c18_luton,Tour operators,2020,617,621,FALSE,FALSE,4,0,2,-414.085,-414.085,129.836,2043,0,TRUE,-0.667,-0.671,-0.01,-0.667,-0.671
+c18_luton,Tour operators,2021,662,638,FALSE,FALSE,-24,0,2,-234.71,-234.71,89.142,1681,0,TRUE,-0.368,-0.355,0.102,-0.368,-0.355
+c18_luton,Tour operators,2022,894,1038,FALSE,FALSE,144,0,2,76.292,76.292,102.954,1760,0,TRUE,0.073,0.085,1.887,0.073,0.085
+c18_luton,Tour operators,2023,935,1051,TRUE,FALSE,116,0,2,174,174,126,1870,0,TRUE,0.166,0.186,0.667,0.166,0.186
+c18_luton,Tour operators,2024,,1179,,TRUE,,0,2,325,325,185,3122,0,TRUE,0.276,,,0.276,
+c23_lambeth,Shell trading,1998,614,637,FALSE,FALSE,23,,,,,,,,,,,,,
+c23_lambeth,Shell trading,1999,588,608,FALSE,FALSE,20,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2000,623,644,FALSE,FALSE,21,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2001,657,680,FALSE,FALSE,23,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2002,609,637,FALSE,FALSE,28,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2003,569,591,FALSE,FALSE,22,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2004,646,675,FALSE,FALSE,29,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2005,771,804,FALSE,FALSE,33,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2006,782,819,FALSE,FALSE,37,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2007,908,978,FALSE,FALSE,70,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2008,916,986,FALSE,FALSE,70,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2009,1146,1211,FALSE,FALSE,65,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2010,1381,1452,FALSE,FALSE,71,,,,,,,,,,,,,
+c23_lambeth,Shell trading,2011,1516,1570,FALSE,FALSE,54,0,1,204.078,204.078,0,426,0,FALSE,0.13,0.135,0.265,0.13,0.135
+c23_lambeth,Shell trading,2012,1510,1562,FALSE,FALSE,52,0,2,300.118,300.118,157.625,1226,0,TRUE,0.192,0.199,0.173,0.192,0.199
+c23_lambeth,Shell trading,2013,1433,1478,FALSE,FALSE,45,0,2,213.742,213.742,203.828,1401,0,TRUE,0.145,0.149,0.211,0.145,0.149
+c23_lambeth,Shell trading,2014,1748,1811,FALSE,FALSE,63,0,2,338.722,338.722,250.191,1467,0,TRUE,0.187,0.194,0.186,0.187,0.194
+c23_lambeth,Shell trading,2015,1555,1630,FALSE,FALSE,75,0,2,187.879,187.879,254.735,1524,0,TRUE,0.115,0.121,0.399,0.115,0.121
+c23_lambeth,Shell trading,2016,1673,1758,FALSE,FALSE,85,0,2,392.066,392.066,292.411,1449,0,TRUE,0.223,0.234,0.217,0.223,0.234
+c23_lambeth,Shell trading,2017,1880,1965,FALSE,FALSE,85,0,2,342.12,342.12,222.497,1511,0,TRUE,0.174,0.182,0.248,0.174,0.182
+c23_lambeth,Shell trading,2018,1943,2018,FALSE,FALSE,75,0,3,155.212,155.212,276.634,1807,0,TRUE,0.077,0.08,0.483,0.077,0.08
+c23_lambeth,Shell trading,2019,1969,2032,FALSE,FALSE,63,0,3,633.455,633.455,297.506,1854,0,TRUE,0.312,0.322,0.099,0.312,0.322
+c23_lambeth,Shell trading,2020,1055,1088,FALSE,FALSE,33,0,2,799.255,799.255,258.488,1634,0,FALSE,0.735,0.758,0.041,0.735,0.758
+c23_lambeth,Shell trading,2021,1449,1490,FALSE,FALSE,41,0,3,644.858,644.858,325.469,1186,0,TRUE,0.433,0.445,0.064,0.433,0.445
+c23_lambeth,Shell trading,2022,2366,3396,FALSE,FALSE,1030,0,3,982.396,982.396,636.436,1272,0,TRUE,0.289,0.415,1.048,0.289,0.415
+c23_lambeth,Shell trading,2023,2317,2625,TRUE,FALSE,308,0,3,1116.261,1116.261,497.484,1431,0,TRUE,0.425,0.482,0.276,0.425,0.482
+c23_lambeth,Shell trading,2024,,2229,,TRUE,,0,3,736.138,736.138,484.688,1590,0,TRUE,0.33,,,0.33,
+c24_milton_keynes,VW and Mercedes,1998,666,666,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,1999,659,659,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2000,815,815,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2001,1069,1069,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2002,1224,1224,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2003,1354,1354,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2004,1168,1168,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2005,1165,1165,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2006,1301,1301,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2007,1437,1437,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2008,1588,1588,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2009,1284,1284,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2010,1425,1425,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2011,1487,1487,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2012,1492,1492,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2013,1417,1417,FALSE,FALSE,0,,,,,,,,,,,,,
+c24_milton_keynes,VW and Mercedes,2014,1742,1742,FALSE,FALSE,0,0,2,313.081,313.081,114.55,1761,0,TRUE,0.18,0.18,0,0.18,0.18
+c24_milton_keynes,VW and Mercedes,2015,2130,2130,FALSE,FALSE,0,0,2,462.195,462.195,122.936,1884,0,TRUE,0.217,0.217,0,0.217,0.217
+c24_milton_keynes,VW and Mercedes,2016,1728,1728,FALSE,FALSE,0,0,2,410.769,410.769,131.182,1935,0,TRUE,0.238,0.238,0,0.238,0.238
+c24_milton_keynes,VW and Mercedes,2017,2011,2011,FALSE,FALSE,0,0,2,484.631,484.631,102.189,1535,0,TRUE,0.241,0.241,0,0.241,0.241
+c24_milton_keynes,VW and Mercedes,2018,2027,2027,FALSE,FALSE,0,0,2,443.797,443.797,109.772,1557,0,TRUE,0.219,0.219,0,0.219,0.219
+c24_milton_keynes,VW and Mercedes,2019,1939,1939,FALSE,FALSE,0,0,2,503.948,503.948,114.081,1541,0,TRUE,0.26,0.26,0,0.26,0.26
+c24_milton_keynes,VW and Mercedes,2020,1164,1164,FALSE,FALSE,0,0,2,385.849,385.849,103.935,1467,0,TRUE,0.331,0.331,0,0.331,0.331
+c24_milton_keynes,VW and Mercedes,2021,958,906,FALSE,FALSE,-52,0,2,359.487,359.487,105.566,1421,0,TRUE,0.397,0.375,-0.145,0.397,0.375
+c24_milton_keynes,VW and Mercedes,2022,949,2265,TRUE,FALSE,1316,0,2,370.22,370.22,113.74,1412,0,TRUE,0.163,0.39,3.555,0.163,0.39
+c24_milton_keynes,VW and Mercedes,2023,,2211,,TRUE,,0,2,481.115,481.115,135.136,1574,0,TRUE,0.218,,,0.218,
+c26_humber,Refiners,1998,425,425,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,1999,480,480,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2000,462,462,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2001,442,442,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2002,402,402,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2003,548,548,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2004,632,632,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2005,610,610,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2006,405,405,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2007,661,661,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2008,910,910,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2009,800,800,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2010,903,903,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2011,639,639,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2012,549,549,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2013,701,701,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2014,646,646,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2015,946,946,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners,2016,979,979,FALSE,FALSE,0,0,1,177.9,182.277,41.776,520,0,FALSE,0.182,0.182,0,0.186,0.186
+c26_humber,Refiners,2017,1154,1154,FALSE,FALSE,0,0,2,739.454,740.701,157.544,1465,0,TRUE,0.641,0.641,0,0.642,0.642
+c26_humber,Refiners,2018,1026,1026,FALSE,FALSE,0,0,2,887.451,888.694,139.172,1389,0,TRUE,0.865,0.865,0,0.866,0.866
+c26_humber,Refiners,2019,1660,1660,FALSE,FALSE,0,0,2,673.428,674.344,147.102,1350,0,TRUE,0.406,0.406,0,0.406,0.406
+c26_humber,Refiners,2020,1188,1179,FALSE,FALSE,-9,0,2,-377.305,-376.518,157.617,1362,0,TRUE,-0.32,-0.318,0.024,-0.319,-0.317
+c26_humber,Refiners,2021,1979,1958,FALSE,FALSE,-21,0,2,373.597,373.597,160.466,1385,0,TRUE,0.191,0.189,-0.056,0.191,0.189
+c26_humber,Refiners,2022,2665,1900,TRUE,FALSE,-765,0,2,1436.632,1437.232,166.673,1381,0,TRUE,0.756,0.539,-0.532,0.756,0.539
+c26_humber,Refiners,2023,,1364,,TRUE,,0,2,716.147,716.147,169.993,1413,0,TRUE,0.525,,,0.525,
+new_southampton_cruise,Carnival plc (group only),1998,173,164,FALSE,FALSE,-9,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),1999,176,166,FALSE,FALSE,-10,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2000,247,237,FALSE,FALSE,-10,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2001,336,325,FALSE,FALSE,-11,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2002,416,405,FALSE,FALSE,-11,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2003,478,463,FALSE,FALSE,-15,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2004,681,664,FALSE,FALSE,-17,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2005,686,672,FALSE,FALSE,-14,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2006,576,560,FALSE,FALSE,-16,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2007,501,488,FALSE,FALSE,-13,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2008,758,743,FALSE,FALSE,-15,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2009,571,560,FALSE,FALSE,-11,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2010,678,666,FALSE,FALSE,-12,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2011,948,932,FALSE,FALSE,-16,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2012,935,937,FALSE,FALSE,2,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2013,984,985,FALSE,FALSE,1,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2014,978,979,FALSE,FALSE,1,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2015,1374,1377,FALSE,FALSE,3,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2016,1481,1482,FALSE,FALSE,1,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2017,1393,1394,FALSE,FALSE,1,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2018,1428,1428,FALSE,FALSE,0,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2019,1409,1412,FALSE,FALSE,3,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2020,585,575,FALSE,FALSE,-10,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2021,540,550,FALSE,FALSE,10,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2022,660,598,FALSE,FALSE,-62,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2023,869,1011,TRUE,FALSE,142,,,,,,,,,,,,,
+new_southampton_cruise,Carnival plc (group only),2024,,1170,,TRUE,,,,,,,,,,,,,,
+new_swindon_energy,Npower,1998,370,617,FALSE,FALSE,247,,,,,,,,,,,,,
+new_swindon_energy,Npower,1999,369,618,FALSE,FALSE,249,,,,,,,,,,,,,
+new_swindon_energy,Npower,2000,367,553,FALSE,FALSE,186,,,,,,,,,,,,,
+new_swindon_energy,Npower,2001,305,476,FALSE,FALSE,171,,,,,,,,,,,,,
+new_swindon_energy,Npower,2002,405,548,FALSE,FALSE,143,,,,,,,,,,,,,
+new_swindon_energy,Npower,2003,470,733,FALSE,FALSE,263,,,,,,,,,,,,,
+new_swindon_energy,Npower,2004,435,814,FALSE,FALSE,379,,,,,,,,,,,,,
+new_swindon_energy,Npower,2005,616,970,FALSE,FALSE,354,,,,,,,,,,,,,
+new_swindon_energy,Npower,2006,741,1284,FALSE,FALSE,543,,,,,,,,,,,,,
+new_swindon_energy,Npower,2007,863,1607,FALSE,FALSE,744,,,,,,,,,,,,,
+new_swindon_energy,Npower,2008,803,1773,FALSE,FALSE,970,,,,,,,,,,,,,
+new_swindon_energy,Npower,2009,818,1792,FALSE,FALSE,974,,,,,,,,,,,,,
+new_swindon_energy,Npower,2010,591,1479,FALSE,FALSE,888,,,,,,,,,,,,,
+new_swindon_energy,Npower,2011,503,1236,FALSE,FALSE,733,,,,,,,,,,,,,
+new_swindon_energy,Npower,2012,476,1157,FALSE,FALSE,681,0,1,238.1,238.1,52,1911,0,TRUE,0.206,0.5,2.86,0.206,0.5
+new_swindon_energy,Npower,2013,487,1220,FALSE,FALSE,733,0,1,-5.7,-5.7,80.7,1874,0,TRUE,-0.005,-0.012,-128.596,-0.005,-0.012
+new_swindon_energy,Npower,2014,566,1345,FALSE,FALSE,779,0,1,169.8,169.8,83,2330,0,TRUE,0.126,0.3,4.588,0.126,0.3
+new_swindon_energy,Npower,2015,477,1374,FALSE,FALSE,897,0,1,235,235,109,2546,0,TRUE,0.171,0.493,3.817,0.171,0.493
+new_swindon_energy,Npower,2016,499,1057,FALSE,FALSE,558,0,1,193,193,103,2371,0,TRUE,0.183,0.387,2.891,0.183,0.387
+new_swindon_energy,Npower,2017,492,729,TRUE,FALSE,237,0,1,171,171,96,1839,0,TRUE,0.235,0.348,1.386,0.235,0.348
+new_swindon_energy,Npower,2018,,805,,TRUE,,0,1,201,201,64,1708,0,TRUE,0.25,,,0.25,
+new_swindon_machinery,Honda,1998,361,330,FALSE,FALSE,-31,,,,,,,,,,,,,
+new_swindon_machinery,Honda,1999,303,265,FALSE,FALSE,-38,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2000,337,302,FALSE,FALSE,-35,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2001,430,370,FALSE,FALSE,-60,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2002,516,456,FALSE,FALSE,-60,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2003,553,478,FALSE,FALSE,-75,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2004,521,453,FALSE,FALSE,-68,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2005,539,488,FALSE,FALSE,-51,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2006,535,461,FALSE,FALSE,-74,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2007,548,467,FALSE,FALSE,-81,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2008,546,452,FALSE,FALSE,-94,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2009,428,392,FALSE,FALSE,-36,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2010,591,540,FALSE,FALSE,-51,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2011,499,445,FALSE,FALSE,-54,0,1,204.34,204.34,124.838,3320,0,TRUE,0.459,0.409,-0.264,0.459,0.409
+new_swindon_machinery,Honda,2012,622,562,FALSE,FALSE,-60,0,1,340.135,340.135,156.382,3322,0,TRUE,0.605,0.547,-0.176,0.605,0.547
+new_swindon_machinery,Honda,2013,714,638,FALSE,FALSE,-76,0,1,338.679,338.679,134.335,3315,0,TRUE,0.531,0.474,-0.224,0.531,0.474
+new_swindon_machinery,Honda,2014,762,664,FALSE,FALSE,-98,0,1,259.808,259.808,129.083,2839,0,TRUE,0.391,0.341,-0.377,0.391,0.341
+new_swindon_machinery,Honda,2015,694,596,FALSE,FALSE,-98,0,1,198.011,198.011,140.82,3022,0,TRUE,0.332,0.285,-0.495,0.332,0.285
+new_swindon_machinery,Honda,2016,858,758,FALSE,FALSE,-100,0,1,245.964,245.964,165.046,3643,0,TRUE,0.324,0.287,-0.407,0.324,0.287
+new_swindon_machinery,Honda,2017,913,784,FALSE,FALSE,-129,0,1,237.791,237.791,159.035,3062,0,TRUE,0.303,0.26,-0.542,0.303,0.26
+new_swindon_machinery,Honda,2018,808,682,FALSE,FALSE,-126,0,1,238.81,238.81,167.186,3762,0,TRUE,0.35,0.296,-0.528,0.35,0.296
+new_swindon_machinery,Honda,2019,854,742,FALSE,FALSE,-112,0,1,310.858,310.858,211.002,3168,0,TRUE,0.419,0.364,-0.36,0.419,0.364
+new_swindon_machinery,Honda,2020,732,595,FALSE,FALSE,-137,0,1,273.147,273.147,206.491,0,0,TRUE,0.459,0.373,-0.502,0.459,0.373
+new_swindon_machinery,Honda,2021,420,277,FALSE,FALSE,-143,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2022,657,262,FALSE,FALSE,-395,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2023,761,285,TRUE,FALSE,-476,,,,,,,,,,,,,
+new_swindon_machinery,Honda,2024,,239,,TRUE,,,,,,,,,,,,,,
+pharma,AstraZeneca,1998,1407,1424,FALSE,FALSE,17,,,,,,,,,,,,,
+pharma,AstraZeneca,1999,1565,1589,FALSE,FALSE,24,,,,,,,,,,,,,
+pharma,AstraZeneca,2000,1620,1638,FALSE,FALSE,18,,,,,,,,,,,,,
+pharma,AstraZeneca,2001,2272,2214,FALSE,FALSE,-58,,,,,,,,,,,,,
+pharma,AstraZeneca,2002,2277,2184,FALSE,FALSE,-93,,,,,,,,,,,,,
+pharma,AstraZeneca,2003,1739,1647,FALSE,FALSE,-92,,,,,,,,,,,,,
+pharma,AstraZeneca,2004,2377,2322,FALSE,FALSE,-55,,,,,,,,,,,,,
+pharma,AstraZeneca,2005,2629,2513,FALSE,FALSE,-116,,,,,,,,,,,,,
+pharma,AstraZeneca,2006,2882,2779,FALSE,FALSE,-103,,,,,,,,,,,,,
+pharma,AstraZeneca,2007,2786,2657,FALSE,FALSE,-129,,,,,,,,,,,,,
+pharma,AstraZeneca,2008,2608,2716,FALSE,FALSE,108,,,,,,,,,,,,,
+pharma,AstraZeneca,2009,2617,2623,FALSE,FALSE,6,,,,,,,,,,,,,
+pharma,AstraZeneca,2010,2648,2680,FALSE,FALSE,32,,,,,,,,,,,,,
+pharma,AstraZeneca,2011,2937,3158,FALSE,FALSE,221,,,,,,,,,,,,,
+pharma,AstraZeneca,2012,3205,3463,FALSE,FALSE,258,0,2,1401.804,2850.45,788.718,7866,428,TRUE,0.405,0.437,0.184,0.823,0.889
+pharma,AstraZeneca,2013,3200,3833,FALSE,FALSE,633,0,2,1042.705,2294.403,789.56,7242,464,TRUE,0.272,0.326,0.607,0.599,0.717
+pharma,AstraZeneca,2014,3183,3809,FALSE,FALSE,626,0,2,900.647,2146.352,593.594,7145,0,TRUE,0.236,0.283,0.695,0.563,0.674
+pharma,AstraZeneca,2015,3428,5163,FALSE,FALSE,1735,0,2,816.121,2611.207,744.696,7114,0,TRUE,0.158,0.238,2.126,0.506,0.762
+pharma,AstraZeneca,2016,3806,6049,FALSE,FALSE,2243,0,2,688.708,2989.367,703.849,7035,0,TRUE,0.114,0.181,3.257,0.494,0.785
+pharma,AstraZeneca,2017,3232,5179,FALSE,FALSE,1947,0,2,-64.259,2437.133,739.023,6718,0,TRUE,-0.012,-0.02,-30.299,0.471,0.754
+pharma,AstraZeneca,2018,3108,5608,FALSE,FALSE,2500,0,2,881.376,3195.994,754.525,7002,0,TRUE,0.157,0.284,2.836,0.57,1.028
+pharma,AstraZeneca,2019,2891,5609,FALSE,FALSE,2718,0,2,1132.269,3590.389,803,7142,0,TRUE,0.202,0.392,2.4,0.64,1.242
+pharma,AstraZeneca,2020,2893,4603,FALSE,FALSE,1710,0,2,1531,4354,831,7586,2973,TRUE,0.333,0.529,1.117,0.946,1.505
+pharma,AstraZeneca,2021,2050,4608,FALSE,FALSE,2558,0,2,536,4275,1013,8518,3483,TRUE,0.116,0.261,4.772,0.928,2.085
+pharma,AstraZeneca,2022,2659,4717,FALSE,FALSE,2058,0,2,2551,6944,1235,9378,3726,TRUE,0.541,0.959,0.807,1.472,2.612
+pharma,AstraZeneca,2023,3210,6041,TRUE,FALSE,2831,0,2,3229,7589,1324,10288,4409,TRUE,0.535,1.006,0.877,1.256,2.364
+pharma,AstraZeneca,2024,,6204,,TRUE,,0,2,4758,9091,1432,10661,4473,TRUE,0.767,,,1.465,
+pharma,GSK,1998,2432,2356,FALSE,FALSE,-76,,,,,,,,,,,,,
+pharma,GSK,1999,2850,2698,FALSE,FALSE,-152,,,,,,,,,,,,,
+pharma,GSK,2000,3053,2908,FALSE,FALSE,-145,,,,,,,,,,,,,
+pharma,GSK,2001,2978,2903,FALSE,FALSE,-75,,,,,,,,,,,,,
+pharma,GSK,2002,3070,3005,FALSE,FALSE,-65,,,,,,,,,,,,,
+pharma,GSK,2003,3416,3304,FALSE,FALSE,-112,,,,,,,,,,,,,
+pharma,GSK,2004,3308,3227,FALSE,FALSE,-81,,,,,,,,,,,,,
+pharma,GSK,2005,3474,3683,FALSE,FALSE,209,,,,,,,,,,,,,
+pharma,GSK,2006,3863,4144,FALSE,FALSE,281,,,,,,,,,,,,,
+pharma,GSK,2007,4170,4307,FALSE,FALSE,137,,,,,,,,,,,,,
+pharma,GSK,2008,4881,5087,FALSE,FALSE,206,,,,,,,,,,,,,
+pharma,GSK,2009,4518,4752,FALSE,FALSE,234,,,,,,,,,,,,,
+pharma,GSK,2010,4384,4449,FALSE,FALSE,65,,,,,,,,,,,,,
+pharma,GSK,2011,4108,4160,FALSE,FALSE,52,,,,,,,,,,,,,
+pharma,GSK,2012,3711,3737,FALSE,FALSE,26,2,6,1651.125,2692.875,975.081,12535,3609,TRUE,0.442,0.445,0.016,0.721,0.726
+pharma,GSK,2013,3874,4141,FALSE,FALSE,267,2,6,1903.791,2901.03,1049.338,13706,3532,TRUE,0.46,0.491,0.14,0.701,0.749
+pharma,GSK,2014,3928,4405,FALSE,FALSE,477,2,6,1828.604,2837.159,969.544,11855,3276,TRUE,0.415,0.466,0.261,0.644,0.722
+pharma,GSK,2015,3875,4350,FALSE,FALSE,475,2,6,1656.09,2626.385,971.308,10457,3742,TRUE,0.381,0.427,0.287,0.604,0.678
+pharma,GSK,2016,4265,4766,FALSE,FALSE,501,2,6,1672.665,2619.7,990.47,14406,3803,TRUE,0.351,0.392,0.3,0.55,0.614
+pharma,GSK,2017,4488,4901,FALSE,FALSE,413,2,6,1654.244,2672.32,1057.128,11242,3831,TRUE,0.338,0.369,0.25,0.545,0.595
+pharma,GSK,2018,4669,5206,FALSE,FALSE,537,2,6,1785.6,2779.158,1125.696,10028,3439,TRUE,0.343,0.382,0.301,0.534,0.595
+pharma,GSK,2019,5113,6423,FALSE,FALSE,1310,2,6,1966.989,3008.411,1046.417,9287,3317,TRUE,0.306,0.385,0.666,0.468,0.588
+pharma,GSK,2020,6048,7592,FALSE,FALSE,1544,2,6,1508.174,2692.494,997.614,8854,3260,TRUE,0.199,0.249,1.024,0.355,0.445
+pharma,GSK,2021,6372,8032,FALSE,FALSE,1660,2,6,1497.344,2832.65,990.59,8271,3259,TRUE,0.186,0.235,1.109,0.353,0.445
+pharma,GSK,2022,6170,7999,FALSE,FALSE,1829,2,6,1537.791,2897.164,1011.912,8024,3245,TRUE,0.192,0.249,1.189,0.362,0.47
+pharma,GSK,2023,7675,7905,TRUE,FALSE,230,2,6,1622.35,3010.619,1130.543,8723,3328,TRUE,0.205,0.211,0.142,0.381,0.392
+pharma,GSK,2024,,8440,,TRUE,,2,6,2155.086,3688.819,1203.071,7891,3282,TRUE,0.255,,,0.437,
+pharma,Unexplained,1998,170,127,FALSE,FALSE,-43,,,,,,,,,,,,,
+pharma,Unexplained,1999,173,138,FALSE,FALSE,-35,,,,,,,,,,,,,
+pharma,Unexplained,2000,174,146,FALSE,FALSE,-28,,,,,,,,,,,,,
+pharma,Unexplained,2001,143,140,FALSE,FALSE,-3,,,,,,,,,,,,,
+pharma,Unexplained,2002,149,142,FALSE,FALSE,-7,,,,,,,,,,,,,
+pharma,Unexplained,2003,133,127,FALSE,FALSE,-6,,,,,,,,,,,,,
+pharma,Unexplained,2004,117,115,FALSE,FALSE,-2,,,,,,,,,,,,,
+pharma,Unexplained,2005,123,119,FALSE,FALSE,-4,,,,,,,,,,,,,
+pharma,Unexplained,2006,142,138,FALSE,FALSE,-4,,,,,,,,,,,,,
+pharma,Unexplained,2007,144,132,FALSE,FALSE,-12,,,,,,,,,,,,,
+pharma,Unexplained,2008,134,122,FALSE,FALSE,-12,,,,,,,,,,,,,
+pharma,Unexplained,2009,139,126,FALSE,FALSE,-13,,,,,,,,,,,,,
+pharma,Unexplained,2010,111,102,FALSE,FALSE,-9,,,,,,,,,,,,,
+pharma,Unexplained,2011,77,68,FALSE,FALSE,-9,,,,,,,,,,,,,
+pharma,Unexplained,2012,58,57,FALSE,FALSE,-1,,,,,,,,,,,,,
+pharma,Unexplained,2013,96,92,FALSE,FALSE,-4,,,,,,,,,,,,,
+pharma,Unexplained,2014,96,91,FALSE,FALSE,-5,,,,,,,,,,,,,
+pharma,Unexplained,2015,159,360,FALSE,FALSE,201,,,,,,,,,,,,,
+pharma,Unexplained,2016,172,609,FALSE,FALSE,437,,,,,,,,,,,,,
+pharma,Unexplained,2017,173,353,FALSE,FALSE,180,,,,,,,,,,,,,
+pharma,Unexplained,2018,165,564,FALSE,FALSE,399,,,,,,,,,,,,,
+pharma,Unexplained,2019,212,465,FALSE,FALSE,253,,,,,,,,,,,,,
+pharma,Unexplained,2020,269,2442,FALSE,FALSE,2173,,,,,,,,,,,,,
+pharma,Unexplained,2021,300,2194,FALSE,FALSE,1894,,,,,,,,,,,,,
+pharma,Unexplained,2022,393,3486,FALSE,FALSE,3093,,,,,,,,,,,,,
+pharma,Unexplained,2023,226,1899,TRUE,FALSE,1673,,,,,,,,,,,,,
+pharma,Unexplained,2024,,2612,,TRUE,,,,,,,,,,,,,,

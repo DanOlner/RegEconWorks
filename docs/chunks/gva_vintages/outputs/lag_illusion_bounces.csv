@@ -1,0 +1,5 @@
+variant,cells,bounces,per_1000,near_a_step,jobs_side,gva_side,label
+annual,71712,2794,39,61,2338,456,Single year
+two_year,64740,106,1.6,12,0,0,Two-year average (this year and last)
+three_centred,57914,15,0.3,2,0,0,"Three-year average (last, this and next year)"
+lag_matched,64740,480,7.4,23,0,0,Jobs averaged over this year and last

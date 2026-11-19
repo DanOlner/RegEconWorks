@@ -1,0 +1,85 @@
+version,edition,level,group,comparisons,median_abs_pp,p95_abs_pp,p99_abs_pp,within_0.1pp,max_abs_pp
+v2,Dec 2018,1,all industries,20724,0.018,0.44,1.076,0.7748,7.399
+v2,Dec 2018,1,all-industry total,228,0.001,0.002,0.003,1,0.004
+v2,Dec 2018,1,cells of £1 billion or more,10192,0.01,0.089,0.143,0.9672,0.271
+v2,Dec 2018,2,all industries,40110,0.091,2.096,5.67,0.5161,201.66
+v2,Dec 2018,2,all-industry total,779,0.132,0.556,1.26,0.38,33.579
+v2,Dec 2018,2,cells of £1 billion or more,13380,0.053,1.308,3.678,0.6581,201.66
+v3,Dec 2018,1,all industries,20724,0.018,0.44,1.076,0.7748,7.399
+v3,Dec 2018,1,all-industry total,228,0.001,0.002,0.003,1,0.004
+v3,Dec 2018,1,cells of £1 billion or more,10192,0.01,0.089,0.143,0.9672,0.271
+v3,Dec 2018,2,all industries,40110,0.091,2.096,5.67,0.5161,201.66
+v3,Dec 2018,2,all-industry total,779,0.132,0.556,1.26,0.38,33.579
+v3,Dec 2018,2,cells of £1 billion or more,13380,0.053,1.308,3.678,0.6581,201.66
+v4,Dec 2018,1,all industries,20724,0.018,0.44,1.076,0.7748,7.399
+v4,Dec 2018,1,all-industry total,228,0.001,0.002,0.003,1,0.004
+v4,Dec 2018,1,cells of £1 billion or more,10192,0.01,0.089,0.143,0.9672,0.271
+v4,Dec 2018,2,all industries,40110,0.104,2.161,5.691,0.4936,201.66
+v4,Dec 2018,2,all-industry total,779,0.131,0.556,1.26,0.3864,33.579
+v4,Dec 2018,2,cells of £1 billion or more,13380,0.057,1.308,3.678,0.6525,201.66
+v5,Dec 2019,1,all industries,21821,0.018,0.473,1.182,0.7744,13.556
+v5,Dec 2019,1,all-industry total,240,0,0.002,0.002,1,0.002
+v5,Dec 2019,1,cells of £1 billion or more,11031,0.011,0.088,0.138,0.9652,1.046
+v5,Dec 2019,2,all industries,42107,0.102,2.091,5.608,0.4957,32.361
+v5,Dec 2019,2,all-industry total,820,0.119,0.436,0.859,0.4195,1.835
+v5,Dec 2019,2,cells of £1 billion or more,14202,0.056,1.122,3.608,0.6441,14.659
+v6,May 2021,1,all industries,22912,0.018,0.441,1.158,0.778,21.333
+v6,May 2021,1,all-industry total,252,0,0.002,0.002,1,0.003
+v6,May 2021,1,cells of £1 billion or more,11673,0.01,0.085,0.134,0.9704,0.671
+v6,May 2021,2,all industries,44425,0.113,2.688,6.24,0.4798,42.286
+v6,May 2021,2,all-industry total,861,0.118,0.927,1.562,0.4286,1.942
+v6,May 2021,2,cells of £1 billion or more,15132,0.059,1.815,4.073,0.6236,13.232
+v7,May 2021,1,all industries,22912,0.018,0.441,1.158,0.778,21.333
+v7,May 2021,1,all-industry total,252,0,0.002,0.002,1,0.003
+v7,May 2021,1,cells of £1 billion or more,11673,0.01,0.085,0.134,0.9704,0.671
+v7,May 2021,2,all industries,44425,0.113,2.688,6.24,0.4798,42.286
+v7,May 2021,2,all-industry total,861,0.118,0.927,1.562,0.4286,1.942
+v7,May 2021,2,cells of £1 billion or more,15132,0.059,1.815,4.073,0.6236,13.232
+v8,May 2021,1,all industries,22912,0.018,0.441,1.158,0.778,21.333
+v8,May 2021,1,all-industry total,252,0,0.002,0.002,1,0.003
+v8,May 2021,1,cells of £1 billion or more,11673,0.01,0.085,0.134,0.9704,0.671
+v8,May 2021,2,all industries,44425,0.096,2.089,5.553,0.5076,42.286
+v8,May 2021,2,all-industry total,861,0.107,0.436,0.859,0.4681,1.817
+v8,May 2021,2,cells of £1 billion or more,15132,0.052,1.045,3.114,0.6708,13.232
+v9,May 2022,1,all industries,23742,0.016,0.474,1.314,0.7872,12.537
+v9,May 2022,1,all-industry total,264,0,0.002,0.003,1,0.004
+v9,May 2022,1,cells of £1 billion or more,12355,0.01,0.086,0.175,0.9656,12.537
+v9,May 2022,2,all industries,45622,0.085,2.064,5.607,0.526,45.833
+v9,May 2022,2,all-industry total,902,0.144,0.539,0.978,0.3603,2.716
+v9,May 2022,2,cells of £1 billion or more,16161,0.048,1.351,3.524,0.6696,18.96
+v10,Apr 2023,1,all industries,24820,0.018,0.5,1.411,0.7796,421.114
+v10,Apr 2023,1,all-industry total,276,0,0.002,0.008,1,0.014
+v10,Apr 2023,1,cells of £1 billion or more,12958,0.01,0.09,0.213,0.961,421.114
+v10,Apr 2023,2,all industries,47711,0.088,2.105,5.896,0.5204,499.41
+v10,Apr 2023,2,all-industry total,943,0.168,0.631,1.584,0.3171,3.081
+v10,Apr 2023,2,cells of £1 billion or more,16968,0.049,1.384,4.663,0.663,499.41
+v11,Apr 2024,1,all industries,25895,0.018,0.519,1.448,0.7743,946.535
+v11,Apr 2024,1,all-industry total,288,0.001,0.003,0.027,1,0.049
+v11,Apr 2024,1,cells of £1 billion or more,13625,0.01,0.095,0.269,0.9554,946.535
+v11,Apr 2024,2,all industries,49791,0.09,2.083,5.854,0.5175,91.774
+v11,Apr 2024,2,all-industry total,984,0.151,0.58,1.002,0.3537,2.468
+v11,Apr 2024,2,cells of £1 billion or more,17904,0.05,1.326,4.74,0.6527,91.774
+v12,Apr 2025,1,all industries,27563,0.025,0.878,3.299,0.7126,272.758
+v12,Apr 2025,1,all-industry total,300,0.001,0.229,0.337,0.8333,0.677
+v12,Apr 2025,1,cells of £1 billion or more,14355,0.013,0.409,2.533,0.8823,15.014
+v12,Apr 2025,2,all industries,56058,0.063,1.776,5.199,0.5708,240
+v12,Apr 2025,2,all-industry total,1150,0.068,0.417,0.901,0.5904,6.872
+v12,Apr 2025,2,cells of £1 billion or more,19227,0.032,0.983,3.14,0.753,46.69
+v13,Apr 2025,1,all industries,27563,0.024,0.799,2.731,0.7204,29.786
+v13,Apr 2025,1,all-industry total,300,0.001,0.151,0.29,0.8933,0.485
+v13,Apr 2025,1,cells of £1 billion or more,14355,0.013,0.29,2.061,0.8971,15.014
+v13,Apr 2025,2,all industries,56058,0.053,1.523,4.254,0.5964,240
+v13,Apr 2025,2,all-industry total,1150,0.034,0.325,0.675,0.7409,1.945
+v13,Apr 2025,2,cells of £1 billion or more,19227,0.028,0.544,1.819,0.8217,11.551
+v14,Sep 2026,1,all industries,26288,0.029,5.296,15.962,0.6597,144.258
+v14,Sep 2026,1,all-industry total,286,0,1.033,2.134,0.8252,6.195
+v14,Sep 2026,1,cells of £1 billion or more,13046,0.011,1.701,5.311,0.8662,23.655
+v14,Sep 2026,2,all industries,48169,0.075,1.869,4.726,0.5496,255
+v14,Sep 2026,2,all-industry total,988,0.091,0.461,0.993,0.5455,5.918
+v14,Sep 2026,2,cells of £1 billion or more,17427,0.04,0.905,2.829,0.7086,39.669
+current,Sep 2026,1,all industries,28665,0.023,0.503,1.454,0.7607,21.528
+current,Sep 2026,1,all-industry total,312,0,0.037,0.076,1,0.084
+current,Sep 2026,1,cells of £1 billion or more,15110,0.012,0.107,0.276,0.9432,6.842
+current,Sep 2026,2,all industries,58304,0.078,1.912,4.752,0.542,255
+current,Sep 2026,2,all-industry total,1196,0.095,0.471,0.942,0.5192,5.918
+current,Sep 2026,2,cells of £1 billion or more,20346,0.044,0.912,2.693,0.6921,39.669

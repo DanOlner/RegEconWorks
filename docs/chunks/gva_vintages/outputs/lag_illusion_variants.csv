@@ -1,0 +1,5 @@
+variant,label,g_from,g_to,j_from,j_to
+annual,Single year,0,0,0,0
+two_year,Two-year average (this year and last),-1,0,-1,0
+three_centred,"Three-year average (last, this and next year)",-1,1,-1,1
+lag_matched,Jobs averaged over this year and last,0,0,-1,0

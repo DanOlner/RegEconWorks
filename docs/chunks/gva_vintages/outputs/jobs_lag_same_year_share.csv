@@ -1,0 +1,7 @@
+group,steps,median_share_in_same_year,lo,hi
+all steps,241,0.44,0.36,0.51
+public services,19,0.69,0.52,0.96
+everything else,222,0.43,0.35,0.47
+manufacturing,36,0.47,0.36,0.58
+market services,161,0.41,0.34,0.49
+"doubling or halving, 1,000+ jobs",44,0.32,0.23,0.43

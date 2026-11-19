@@ -1,0 +1,484 @@
+area,area_name,industry,year,direction,jobs_before,jobs,late_gva,rp_annual,rp_three_centred
+TLC13,Darlington,53,2011,jobs down,1000,500,3.51,1.05,0.79
+TLC21,Northumberland,CI-CJ,2011,jobs down,1500,1000,7.48,0.97,0.79
+TLC21,Northumberland,DE,2011,jobs up,850,1355,5.78,0.9,1.08
+TLC22,Tyneside,65-66,2011,jobs up,2340,3775,128.13,0.48,0.66
+TLC23,Sunderland,52,2011,jobs up,1250,2500,4.42,0.79,0.91
+TLD37,Greater Manchester North East,95,2011,jobs down,1175,625,2.78,1.32,1.01
+TLD41,Blackburn with Darwen,87,2011,jobs down,1750,1250,0.72,0.94,0.82
+TLD45,Mid Lancashire,42,2011,jobs up,5325,10700,30.97,0.45,0.53
+TLD46,East Lancashire,61-63,2011,jobs up,1645,2890,4.61,0.37,0.48
+TLD46,East Lancashire,78-80,2011,jobs up,1785,2790,3.29,0.65,0.75
+TLD62,Cheshire East,DE,2011,jobs down,2150,1165,1.01,1.17,0.92
+TLD72,Liverpool,58-60,2011,jobs up,1600,6975,2.22,0.2,0.27
+TLD74,Wirral,46,2011,jobs up,2000,3000,9.4,0.36,0.41
+TLE12,East Riding of Yorkshire,69,2011,jobs up,900,1500,9.69,0.83,0.99
+TLE44,Calderdale and Kirklees,58-60,2011,jobs down,3005,750,12.64,0.73,0.34
+TLF13,South and West Derbyshire,53,2011,jobs down,2475,1275,1.74,1.11,0.91
+TLF14,Nottingham,CA,2011,jobs down,3120,1875,2,4.03,3.03
+TLF15,North Nottinghamshire,53,2011,jobs down,2000,1000,2.06,1.27,0.97
+TLF16,South Nottinghamshire,49-51,2011,jobs down,2515,1525,3.44,0.99,0.81
+TLF21,Leicester,72-73,2011,jobs down,1500,600,0.11,1.32,0.91
+TLF24,West Northamptonshire,65-66,2011,jobs down,1645,1060,10.61,0.78,0.6
+TLF25,North Northamptonshire,53,2011,jobs down,2600,900,8.37,1.25,0.75
+TLG23,Stoke-on-Trent,53,2011,jobs down,2500,1000,2.54,0.74,0.47
+TLG32,Solihull,72-73,2011,jobs up,1020,1795,6,0.4,0.47
+TLG32,Solihull,88,2011,jobs up,2250,3500,10.3,0.82,1.04
+TLG33,Coventry,70,2011,jobs down,3000,2000,9.1,2.55,2.13
+TLG36,Dudley,82,2011,jobs down,1750,1250,0.18,3.76,3.31
+TLH16,North and West Norfolk,78-80,2011,jobs down,3850,2200,3.19,1.06,0.78
+TLH21,Luton,69,2011,jobs up,1500,2500,7.03,0.75,0.82
+TLH25,Central Bedfordshire,96,2011,jobs down,2000,1250,6.12,1.14,1.04
+TLI31,Camden and City of London,52,2011,jobs down,12900,4750,269.36,3.84,2.46
+TLI42,Tower Hamlets,65-66,2011,jobs up,17250,34000,65.62,0.8,0.9
+TLI43,Haringey and Islington,52,2011,jobs up,800,1700,4.17,1.65,1.96
+TLI43,Haringey and Islington,87,2011,jobs down,5500,3250,13.69,0.85,0.74
+TLI44,Lewisham and Southwark,52,2011,jobs up,1300,2300,40.78,2.63,2.53
+TLI54,Enfield,53,2011,jobs down,1500,700,2.37,1.61,1.13
+TLI54,Enfield,64,2011,jobs down,1500,1000,1.54,0.71,0.67
+TLI62,Croydon,81,2011,jobs down,6000,3000,1.21,0.65,0.49
+TLI73,Ealing,O,2011,jobs up,4000,6000,23.32,0.71,0.78
+TLI74,Harrow and Hillingdon,74,2011,jobs up,800,1300,7.41,1.63,2.01
+TLJ12,Milton Keynes,53,2011,jobs down,3500,1500,5.32,1.02,0.71
+TLJ12,Milton Keynes,71,2011,jobs down,3000,1750,9.17,0.91,0.68
+TLJ13,Buckinghamshire,64,2011,jobs down,3100,2000,31.93,0.43,0.32
+TLJ13,Buckinghamshire,CD-CG,2011,jobs up,1805,3080,0.04,1.31,1.63
+TLJ14,Oxfordshire CC,42,2011,jobs down,2025,1140,30.52,1.08,0.9
+TLJ22,East Sussex CC,42,2011,jobs down,2000,1125,13.33,1.19,0.92
+TLJ25,West Surrey,90-91,2011,jobs up,1685,2415,9.61,1.27,1.5
+TLJ25,West Surrey,CH,2011,jobs down,2715,1785,3.16,1.32,1.09
+TLJ25,West Surrey,CK-CL,2011,jobs down,9110,6075,36.75,1.24,1.1
+TLJ26,East Surrey,42,2011,jobs down,1575,810,0.73,2.84,2.26
+TLJ27,West Sussex (South West),CA,2011,jobs up,1235,1945,11.74,0.88,1.06
+TLJ28,West Sussex (North East),42,2011,jobs down,1900,1050,31.92,2.21,1.69
+TLJ32,Southampton,71,2011,jobs down,2000,1000,11.78,0.9,0.59
+TLJ32,Southampton,CA,2011,jobs down,1000,350,55.8,11.23,7.07
+TLJ37,North Hampshire,CK-CL,2011,jobs down,2425,1365,13.55,1.38,1.06
+TLJ45,Mid Kent,42,2011,jobs down,2500,925,13.65,1.91,1.25
+TLK11,"Bristol, City of",CA,2011,jobs down,2350,1560,60.84,2.99,2.71
+TLK13,Gloucestershire CC,94,2011,jobs down,2325,1600,8.26,0.55,0.52
+TLK24,"Bournemouth, Christchurch and Poole",46,2011,jobs down,7000,4500,53.79,1.06,0.85
+TLK24,"Bournemouth, Christchurch and Poole",CI-CJ,2011,jobs up,1500,2500,12.03,0.76,0.9
+TLK42,Torbay,78-80,2011,jobs up,1625,2750,2.24,0.45,0.48
+TLK43,Devon CC,41,2011,jobs down,11050,6000,1.52,0.77,0.63
+TLK43,Devon CC,69,2011,jobs down,7725,5550,3.99,0.54,0.49
+TLL16,Gwent Valleys,42,2011,jobs down,1100,500,9.32,0.86,0.56
+TLL16,Gwent Valleys,71,2011,jobs down,1175,540,2.82,0.76,0.53
+TLL21,Monmouthshire and Newport,52,2011,jobs up,850,1600,10.63,0.79,1.07
+TLL22,Cardiff and Vale of Glamorgan,52,2011,jobs down,2950,1850,12.59,1.09,0.87
+TLM50,Aberdeen City and Aberdeenshire,78-80,2011,jobs up,7375,13500,24.11,1.15,1.37
+TLM50,Aberdeen City and Aberdeenshire,94,2011,jobs down,2050,1300,0.33,0.84,0.75
+TLM66,Shetland Islands,86,2011,jobs down,2000,1250,7.43,0.95,0.78
+TLM71,Angus and Dundee City,CK-CL,2011,jobs down,1830,1115,25.59,1.25,1
+TLM73,East Lothian and Midlothian,41,2011,jobs down,1800,1200,4.65,0.33,0.31
+TLM75,City of Edinburgh,52,2011,jobs down,3000,2250,9.25,0.37,0.29
+TLM76,Falkirk,52,2011,jobs up,1250,2500,55.79,3.01,3.7
+TLM76,Falkirk,86,2011,jobs up,6000,9000,0.33,0.89,0.98
+TLM77,"Perth and Kinross, and Stirling",86,2011,jobs down,10000,6250,27.22,0.96,0.79
+TLM78,West Lothian,41,2011,jobs down,1500,1000,8.75,0.46,0.43
+TLM82,Glasgow City,74,2011,jobs down,2250,1500,3.06,1.06,0.9
+TLM95,South Lanarkshire,86,2011,jobs up,8000,12000,1.5,0.79,0.88
+TLC11,Hartlepool and Stockton-on-Tees,61-63,2012,jobs down,1990,1085,10.3,0.52,0.43
+TLC14,Durham,78-80,2012,jobs up,2850,4700,3.1,0.5,0.59
+TLC23,Sunderland,DE,2012,jobs up,2920,4700,104.29,0.89,0.99
+TLD33,Manchester,74,2012,jobs up,1250,2250,14.99,0.6,0.78
+TLD36,Greater Manchester North West,74,2012,jobs up,650,1300,0.22,0.44,0.54
+TLD37,Greater Manchester North East,74,2012,jobs up,525,1050,4.3,0.39,0.5
+TLD41,Blackburn with Darwen,CM,2012,jobs up,1100,2075,0.59,0.44,0.52
+TLD47,Chorley and West Lancashire,70,2012,jobs up,1000,1600,1.12,0.55,0.63
+TLD62,Cheshire East,74,2012,jobs up,700,1500,5.39,0.74,0.86
+TLD71,East Merseyside,CA,2012,jobs down,1700,1010,37.67,1.34,1.28
+TLE32,Sheffield,42,2012,jobs down,1750,1000,14.17,1.34,1.08
+TLF22,Leicestershire CC and Rutland,70,2012,jobs up,8075,14550,21.43,0.39,0.51
+TLF24,West Northamptonshire,78-80,2012,jobs down,17110,10950,57.44,0.96,0.76
+TLF25,North Northamptonshire,42,2012,jobs down,1350,775,8.49,1.17,1
+TLF25,North Northamptonshire,92-93,2012,jobs down,2575,1515,0.23,0.89,0.7
+TLG38,Walsall,82,2012,jobs up,1500,2250,9.72,0.22,0.3
+TLH17,Breckland and South Norfolk,78-80,2012,jobs up,1765,4045,1.81,0.51,0.62
+TLH31,Southend-on-Sea,CM,2012,jobs up,825,2000,7.33,1.17,1.41
+TLH32,Thurrock,46,2012,jobs down,5000,3000,15.23,1.26,1.06
+TLH34,Essex Haven Gateway,58-60,2012,jobs down,2980,2075,4.71,0.31,0.28
+TLH35,West Essex,78-80,2012,jobs down,6100,3780,27.05,1.58,1.29
+TLH36,Heart of Essex,52,2012,jobs up,900,1450,5.57,0.68,0.8
+TLH37,Essex Thames Gateway,58-60,2012,jobs up,635,1775,3.29,0.1,0.13
+TLI31,Camden and City of London,43,2012,jobs up,2000,3500,19.54,0.78,0.95
+TLI34,Wandsworth,53,2012,jobs down,2250,1000,36.85,1.6,1.09
+TLI41,Hackney and Newham,52,2012,jobs down,4000,2400,69.92,1.51,1.49
+TLI44,Lewisham and Southwark,DE,2012,jobs down,1325,815,127.45,2.67,1.86
+TLI54,Enfield,CA,2012,jobs up,1250,2000,1.59,0.88,0.98
+TLI73,Ealing,87,2012,jobs up,1500,2250,2.05,2.53,2.98
+TLI75,Hounslow and Richmond upon Thames,CA,2012,jobs up,650,1150,11.76,1.84,2.11
+TLJ21,Brighton and Hove,58-60,2012,jobs up,835,1735,13.21,0.66,0.82
+TLJ25,West Surrey,58-60,2012,jobs up,2125,3645,1.24,0.9,1.07
+TLJ26,East Surrey,49-51,2012,jobs up,1380,2095,5.94,0.64,0.77
+TLJ43,Kent Thames Gateway,CM,2012,jobs down,1615,1075,14.18,1.7,1.33
+TLJ44,East Kent,41,2012,jobs down,3350,2100,12.75,0.79,0.67
+TLJ45,Mid Kent,52,2012,jobs down,3250,1900,24.02,0.93,0.7
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",70,2012,jobs down,11250,6000,54.77,1.16,0.79
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",94,2012,jobs up,1650,2450,0.17,0.53,0.54
+TLK23,Somerset CC,49-51,2012,jobs down,5800,3660,8.73,0.92,0.77
+TLL14,South West Wales,CK-CL,2012,jobs up,1370,2405,0.15,0.54,0.57
+TLL21,Monmouthshire and Newport,64,2012,jobs down,3300,2000,41.54,0.49,0.38
+TLL22,Cardiff and Vale of Glamorgan,CK-CL,2012,jobs up,865,1585,41.82,0.36,0.55
+TLL24,Powys,55,2012,jobs up,1500,2250,2.02,0.53,0.61
+TLL24,Powys,O,2012,jobs up,2000,3500,4.36,0.78,0.89
+TLM72,Clackmannanshire and Fife,69,2012,jobs down,2225,1425,0.49,0.51,0.47
+TLM77,"Perth and Kinross, and Stirling",DE,2012,jobs down,3075,1655,163.74,3.46,2.38
+TLM84,North Lanarkshire,41,2012,jobs down,4500,2500,22.03,0.57,0.42
+TLM95,South Lanarkshire,81,2012,jobs down,7000,4500,4.92,0.93,0.74
+TLC12,South Teesside,78-80,2013,jobs down,3725,2430,17.17,0.96,0.74
+TLD33,Manchester,58-60,2013,jobs down,2850,1200,129.61,2.61,1.63
+TLD33,Manchester,82,2013,jobs up,5000,9000,50.91,0.5,0.63
+TLD36,Greater Manchester North West,70,2013,jobs up,2500,4750,11.12,0.17,0.22
+TLD63,Cheshire West and Chester,92-93,2013,jobs up,1600,3850,0.88,0.53,0.69
+TLD72,Liverpool,58-60,2013,jobs down,6850,1800,7.93,0.78,0.43
+TLE13,North and North East Lincolnshire,CM,2013,jobs up,1950,2810,15.36,0.57,0.63
+TLE22,North Yorkshire CC,58-60,2013,jobs down,6750,785,0.04,1.77,0.55
+TLE31,"Barnsley, Doncaster and Rotherham",81,2013,jobs up,4000,7750,1.85,0.61,0.71
+TLF11,Derby,CH,2013,jobs down,2050,1325,18.19,1.86,1.33
+TLF13,South and West Derbyshire,72-73,2013,jobs up,560,1080,0.71,0.75,0.98
+TLF14,Nottingham,82,2013,jobs down,5000,2000,12.8,1.38,0.81
+TLF16,South Nottinghamshire,52,2013,jobs up,775,1350,3.41,0.48,0.66
+TLF30,Lincolnshire CC,DE,2013,jobs up,3350,5095,42.38,0.62,0.72
+TLG32,Solihull,72-73,2013,jobs down,1550,820,9.74,0.75,0.54
+TLG36,Dudley,61-63,2013,jobs down,2425,1550,32.05,0.86,0.69
+TLH12,Cambridgeshire CC,53,2013,jobs down,3650,1950,12.9,1.22,0.88
+TLH14,Suffolk CC,CM,2013,jobs down,5070,3020,25.49,0.96,0.75
+TLH35,West Essex,CK-CL,2013,jobs down,1735,960,2.79,0.35,0.28
+TLH37,Essex Thames Gateway,81,2013,jobs up,2200,3600,18.07,1.23,1.36
+TLI43,Haringey and Islington,78-80,2013,jobs up,12700,19425,29.46,1.23,1.44
+TLI52,Barking & Dagenham and Havering,CK-CL,2013,jobs down,4895,3265,34.97,3.4,2.81
+TLI53,Redbridge and Waltham Forest,70,2013,jobs up,1400,2450,1.83,1.23,1.47
+TLI53,Redbridge and Waltham Forest,81,2013,jobs up,2500,7500,0.97,0.54,0.63
+TLI73,Ealing,81,2013,jobs down,1750,1000,1.44,1.84,1.37
+TLI73,Ealing,82,2013,jobs up,1250,2500,4.95,1.21,1.28
+TLI73,Ealing,O,2013,jobs down,6000,3500,12,1.14,0.93
+TLJ25,West Surrey,75,2013,jobs down,2025,875,1.98,0.95,0.67
+TLJ31,Portsmouth,81,2013,jobs down,2000,1250,15.39,2.01,1.72
+TLJ32,Southampton,82,2013,jobs up,350,900,6.14,0.22,0.38
+TLJ32,Southampton,CK-CL,2013,jobs down,1275,560,47.06,1.57,0.77
+TLJ36,Central Hampshire,81,2013,jobs down,9150,5200,11.03,1.57,1.28
+TLJ37,North Hampshire,81,2013,jobs up,3150,5000,10.98,0.84,0.96
+TLJ44,East Kent,81,2013,jobs up,2000,3050,1.49,0.69,0.86
+TLK41,Plymouth,81,2013,jobs down,3000,1500,2.67,0.91,0.68
+TLL15,Central Valleys,52,2013,jobs down,1650,950,0.04,0.52,0.43
+TLL23,Flintshire and Wrexham,82,2013,jobs down,1400,900,30.18,0.47,0.58
+TLM76,Falkirk,CM,2013,jobs up,680,1250,19.29,0.75,0.91
+TLM78,West Lothian,81,2013,jobs down,3000,1750,14.44,1.32,0.85
+TLM84,North Lanarkshire,82,2013,jobs down,4500,3000,3.92,0.79,0.7
+TLM84,North Lanarkshire,DE,2013,jobs up,1720,3115,197.97,0.91,1.13
+TLC12,South Teesside,81,2014,jobs up,1050,1900,0.42,1.05,1.14
+TLC12,South Teesside,CD-CG,2014,jobs down,3835,1745,76.62,1.23,1
+TLC12,South Teesside,DE,2014,jobs down,1325,795,0.55,0.45,0.39
+TLC14,Durham,DE,2014,jobs down,2980,1530,28.13,1.8,1.46
+TLC21,Northumberland,92-93,2014,jobs down,3300,1850,2.19,0.73,0.63
+TLC23,Sunderland,82,2014,jobs up,1500,3000,51.09,0.17,0.42
+TLC23,Sunderland,CD-CG,2014,jobs down,1480,865,0.58,0.67,0.49
+TLD34,Greater Manchester South West,41,2014,jobs down,5500,4000,11.67,1.27,1.1
+TLD34,Greater Manchester South West,92-93,2014,jobs up,4050,6750,34.29,1.79,1.79
+TLD35,Greater Manchester South East,42,2014,jobs down,1025,525,11.17,1.29,0.95
+TLD45,Mid Lancashire,46,2014,jobs down,14700,9000,41.64,1.57,1.26
+TLD71,East Merseyside,42,2014,jobs down,1400,875,15.77,1.35,1.12
+TLD71,East Merseyside,CA,2014,jobs up,1010,1650,12.02,1.31,1.55
+TLD74,Wirral,CK-CL,2014,jobs up,800,1400,6.3,0.35,0.42
+TLE31,"Barnsley, Doncaster and Rotherham",53,2014,jobs down,4000,1900,50.33,1.84,1.25
+TLE31,"Barnsley, Doncaster and Rotherham",77,2014,jobs up,1025,1650,9.92,0.31,0.4
+TLE32,Sheffield,77,2014,jobs up,700,1250,3.47,0.6,0.66
+TLE42,Leeds,65-66,2014,jobs up,7700,13000,107.42,0.37,0.45
+TLE45,Wakefield,CM,2014,jobs up,1250,2025,10.5,0.64,0.77
+TLF11,Derby,81,2014,jobs up,1250,2250,1.09,0.66,0.82
+TLF12,East Derbyshire,DE,2014,jobs down,1315,805,5.5,0.45,0.36
+TLF14,Nottingham,71,2014,jobs up,1500,2500,7.85,0.6,0.66
+TLF15,North Nottinghamshire,78-80,2014,jobs up,5015,8395,21.43,0.49,0.57
+TLG13,Warwickshire CC,82,2014,jobs down,5050,3750,19.79,2.18,1.89
+TLG13,Warwickshire CC,CK-CL,2014,jobs up,8940,13505,335.63,1.38,1.5
+TLG31,Birmingham,41,2014,jobs up,6000,12000,13.79,0.42,0.51
+TLG33,Coventry,72-73,2014,jobs up,500,1125,8.23,0.15,0.23
+TLG37,Sandwell,94,2014,jobs up,1750,5000,183.23,0.77,1.43
+TLG39,Wolverhampton,O,2014,jobs down,8000,4500,16.42,0.86,0.8
+TLH15,Norwich and East Norfolk,81,2014,jobs down,5050,2300,0.3,2.25,1.55
+TLH23,Hertfordshire CC,CA,2014,jobs up,1645,2560,14.27,0.74,0.85
+TLH24,Bedford,96,2014,jobs up,700,1750,2.09,0.72,0.84
+TLH25,Central Bedfordshire,55,2014,jobs up,600,2250,42.44,0.36,0.78
+TLH37,Essex Thames Gateway,CK-CL,2014,jobs down,5600,2595,298.34,3.37,2.52
+TLI31,Camden and City of London,87,2014,jobs down,1875,1100,2.41,1.3,1.08
+TLI42,Tower Hamlets,69,2014,jobs up,12000,20000,332.96,1.1,1.38
+TLI42,Tower Hamlets,CB,2014,jobs up,505,1210,33.11,0.48,0.79
+TLI75,Hounslow and Richmond upon Thames,43,2014,jobs down,5000,2500,46.29,1.96,1.46
+TLI75,Hounslow and Richmond upon Thames,CD-CG,2014,jobs up,650,1190,14.85,0.43,0.51
+TLJ14,Oxfordshire CC,41,2014,jobs up,4550,9900,78.88,0.72,0.79
+TLJ21,Brighton and Hove,90-91,2014,jobs down,1750,1225,6.91,1.41,1.23
+TLJ31,Portsmouth,65-66,2014,jobs down,1700,1000,5.03,0.37,0.3
+TLJ37,North Hampshire,94,2014,jobs down,4650,1825,104.83,6.06,3.68
+TLJ37,North Hampshire,96,2014,jobs up,1850,2650,4.04,0.98,1.08
+TLK30,Cornwall and Isles of Scilly,65-66,2014,jobs down,1520,925,3.48,0.63,0.53
+TLK30,Cornwall and Isles of Scilly,81,2014,jobs up,1750,3000,2.18,0.47,0.49
+TLM72,Clackmannanshire and Fife,O,2014,jobs up,11250,16750,103.84,0.8,0.87
+TLM78,West Lothian,43,2014,jobs up,4500,7000,33.72,0.77,0.96
+TLM95,South Lanarkshire,86,2014,jobs down,12000,8000,2.91,1,0.93
+TLC11,Hartlepool and Stockton-on-Tees,81,2015,jobs up,1250,2000,0.06,0.66,0.75
+TLD33,Manchester,58-60,2015,jobs up,1275,2375,13.93,0.71,0.87
+TLD34,Greater Manchester South West,53,2015,jobs down,3000,2000,25.32,1.64,1.3
+TLD34,Greater Manchester South West,74,2015,jobs down,1900,1200,4.17,0.91,0.82
+TLD34,Greater Manchester South West,94,2015,jobs down,1900,1300,1.16,0.93,0.85
+TLD35,Greater Manchester South East,CM,2015,jobs down,1900,1075,0.43,0.88,0.72
+TLD36,Greater Manchester North West,DE,2015,jobs up,1665,2700,44.59,0.81,0.86
+TLD37,Greater Manchester North East,CM,2015,jobs down,2975,1840,12.29,0.98,0.8
+TLD46,East Lancashire,78-80,2015,jobs up,2700,5110,20.1,0.43,0.55
+TLD47,Chorley and West Lancashire,81,2015,jobs down,5000,2350,5.06,0.88,0.61
+TLD61,Warrington,74,2015,jobs down,1250,500,6.2,1.49,0.98
+TLD62,Cheshire East,74,2015,jobs down,1750,1000,2.69,0.83,0.65
+TLD63,Cheshire West and Chester,65-66,2015,jobs down,4020,1760,111.99,0.58,0.28
+TLD63,Cheshire West and Chester,81,2015,jobs up,1750,3000,11.43,0.81,1.05
+TLD72,Liverpool,74,2015,jobs down,1500,900,6.81,0.95,0.75
+TLD72,Liverpool,94,2015,jobs down,3000,2000,7.52,1.06,0.93
+TLE12,East Riding of Yorkshire,78-80,2015,jobs up,1825,2825,25.34,0.56,0.72
+TLE21,York,49-51,2015,jobs down,6040,2040,24.59,1.31,0.91
+TLE31,"Barnsley, Doncaster and Rotherham",81,2015,jobs down,8000,4750,8.35,1.05,0.82
+TLE45,Wakefield,55,2015,jobs down,1500,900,0.72,0.71,0.57
+TLF14,Nottingham,DE,2015,jobs up,840,4040,29.66,0.94,1.24
+TLG24,Staffordshire CC,65-66,2015,jobs up,1870,2805,13.14,0.58,0.59
+TLG38,Walsall,65-66,2015,jobs up,1150,1850,5.47,0.14,0.19
+TLH11,Peterborough,64,2015,jobs down,1750,1000,16.97,0.69,0.61
+TLH12,Cambridgeshire CC,41,2015,jobs up,3000,5100,31.41,0.65,0.84
+TLH12,Cambridgeshire CC,58-60,2015,jobs up,2900,4475,26.09,0.31,0.37
+TLH23,Hertfordshire CC,CC,2015,jobs down,4935,3060,11.21,1.14,0.95
+TLH25,Central Bedfordshire,96,2015,jobs up,1000,1750,4.49,1.64,1.81
+TLH34,Essex Haven Gateway,CC,2015,jobs down,2195,1400,0.53,1.26,1.05
+TLH35,West Essex,69,2015,jobs up,1800,3500,17.45,0.98,1.1
+TLH36,Heart of Essex,41,2015,jobs up,2700,4350,26.97,1.39,1.68
+TLH36,Heart of Essex,88,2015,jobs up,3800,7400,17.4,0.6,0.78
+TLI43,Haringey and Islington,53,2015,jobs down,4800,3300,37.93,1.07,0.87
+TLI43,Haringey and Islington,55,2015,jobs up,1350,3150,7.38,1.36,1.61
+TLI51,Bexley and Greenwich,70,2015,jobs up,2200,3750,4.36,1.23,1.43
+TLI52,Barking & Dagenham and Havering,70,2015,jobs up,1100,1700,14.12,1.01,1.27
+TLI53,Redbridge and Waltham Forest,81,2015,jobs down,7750,3750,14.64,1.2,0.81
+TLI62,Croydon,65-66,2015,jobs down,5300,3250,17.07,3.01,2.49
+TLI74,Harrow and Hillingdon,49-51,2015,jobs down,37570,16085,838.81,2.24,1.4
+TLI75,Hounslow and Richmond upon Thames,49-51,2015,jobs up,7315,30355,965.23,0.51,0.81
+TLJ26,East Surrey,CD-CG,2015,jobs up,545,1620,27.02,0.57,0.7
+TLJ45,Mid Kent,CM,2015,jobs up,1260,2000,1.85,1.05,1.2
+TLK25,Dorset,78-80,2015,jobs down,1950,1325,0.58,0.76,0.68
+TLK25,Dorset,82,2015,jobs up,700,1250,5.9,0.49,0.6
+TLK30,Cornwall and Isles of Scilly,82,2015,jobs up,1005,1760,2.26,0.86,0.87
+TLL14,South West Wales,41,2015,jobs down,4000,2600,15.09,0.39,0.35
+TLL21,Monmouthshire and Newport,CI-CJ,2015,jobs down,2330,1500,9.05,1.66,1.26
+TLL23,Flintshire and Wrexham,55,2015,jobs up,1250,2000,14.4,0.5,0.64
+TLM78,West Lothian,64,2015,jobs down,1000,500,16.68,0.33,0.19
+TLM91,Scottish Borders,88,2015,jobs down,3000,1750,11.54,1.31,1.07
+TLC11,Hartlepool and Stockton-on-Tees,70,2016,jobs down,1400,900,0.27,1.52,1.31
+TLC13,Darlington,92-93,2016,jobs up,550,1050,1.08,0.37,0.48
+TLC21,Northumberland,92-93,2016,jobs up,1600,2550,1.35,0.47,0.6
+TLD33,Manchester,81,2016,jobs up,6000,12000,33.16,0.53,0.6
+TLD44,Lancaster and Wyre,69,2016,jobs up,1200,3000,8.67,0.37,0.44
+TLD45,Mid Lancashire,61-63,2016,jobs down,5520,3675,50.94,1.17,0.92
+TLD61,Warrington,69,2016,jobs up,3000,11000,41.24,0.16,0.21
+TLD63,Cheshire West and Chester,69,2016,jobs up,3000,8000,24.99,0.26,0.31
+TLE13,North and North East Lincolnshire,77,2016,jobs down,1050,475,11.61,0.81,0.69
+TLE44,Calderdale and Kirklees,65-66,2016,jobs down,5010,3060,37.45,2.14,1.82
+TLF13,South and West Derbyshire,81,2016,jobs down,2550,1825,0.9,1.07,0.87
+TLF15,North Nottinghamshire,94,2016,jobs down,1275,775,1.91,0.67,0.58
+TLF21,Leicester,CB,2016,jobs up,3400,8175,68.53,0.58,0.87
+TLF22,Leicestershire CC and Rutland,CB,2016,jobs up,1265,1965,2.83,1.02,1.34
+TLF24,West Northamptonshire,94,2016,jobs down,1450,900,5.28,0.47,0.41
+TLG13,Warwickshire CC,94,2016,jobs up,1575,2300,11.69,1.26,1.36
+TLG31,Birmingham,41,2016,jobs down,11000,6000,52.22,0.91,0.69
+TLH15,Norwich and East Norfolk,81,2016,jobs up,2600,4750,2.94,0.79,1.12
+TLH24,Bedford,96,2016,jobs down,2000,900,15.12,1.73,1.08
+TLH35,West Essex,64,2016,jobs down,1375,650,94.04,0.97,0.91
+TLH36,Heart of Essex,64,2016,jobs down,2725,1750,11.84,1.5,1.3
+TLH37,Essex Thames Gateway,70,2016,jobs up,1650,2800,2.27,0.77,0.9
+TLI41,Hackney and Newham,CB,2016,jobs down,1320,635,2.25,1.09,0.82
+TLI42,Tower Hamlets,49-51,2016,jobs down,3575,2550,97.74,3.6,3.08
+TLI43,Haringey and Islington,96,2016,jobs up,2400,3750,6.12,0.94,1.07
+TLI52,Barking & Dagenham and Havering,96,2016,jobs up,1350,2300,17.26,0.8,0.86
+TLI53,Redbridge and Waltham Forest,41,2016,jobs up,2000,3250,7.86,1.2,1.24
+TLJ11,Berkshire,42,2016,jobs up,1500,5625,162.59,0.85,1.23
+TLJ11,Berkshire,95,2016,jobs down,2725,1825,61.05,2.52,2.15
+TLJ45,Mid Kent,69,2016,jobs down,3000,2000,36.25,1.06,0.87
+TLJ45,Mid Kent,95,2016,jobs up,575,1225,10.56,0.81,0.99
+TLK13,Gloucestershire CC,49-51,2016,jobs down,5105,3685,15.66,0.95,0.78
+TLK13,Gloucestershire CC,O,2016,jobs down,12950,8150,68.72,1.82,1.47
+TLK15,Wiltshire,69,2016,jobs down,3500,2250,42.04,1.37,1.09
+TLK15,Wiltshire,74,2016,jobs up,1000,2000,0.06,0.51,0.61
+TLL14,South West Wales,49-51,2016,jobs down,4080,2670,7.45,0.88,0.74
+TLL15,Central Valleys,49-51,2016,jobs down,1950,1350,1.17,0.65,0.58
+TLL22,Cardiff and Vale of Glamorgan,82,2016,jobs up,4750,7600,10.98,0.3,0.34
+TLL22,Cardiff and Vale of Glamorgan,CM,2016,jobs down,3460,2275,31.07,1.43,1.2
+TLL23,Flintshire and Wrexham,49-51,2016,jobs down,2500,1800,19.34,1,0.79
+TLL23,Flintshire and Wrexham,DE,2016,jobs down,2420,1640,62.5,0.78,0.67
+TLM50,Aberdeen City and Aberdeenshire,74,2016,jobs down,2600,1700,11.61,1.73,1.21
+TLM50,Aberdeen City and Aberdeenshire,CM,2016,jobs down,6920,4350,57.14,1.97,1.7
+TLM78,West Lothian,43,2016,jobs down,7000,3500,116.73,1.74,1.22
+TLC21,Northumberland,45,2017,jobs down,2500,1500,3.34,0.67,0.53
+TLC21,Northumberland,81,2017,jobs up,1500,3000,5.42,0.53,0.68
+TLC23,Sunderland,68,2017,jobs down,1750,1000,64.21,2.1,1.52
+TLD33,Manchester,45,2017,jobs up,1500,2250,13.35,0.84,1.16
+TLD36,Greater Manchester North West,45,2017,jobs up,3500,5250,19.25,0.97,1.05
+TLD42,Blackpool,55,2017,jobs down,4000,2500,1.69,0.74,0.59
+TLD45,Mid Lancashire,41,2017,jobs up,1750,2850,5.49,0.7,0.85
+TLD62,Cheshire East,O,2017,jobs down,4000,2500,15.92,1.26,1.04
+TLD63,Cheshire West and Chester,45,2017,jobs up,3000,4500,16.8,0.78,0.91
+TLD72,Liverpool,CK-CL,2017,jobs up,1200,1925,3.65,0.34,0.36
+TLD74,Wirral,52,2017,jobs down,1500,1000,2.89,0.74,0.69
+TLE44,Calderdale and Kirklees,78-80,2017,jobs down,17250,11500,11.87,0.45,0.42
+TLE45,Wakefield,81,2017,jobs up,1500,2500,2.4,0.66,0.8
+TLE45,Wakefield,CH,2017,jobs up,1375,2575,19.68,1.26,1.51
+TLF14,Nottingham,92-93,2017,jobs up,2000,3400,12.43,1.02,1.19
+TLF21,Leicester,DE,2017,jobs down,4510,1150,16.86,0.97,0.47
+TLF24,West Northamptonshire,72-73,2017,jobs up,825,1500,151.29,0.26,0.78
+TLG11,"Herefordshire, County of",70,2017,jobs up,800,1750,2.37,0.33,0.4
+TLG23,Stoke-on-Trent,DE,2017,jobs up,795,1320,72.53,0.68,0.88
+TLG32,Solihull,82,2017,jobs up,2500,4500,54.3,1.85,1.93
+TLG32,Solihull,DE,2017,jobs down,1800,665,52.83,3.3,1.84
+TLG38,Walsall,78-80,2017,jobs up,5500,10375,17.92,0.43,0.46
+TLH15,Norwich and East Norfolk,77,2017,jobs down,1850,1025,5.35,0.58,0.44
+TLH23,Hertfordshire CC,77,2017,jobs down,5350,3300,38.18,0.82,0.69
+TLH34,Essex Haven Gateway,58-60,2017,jobs down,2480,1340,3.44,0.52,0.42
+TLI31,Camden and City of London,82,2017,jobs up,20000,32000,170.29,1.39,1.66
+TLI31,Camden and City of London,87,2017,jobs up,945,1850,8.37,0.6,0.7
+TLI32,Westminster,87,2017,jobs up,2000,4000,64.25,1.31,1.73
+TLI33,Kensington & Chelsea and Hammersmith & Fulham,61-63,2017,jobs up,8650,16300,107.93,0.44,0.51
+TLI44,Lewisham and Southwark,CA,2017,jobs up,345,975,59.48,0.58,1.1
+TLI45,Lambeth,87,2017,jobs up,1750,3500,8.52,0.41,0.52
+TLI74,Harrow and Hillingdon,CA,2017,jobs up,1715,3220,12.16,1.76,1.94
+TLI75,Hounslow and Richmond upon Thames,81,2017,jobs down,8250,5400,54.54,1.79,1.36
+TLJ32,Southampton,81,2017,jobs down,3000,1250,1.69,1.51,1.11
+TLJ32,Southampton,96,2017,jobs up,900,1500,31.37,0.64,0.89
+TLJ43,Kent Thames Gateway,41,2017,jobs down,4750,3200,53.16,1.07,0.88
+TLJ45,Mid Kent,42,2017,jobs up,1050,1700,1.44,0.66,0.75
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",CM,2017,jobs down,2925,1615,9.26,1.15,1.08
+TLK13,Gloucestershire CC,74,2017,jobs up,1375,2050,6.6,0.68,0.78
+TLK13,Gloucestershire CC,82,2017,jobs down,6900,4500,18.52,0.32,0.25
+TLK23,Somerset CC,74,2017,jobs up,1000,1500,13.6,0.62,0.84
+TLK30,Cornwall and Isles of Scilly,CK-CL,2017,jobs down,2385,1500,4.67,0.85,0.66
+TLL15,Central Valleys,CH,2017,jobs down,2000,1330,3.58,0.47,0.45
+TLL18,Swansea,CM,2017,jobs down,1025,400,0.13,0.72,0.45
+TLM72,Clackmannanshire and Fife,82,2017,jobs up,1200,2200,0.56,0.11,0.14
+TLM78,West Lothian,88,2017,jobs down,3000,2000,14.27,0.49,0.44
+TLM83,"Inverclyde, East Renfrewshire, and Renfrewshire",77,2017,jobs up,470,1425,53.36,0.25,0.41
+TLM95,South Lanarkshire,42,2017,jobs down,3500,2000,36.77,1.37,1.07
+TLC13,Darlington,61-63,2018,jobs down,2975,1025,129.51,4.85,2.88
+TLC22,Tyneside,CM,2018,jobs down,3715,2200,2.15,0.97,0.78
+TLD33,Manchester,81,2018,jobs down,13000,7000,33.23,1.04,0.78
+TLD35,Greater Manchester South East,53,2018,jobs up,1100,3400,33.42,0.2,0.33
+TLD37,Greater Manchester North East,DE,2018,jobs down,2535,1685,13.95,1.19,0.96
+TLD61,Warrington,94,2018,jobs down,1000,500,15.3,1.69,1.03
+TLD71,East Merseyside,61-63,2018,jobs down,4325,2695,322.9,2.71,2.02
+TLD71,East Merseyside,77,2018,jobs down,2250,1700,30.33,0.9,0.72
+TLE12,East Riding of Yorkshire,52,2018,jobs down,4000,2250,0.76,0.73,0.59
+TLE31,"Barnsley, Doncaster and Rotherham",61-63,2018,jobs up,4420,6650,18.97,0.42,0.5
+TLE41,Bradford,CC,2018,jobs up,2950,4800,31.95,0.48,0.57
+TLF11,Derby,CM,2018,jobs up,1075,3450,30.6,0.32,0.44
+TLF12,East Derbyshire,92-93,2018,jobs up,1300,1900,3.64,0.82,0.91
+TLF16,South Nottinghamshire,49-51,2018,jobs down,1560,1050,29.01,1.18,0.91
+TLF22,Leicestershire CC and Rutland,42,2018,jobs down,2000,1280,9.48,1.26,1.16
+TLF24,West Northamptonshire,92-93,2018,jobs up,4500,6500,41.73,1.5,1.7
+TLF30,Lincolnshire CC,42,2018,jobs down,3825,1925,29.27,1.28,1.11
+TLG12,Worcestershire CC,CC,2018,jobs down,2835,1865,2.78,1.12,1.03
+TLG24,Staffordshire CC,71,2018,jobs down,6800,4800,9.04,0.66,0.57
+TLG32,Solihull,64,2018,jobs up,2000,3500,31.99,0.62,0.85
+TLG32,Solihull,81,2018,jobs up,4000,27000,168.13,0.39,0.6
+TLG36,Dudley,71,2018,jobs down,1750,1250,2.73,0.95,0.81
+TLG36,Dudley,81,2018,jobs down,8000,1000,71.8,5.15,1.5
+TLG37,Sandwell,94,2018,jobs down,5000,3000,222.11,4.55,2.98
+TLG37,Sandwell,DE,2018,jobs down,5635,2430,57.4,1.69,1.12
+TLG38,Walsall,71,2018,jobs down,1000,500,2.34,1.12,0.77
+TLH21,Luton,65-66,2018,jobs down,800,300,12.87,0.59,0.43
+TLH35,West Essex,DE,2018,jobs up,815,1620,16.3,0.52,0.59
+TLI33,Kensington & Chelsea and Hammersmith & Fulham,77,2018,jobs up,475,1000,8.47,0.51,0.63
+TLI41,Hackney and Newham,55,2018,jobs up,1900,3000,24.33,1.17,1.31
+TLI54,Enfield,55,2018,jobs down,1500,1000,10.36,1.36,1.06
+TLI72,Brent,81,2018,jobs up,2500,4000,1.36,0.81,0.95
+TLJ27,West Sussex (South West),69,2018,jobs up,2050,3200,5.9,0.33,0.35
+TLJ32,Southampton,61-63,2018,jobs down,3375,2200,35.64,1.08,0.89
+TLJ37,North Hampshire,94,2018,jobs up,1925,4525,111.32,1.1,1.64
+TLK11,"Bristol, City of",53,2018,jobs down,2250,1250,28.36,1.85,1.36
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",41,2018,jobs up,5050,7750,107.9,1.03,1.13
+TLK13,Gloucestershire CC,41,2018,jobs up,4300,7000,14.15,0.65,0.73
+TLK14,Swindon,65-66,2018,jobs up,2300,3500,44.31,1.14,1.18
+TLK24,"Bournemouth, Christchurch and Poole",41,2018,jobs up,2250,4000,15.15,0.55,0.67
+TLK25,Dorset,41,2018,jobs up,2500,4000,5.55,0.58,0.67
+TLK25,Dorset,65-66,2018,jobs down,1265,710,0.41,0.13,0.11
+TLK41,Plymouth,41,2018,jobs up,900,1500,11.98,0.61,0.66
+TLK43,Devon CC,52,2018,jobs up,1970,2980,11.73,0.19,0.23
+TLL11,Isle of Anglesey,AB,2018,jobs down,2315,1320,11.93,1.46,1.09
+TLL11,Isle of Anglesey,P,2018,jobs up,1500,2250,12.8,0.77,0.84
+TLL14,South West Wales,AB,2018,jobs down,19590,10850,82.55,1.06,0.72
+TLL18,Swansea,69,2018,jobs up,1250,2000,6.9,0.53,0.6
+TLL18,Swansea,AB,2018,jobs up,315,875,2.1,0.49,0.58
+TLL21,Monmouthshire and Newport,65-66,2018,jobs up,1035,1625,1.46,0.05,0.06
+TLL21,Monmouthshire and Newport,AB,2018,jobs down,3500,2000,16.16,0.81,0.55
+TLL22,Cardiff and Vale of Glamorgan,42,2018,jobs up,750,1350,15.81,0.65,0.84
+TLL23,Flintshire and Wrexham,AB,2018,jobs down,3420,2165,11.51,1.71,1.36
+TLM77,"Perth and Kinross, and Stirling",61-63,2018,jobs up,1795,3010,19.43,0.41,0.47
+TLM78,West Lothian,46,2018,jobs down,5000,3500,69.07,1.19,1
+TLC11,Hartlepool and Stockton-on-Tees,81,2019,jobs down,2250,1250,1.88,0.94,0.64
+TLD34,Greater Manchester South West,68,2019,jobs down,9000,6000,55.18,1.09,0.89
+TLD36,Greater Manchester North West,68,2019,jobs down,4250,2750,19.57,0.85,0.72
+TLD74,Wirral,81,2019,jobs down,2000,1000,1.07,0.73,0.59
+TLE41,Bradford,72-73,2019,jobs down,800,225,2.29,1.12,0.61
+TLG12,Worcestershire CC,82,2019,jobs up,6850,11800,89.54,0.69,0.77
+TLG23,Stoke-on-Trent,46,2019,jobs down,7000,4000,21.9,0.7,0.62
+TLG23,Stoke-on-Trent,49-51,2019,jobs up,2020,4515,24.51,0.29,0.39
+TLG23,Stoke-on-Trent,69,2019,jobs down,1500,1000,9.42,0.85,0.65
+TLG23,Stoke-on-Trent,82,2019,jobs up,900,1500,15.3,0.34,0.45
+TLG37,Sandwell,77,2019,jobs down,1500,900,19.01,0.7,0.53
+TLH31,Southend-on-Sea,82,2019,jobs up,1000,1750,6.58,0.32,0.29
+TLH37,Essex Thames Gateway,CH,2019,jobs down,2875,1565,13.36,1.3,1.1
+TLI31,Camden and City of London,CA,2019,jobs up,910,1475,119.43,0.98,1.53
+TLI43,Haringey and Islington,52,2019,jobs up,1250,2100,74.56,1.17,1.49
+TLI52,Barking & Dagenham and Havering,55,2019,jobs down,1650,650,21.74,2.55,1.35
+TLI62,Croydon,64,2019,jobs up,900,1500,78.21,0.54,0.6
+TLI72,Brent,58-60,2019,jobs down,1875,1225,20.97,1.47,1.17
+TLI72,Brent,77,2019,jobs up,1000,1500,46.4,0.64,0.62
+TLJ32,Southampton,CM,2019,jobs up,750,1250,10.38,0.49,0.64
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",69,2019,jobs up,3050,5500,9.58,0.42,0.47
+TLK13,Gloucestershire CC,69,2019,jobs up,3625,6000,25.51,0.6,0.65
+TLK14,Swindon,O,2019,jobs down,4000,2500,8.54,1.03,0.9
+TLK30,Cornwall and Isles of Scilly,69,2019,jobs up,2000,3500,19.17,0.35,0.4
+TLL17,Bridgend and Neath Port Talbot,86,2019,jobs down,9500,5750,7.41,1.3,1.11
+TLL22,Cardiff and Vale of Glamorgan,CI-CJ,2019,jobs up,1160,1815,5.89,0.8,0.91
+TLC11,Hartlepool and Stockton-on-Tees,42,2020,jobs down,1500,825,32.62,0.96,0.85
+TLC12,South Teesside,52,2020,jobs down,1750,1000,8.38,1.97,1.3
+TLC13,Darlington,61-63,2020,jobs up,950,2550,75.26,1.2,1.74
+TLC14,Durham,CK-CL,2020,jobs down,7500,4250,61.5,1.35,1.05
+TLC22,Tyneside,82,2020,jobs up,9050,13750,44.41,0.39,0.51
+TLD33,Manchester,42,2020,jobs down,1500,1000,101.87,2.37,2.14
+TLD41,Blackburn with Darwen,61-63,2020,jobs up,1000,1800,25.02,0.63,0.85
+TLE22,North Yorkshire CC,90-91,2020,jobs down,2900,1550,15.48,0.57,0.63
+TLE32,Sheffield,77,2020,jobs up,1000,1500,4.9,0.69,0.82
+TLE44,Calderdale and Kirklees,53,2020,jobs up,1250,1850,18.14,0.88,0.99
+TLE44,Calderdale and Kirklees,71,2020,jobs down,4000,2400,31.91,0.55,0.56
+TLE44,Calderdale and Kirklees,90-91,2020,jobs down,1325,650,2.31,0.31,0.32
+TLE44,Calderdale and Kirklees,CI-CJ,2020,jobs down,1625,1050,3.97,1.05,0.86
+TLE45,Wakefield,77,2020,jobs up,1000,1500,1.61,0.5,0.62
+TLF22,Leicestershire CC and Rutland,42,2020,jobs up,1275,2200,33.26,0.85,0.89
+TLF24,West Northamptonshire,CB,2020,jobs down,1440,695,8.49,0.7,0.69
+TLF25,North Northamptonshire,CB,2020,jobs down,1875,770,1.62,1.01,0.9
+TLG13,Warwickshire CC,95,2020,jobs up,1645,2275,35.84,1.41,1.4
+TLG22,Shropshire,82,2020,jobs up,1000,1500,31.82,0.66,0.9
+TLG32,Solihull,52,2020,jobs down,6000,4000,5.94,1,0.99
+TLG36,Dudley,82,2020,jobs down,1500,900,16.22,0.73,0.67
+TLH24,Bedford,69,2020,jobs down,1500,1000,3.15,0.53,0.45
+TLH32,Thurrock,52,2020,jobs up,6000,11000,41.06,1.04,1.15
+TLI44,Lewisham and Southwark,41,2020,jobs down,3750,2200,21.24,1.71,1.64
+TLI45,Lambeth,78-80,2020,jobs down,8900,5550,52.15,1.05,1.03
+TLI51,Bexley and Greenwich,82,2020,jobs down,2650,1400,12.74,1.14,0.91
+TLI52,Barking & Dagenham and Havering,61-63,2020,jobs down,3400,2225,65.96,1.02,0.86
+TLI52,Barking & Dagenham and Havering,CD-CG,2020,jobs down,1400,845,2.34,1.36,1.09
+TLI61,Bromley,41,2020,jobs down,3000,1500,161.42,2.95,2.05
+TLI71,Barnet,45,2020,jobs down,2500,1500,24.47,0.8,0.82
+TLI73,Ealing,72-73,2020,jobs down,3075,1300,5.08,0.46,0.39
+TLJ28,West Sussex (North East),82,2020,jobs up,3600,5250,16.48,0.83,0.97
+TLJ45,Mid Kent,42,2020,jobs up,1700,3000,24.76,0.62,0.74
+TLK13,Gloucestershire CC,41,2020,jobs down,7850,4400,38.95,1.05,0.92
+TLK14,Swindon,65-66,2020,jobs down,3500,2000,117.58,2.14,1.61
+TLK15,Wiltshire,CM,2020,jobs down,3950,2400,38.93,1.15,1.06
+TLK43,Devon CC,65-66,2020,jobs down,2735,1825,25.85,0.88,0.76
+TLL11,Isle of Anglesey,P,2020,jobs down,2500,1500,0.55,0.9,0.82
+TLL22,Cardiff and Vale of Glamorgan,81,2020,jobs down,5600,3500,5.43,0.79,1.19
+TLM75,City of Edinburgh,81,2020,jobs up,7000,20000,25.35,0.62,0.75
+TLM77,"Perth and Kinross, and Stirling",82,2020,jobs down,2600,1250,13.48,2.94,2.49
+TLM78,West Lothian,78-80,2020,jobs down,4100,2005,14.8,0.94,0.6
+TLM84,North Lanarkshire,CH,2020,jobs up,1300,2250,17.38,0.79,1.01

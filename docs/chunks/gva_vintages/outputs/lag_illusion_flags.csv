@@ -1,0 +1,5 @@
+variant,area_industries_ever_extreme,cell_years,extreme_years,transient_years,label
+annual,1009,73270,3032,674,Single year
+two_year,702,72326,2578,155,Two-year average (this year and last)
+three_centred,576,71712,2358,80,"Three-year average (last, this and next year)"
+lag_matched,796,72326,2749,287,Jobs averaged over this year and last

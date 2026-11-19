@@ -1,0 +1,141 @@
+version,edition,level,parent,parent_name,industry,year,children,rebuilt_growth_pct,published_growth_pct,gap_pp
+current,Sep 2026,2,TLM0,Eastern Scotland,T,2009,3,1175,920,255
+current,Sep 2026,2,TLM0,Eastern Scotland,T,2008,3,0,66.67,-66.67
+current,Sep 2026,2,TLM0,Eastern Scotland,T,2007,3,0,-40,40
+current,Sep 2026,2,TLJ3,Hampshire and Isle of Wight,A-E,2014,6,38.77,-0.9,39.67
+current,Sep 2026,2,TLE3,South Yorkshire,A-E,2018,4,36.27,3.18,33.09
+current,Sep 2026,2,TLE3,South Yorkshire,A-E,2017,4,34.08,3.99,30.1
+current,Sep 2026,2,TLH6,Suffolk,95,2016,4,46.88,20,26.88
+current,Sep 2026,2,TLH6,Suffolk,95,2014,4,83.33,57.14,26.19
+current,Sep 2026,2,TLH6,Suffolk,95,2010,4,40,14.29,25.71
+current,Sep 2026,2,TLM0,Eastern Scotland,T,2004,3,11.11,33.33,-22.22
+v10,Apr 2023,2,TLJ4,Kent,H,2021,5,9.92,509.33,-499.41
+v10,Apr 2023,1,TLJ,South East,49,2021,4,120.53,-300.59,421.11
+v10,Apr 2023,1,TLH,East,49,2021,3,-71.27,93.4,-164.67
+v10,Apr 2023,2,TLH2,Bedfordshire and Hertfordshire,H,2021,4,28.96,116.42,-87.45
+v10,Apr 2023,1,TLK,South West,49,2021,4,91.71,22.33,69.38
+v10,Apr 2023,1,TLJ,South East,H,2021,4,127.77,61.04,66.72
+v10,Apr 2023,2,TLI6,Outer London - South,H,2020,3,-30.79,26.38,-57.17
+v10,Apr 2023,2,TLJ4,Kent,H,2020,5,-37.64,-88.93,51.28
+v10,Apr 2023,2,TLM8,West Central Scotland,H,2020,4,-23.45,26.82,-50.27
+v10,Apr 2023,2,TLK4,Devon,H,2021,3,14.03,63.92,-49.89
+v11,Apr 2024,1,TLJ,South East,49,2022,4,1216.33,269.79,946.54
+v11,Apr 2024,2,TLH2,Bedfordshire and Hertfordshire,H,2021,4,-75.38,16.39,-91.77
+v11,Apr 2024,2,TLH2,Bedfordshire and Hertfordshire,H,2022,4,88.41,40.08,48.33
+v11,Apr 2024,2,TLJ2,"Surrey, East and West Sussex",H,2022,6,27.77,73.92,-46.15
+v11,Apr 2024,2,TLJ4,Kent,H,2022,5,10.08,49.97,-39.89
+v11,Apr 2024,1,TLD,North West,49,2022,5,83.53,44.49,39.04
+v11,Apr 2024,1,TLC,North East,11-12,2021,2,134.44,171.88,-37.43
+v11,Apr 2024,2,TLI3,Inner London - West,H,2022,4,35.43,3.09,32.34
+v11,Apr 2024,2,TLJ3,Hampshire and Isle of Wight,H,2022,6,22.52,53.9,-31.38
+v11,Apr 2024,2,TLD6,Cheshire,H,2022,3,4.97,36.21,-31.24
+v12,Apr 2025,1,TLC,North East,B,2011,2,300.57,27.81,272.76
+v12,Apr 2025,2,TLM0,Eastern Scotland,T,2009,3,1100,860,240
+v12,Apr 2025,2,TLM0,Eastern Scotland,T,1999,3,133.33,80,53.33
+v12,Apr 2025,2,TLJ3,Hampshire and Isle of Wight,A-E,2014,6,45.46,-1.23,46.69
+v12,Apr 2025,2,TLN0,Northern Ireland,T,2018,11,130,88.89,41.11
+v12,Apr 2025,2,TLH6,Suffolk,95,2014,4,83.33,42.86,40.48
+v12,Apr 2025,1,TLK,South West,B,2018,5,14.91,54.86,-39.95
+v12,Apr 2025,2,TLE3,South Yorkshire,A-E,2018,4,40.66,3.06,37.6
+v12,Apr 2025,2,TLE3,South Yorkshire,A-E,2017,4,38.44,3.73,34.71
+v12,Apr 2025,2,TLE3,South Yorkshire,T,2013,4,195.33,161.54,33.79
+v13,Apr 2025,2,TLM0,Eastern Scotland,T,2009,3,1100,860,240
+v13,Apr 2025,2,TLM0,Eastern Scotland,T,1999,3,133.33,80,53.33
+v13,Apr 2025,2,TLN0,Northern Ireland,T,2018,11,130,88.89,41.11
+v13,Apr 2025,2,TLH6,Suffolk,95,2014,4,83.33,42.86,40.48
+v13,Apr 2025,2,TLE3,South Yorkshire,T,2013,4,195.33,161.54,33.79
+v13,Apr 2025,2,TLM0,Eastern Scotland,T,2008,3,33.33,66.67,-33.33
+v13,Apr 2025,2,TLD1,Cumbria,95,2003,2,33.33,0,33.33
+v13,Apr 2025,1,TLL,Wales,24,2009,3,-31.21,-1.43,-29.79
+v13,Apr 2025,2,TLM1,East Central Scotland,T,2001,4,90,62.5,27.5
+v13,Apr 2025,2,TLD1,Cumbria,CH,2009,2,-13.81,-41.03,27.22
+v14,Sep 2026,2,TLM0,Eastern Scotland,T,2009,3,1175,920,255
+v14,Sep 2026,1,TLK,South West,29,2021,2,113.64,-30.62,144.26
+v14,Sep 2026,1,TLK,South West,29,2022,2,189.85,49.47,140.39
+v14,Sep 2026,1,TLM,Scotland,T,2009,4,175.71,64.75,110.96
+v14,Sep 2026,1,TLK,South West,90,2021,2,270.6,173.79,96.81
+v14,Sep 2026,1,TLK,South West,11-12,2021,2,108.95,17.77,91.18
+v14,Sep 2026,1,TLK,South West,62,2021,2,65.77,-8.75,74.52
+v14,Sep 2026,1,TLK,South West,60,2020,2,0,71.74,-71.74
+v14,Sep 2026,1,TLK,South West,11-12,2015,2,25.5,-44.18,69.68
+v14,Sep 2026,2,TLM0,Eastern Scotland,T,2008,3,0,66.67,-66.67
+v2,Dec 2018,2,UKK2,Dorset and Somerset,A-E,2016,3,205.08,3.42,201.66
+v2,Dec 2018,2,UKH2,Bedfordshire and Hertfordshire,CH,2003,4,1.38,64.69,-63.31
+v2,Dec 2018,2,UKD1,Cumbria,CH,2003,2,7.39,68.22,-60.83
+v2,Dec 2018,2,UKF3,Lincolnshire,A-E,2016,1,45.24,-0.59,45.83
+v2,Dec 2018,2,UKD1,Cumbria,CH,2010,2,-15.8,27.1,-42.9
+v2,Dec 2018,2,UKH2,Bedfordshire and Hertfordshire,CH,2004,4,21.57,-17.74,39.31
+v2,Dec 2018,2,UKD1,Cumbria,CM,2004,2,48.55,12.94,35.61
+v2,Dec 2018,2,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",CH,2004,4,-0.93,-36.02,35.1
+v2,Dec 2018,2,UKK2,Dorset and Somerset,Total,2016,3,35.25,1.67,33.58
+v2,Dec 2018,2,UKD1,Cumbria,CM,2003,2,-14.63,18.06,-32.68
+v3,Dec 2018,2,UKK2,Dorset and Somerset,A-E,2016,3,205.08,3.42,201.66
+v3,Dec 2018,2,UKH2,Bedfordshire and Hertfordshire,CH,2003,4,1.38,64.69,-63.31
+v3,Dec 2018,2,UKD1,Cumbria,CH,2003,2,7.39,68.22,-60.83
+v3,Dec 2018,2,UKF3,Lincolnshire,A-E,2016,1,45.24,-0.59,45.83
+v3,Dec 2018,2,UKD1,Cumbria,CH,2010,2,-15.8,27.1,-42.9
+v3,Dec 2018,2,UKH2,Bedfordshire and Hertfordshire,CH,2004,4,21.57,-17.74,39.31
+v3,Dec 2018,2,UKD1,Cumbria,CM,2004,2,48.55,12.94,35.61
+v3,Dec 2018,2,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",CH,2004,4,-0.93,-36.02,35.1
+v3,Dec 2018,2,UKK2,Dorset and Somerset,Total,2016,3,35.25,1.67,33.58
+v3,Dec 2018,2,UKD1,Cumbria,CM,2003,2,-14.63,18.06,-32.68
+v4,Dec 2018,2,UKK2,Dorset and Somerset,A-E,2016,3,205.08,3.42,201.66
+v4,Dec 2018,2,UKH2,Bedfordshire and Hertfordshire,CH,2003,4,1.38,64.69,-63.31
+v4,Dec 2018,2,UKD1,Cumbria,CH,2003,2,7.39,68.22,-60.83
+v4,Dec 2018,2,UKF3,Lincolnshire,A-E,2016,1,45.24,-0.59,45.83
+v4,Dec 2018,2,UKD1,Cumbria,CH,2010,2,-15.8,27.1,-42.9
+v4,Dec 2018,2,UKH2,Bedfordshire and Hertfordshire,CH,2004,4,21.57,-17.74,39.31
+v4,Dec 2018,2,UKI3,Inner London - West,75,2011,4,28.57,66.67,-38.1
+v4,Dec 2018,2,UKD1,Cumbria,CM,2004,2,48.55,12.94,35.61
+v4,Dec 2018,2,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",CH,2004,4,-0.85,-36.02,35.17
+v4,Dec 2018,2,UKK2,Dorset and Somerset,Total,2016,3,35.25,1.67,33.58
+v5,Dec 2019,2,UKM6,Highlands and Islands,CM,2018,6,29.38,-2.99,32.36
+v5,Dec 2019,2,UKN0,Northern Ireland,97-98,2008,11,55.56,25,30.56
+v5,Dec 2019,2,UKN0,Northern Ireland,T,2008,11,55.56,25,30.56
+v5,Dec 2019,2,UKM7,Eastern Scotland,97-98,2009,7,120.83,92.86,27.98
+v5,Dec 2019,2,UKM7,Eastern Scotland,T,2009,7,120.83,92.86,27.98
+v5,Dec 2019,2,UKK3,Cornwall and Isles of Scilly,CM,2017,1,9.68,-17.74,27.42
+v5,Dec 2019,2,UKI7,Outer London - West and North West,CA,2009,5,14.58,41.06,-26.48
+v5,Dec 2019,2,UKK3,Cornwall and Isles of Scilly,CM,2018,1,29.41,2.94,26.47
+v5,Dec 2019,2,UKI3,Inner London - West,75,2005,4,25,0,25
+v5,Dec 2019,2,UKM6,Highlands and Islands,CM,2017,6,13.16,-10.67,23.82
+v6,May 2021,2,TLM6,Highlands and Islands,CM,2018,6,13.65,55.93,-42.29
+v6,May 2021,2,TLK3,Cornwall and Isles of Scilly,CM,2018,1,-1.42,40.4,-41.82
+v6,May 2021,2,TLD1,Cumbria,95,2002,2,0,33.33,-33.33
+v6,May 2021,2,TLD1,Cumbria,95,2003,2,33.33,0,33.33
+v6,May 2021,2,TLN0,Northern Ireland,97-98,2008,11,55.56,22.22,33.33
+v6,May 2021,2,TLN0,Northern Ireland,T,2008,11,55.56,22.22,33.33
+v6,May 2021,2,TLK3,Cornwall and Isles of Scilly,CM,2017,1,10.16,-19.51,29.67
+v6,May 2021,2,TLI3,Inner London - West,75,2010,4,60,33.33,26.67
+v6,May 2021,2,TLE2,North Yorkshire,95,2001,2,0,25,-25
+v6,May 2021,2,TLM6,Highlands and Islands,CM,2017,6,5.53,-19.18,24.71
+v7,May 2021,2,TLM6,Highlands and Islands,CM,2018,6,13.65,55.93,-42.29
+v7,May 2021,2,TLK3,Cornwall and Isles of Scilly,CM,2018,1,-1.42,40.4,-41.82
+v7,May 2021,2,TLD1,Cumbria,95,2002,2,0,33.33,-33.33
+v7,May 2021,2,TLD1,Cumbria,95,2003,2,33.33,0,33.33
+v7,May 2021,2,TLN0,Northern Ireland,97-98,2008,11,55.56,22.22,33.33
+v7,May 2021,2,TLN0,Northern Ireland,T,2008,11,55.56,22.22,33.33
+v7,May 2021,2,TLK3,Cornwall and Isles of Scilly,CM,2017,1,10.16,-19.51,29.67
+v7,May 2021,2,TLI3,Inner London - West,75,2010,4,60,33.33,26.67
+v7,May 2021,2,TLE2,North Yorkshire,95,2001,2,0,25,-25
+v7,May 2021,2,TLM6,Highlands and Islands,CM,2017,6,5.53,-19.18,24.71
+v8,May 2021,2,TLM6,Highlands and Islands,CM,2018,6,13.65,55.93,-42.29
+v8,May 2021,2,TLK3,Cornwall and Isles of Scilly,CM,2018,1,-1.42,40.4,-41.82
+v8,May 2021,2,TLD1,Cumbria,95,2002,2,0,33.33,-33.33
+v8,May 2021,2,TLD1,Cumbria,95,2003,2,33.33,0,33.33
+v8,May 2021,2,TLN0,Northern Ireland,97-98,2008,11,55.56,22.22,33.33
+v8,May 2021,2,TLN0,Northern Ireland,T,2008,11,55.56,22.22,33.33
+v8,May 2021,2,TLK3,Cornwall and Isles of Scilly,CM,2017,1,10.16,-19.51,29.67
+v8,May 2021,2,TLI3,Inner London - West,75,2010,4,60,33.33,26.67
+v8,May 2021,2,TLE2,North Yorkshire,95,2001,2,0,25,-25
+v8,May 2021,2,TLM6,Highlands and Islands,CM,2017,6,5.53,-19.18,24.71
+v9,May 2022,2,TLI3,Inner London - West,75,2005,4,62.5,16.67,45.83
+v9,May 2022,2,TLD1,Cumbria,CH,2009,2,-15.59,-45.98,30.4
+v9,May 2022,2,TLD1,Cumbria,95,2000,2,25,0,25
+v9,May 2022,2,TLM7,Eastern Scotland,T,2010,7,135.71,111.11,24.6
+v9,May 2022,2,TLE2,North Yorkshire,95,2006,2,20.83,44.44,-23.61
+v9,May 2022,2,TLD1,Cumbria,95,2003,2,22.22,0,22.22
+v9,May 2022,2,TLD1,Cumbria,95,1999,2,-41.67,-20,-21.67
+v9,May 2022,2,TLI7,Outer London - West and North West,CH,2009,5,-17.48,-37.87,20.39
+v9,May 2022,2,TLD1,Cumbria,95,2004,2,0,20,-20
+v9,May 2022,2,TLM9,Southern Scotland,T,1999,5,39.17,20,19.17

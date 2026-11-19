@@ -1,0 +1,13 @@
+case,firm_group,years,same_year,next_year,same_year_with_research,next_year_with_research,same_sign_same_year,same_sign_next_year
+c13_cheshire_west,Shell Research,6,0.605,-0.364,0.567,-0.601,0.5,0.5
+c15_leasing,ALD and Ford Fleet,14,0.273,0.038,0.273,0.038,0.857,0.846
+c15_leasing,Motability,14,-0.157,-0.14,-0.157,-0.14,0.643,0.538
+c18_luton,Airlines,3,-0.347,,-0.347,,0.333,0.5
+c18_luton,Tour operators,3,0.929,,0.929,,1,1
+c23_lambeth,Shell trading,9,0.37,-0.819,0.37,-0.819,0.667,0.125
+c24_milton_keynes,VW and Mercedes,8,0.534,-0.33,0.534,-0.33,0.75,0.429
+c26_humber,Refiners,5,0.432,-0.437,0.431,-0.437,0.4,0.5
+new_swindon_energy,Npower,5,0.171,-0.302,0.171,-0.302,0.8,0.5
+new_swindon_machinery,Honda,9,0.609,0.145,0.609,0.145,0.556,0.667
+pharma,AstraZeneca,11,0.153,0.252,0.123,0.28,0.545,0.5
+pharma,GSK,11,-0.213,0.242,-0.061,0.211,0.455,0.6

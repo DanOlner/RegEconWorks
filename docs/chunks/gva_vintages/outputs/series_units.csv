@@ -1,0 +1,215 @@
+level,unit_id,kind,name,members
+1,L1-001,unchanged area,North East,ITL 2021: TLC | ITL 2025: TLC | NUTS 2013: UKC | NUTS 2016: UKC
+1,L1-002,unchanged area,North West,ITL 2021: TLD | ITL 2025: TLD | NUTS 2013: UKD | NUTS 2016: UKD
+1,L1-003,unchanged area,Yorkshire and The Humber,ITL 2021: TLE | ITL 2025: TLE | NUTS 2013: UKE | NUTS 2016: UKE
+1,L1-004,unchanged area,East Midlands,ITL 2021: TLF | ITL 2025: TLF | NUTS 2013: UKF | NUTS 2016: UKF
+1,L1-005,unchanged area,West Midlands,ITL 2021: TLG | ITL 2025: TLG | NUTS 2013: UKG | NUTS 2016: UKG
+1,L1-006,unchanged area,East of England,ITL 2021: TLH | ITL 2025: TLH | NUTS 2013: UKH | NUTS 2016: UKH
+1,L1-007,unchanged area,London,ITL 2021: TLI | ITL 2025: TLI | NUTS 2013: UKI | NUTS 2016: UKI
+1,L1-008,unchanged area,South East,ITL 2021: TLJ | ITL 2025: TLJ | NUTS 2013: UKJ | NUTS 2016: UKJ
+1,L1-009,unchanged area,South West,ITL 2021: TLK | ITL 2025: TLK | NUTS 2013: UKK | NUTS 2016: UKK
+1,L1-010,unchanged area,Wales,ITL 2021: TLL | ITL 2025: TLL | NUTS 2013: UKL | NUTS 2016: UKL
+1,L1-011,unchanged area,Scotland,ITL 2021: TLM | ITL 2025: TLM | NUTS 2013: UKM | NUTS 2016: UKM
+1,L1-012,unchanged area,Northern Ireland,ITL 2021: TLN | ITL 2025: TLN | NUTS 2013: UKN | NUTS 2016: UKN
+2,L2-001,merged group,Northumberland and Tyne and Wear + Tees Valley and Durham,ITL 2021: TLC1 TLC2 | ITL 2025: TLC3 TLC4 | NUTS 2013: UKC1 UKC2 | NUTS 2016: UKC1 UKC2
+2,L2-002,merged group,East Anglia,ITL 2021: TLH1 | ITL 2025: TLH4 TLH5 TLH6 | NUTS 2013: UKH1 | NUTS 2016: UKH1
+2,L2-003,merged group,"Dorset and Somerset + Gloucestershire, Wiltshire and Bath/Bristol area",ITL 2021: TLK1 TLK2 | ITL 2025: TLK5 TLK6 TLK7 | NUTS 2013: UKK1 UKK2 | NUTS 2016: UKK1 UKK2
+2,L2-004,merged group,East Wales + West Wales and The Valleys,ITL 2021: TLL1 TLL2 | ITL 2025: TLL3 TLL4 TLL5 | NUTS 2013: UKL1 UKL2 | NUTS 2016: UKL1 UKL2
+2,L2-005,merged group,Eastern Scotland + Highlands and Islands + Southern Scotland + West Central Scotland,ITL 2021: TLM6 TLM7 TLM8 TLM9 | ITL 2025: TLM0 TLM1 TLM2 TLM3 TLM9 | NUTS 2013: UKM2 UKM3 UKM6 | NUTS 2016: UKM6 UKM7 UKM8 UKM9
+2,L2-006,unchanged area,Cumbria,ITL 2021: TLD1 | ITL 2025: TLD1 | NUTS 2013: UKD1 | NUTS 2016: UKD1
+2,L2-007,unchanged area,Greater Manchester,ITL 2021: TLD3 | ITL 2025: TLD3 | NUTS 2013: UKD3 | NUTS 2016: UKD3
+2,L2-008,unchanged area,Lancashire,ITL 2021: TLD4 | ITL 2025: TLD4 | NUTS 2013: UKD4 | NUTS 2016: UKD4
+2,L2-009,unchanged area,Cheshire,ITL 2021: TLD6 | ITL 2025: TLD6 | NUTS 2013: UKD6 | NUTS 2016: UKD6
+2,L2-010,unchanged area,Merseyside,ITL 2021: TLD7 | ITL 2025: TLD7 | NUTS 2013: UKD7 | NUTS 2016: UKD7
+2,L2-011,unchanged area,East Yorkshire and Northern Lincolnshire,ITL 2021: TLE1 | ITL 2025: TLE1 | NUTS 2013: UKE1 | NUTS 2016: UKE1
+2,L2-012,unchanged area,North Yorkshire,ITL 2021: TLE2 | ITL 2025: TLE2 | NUTS 2013: UKE2 | NUTS 2016: UKE2
+2,L2-013,unchanged area,South Yorkshire,ITL 2021: TLE3 | ITL 2025: TLE3 | NUTS 2013: UKE3 | NUTS 2016: UKE3
+2,L2-014,unchanged area,West Yorkshire,ITL 2021: TLE4 | ITL 2025: TLE4 | NUTS 2013: UKE4 | NUTS 2016: UKE4
+2,L2-015,unchanged area,Derbyshire and Nottinghamshire,ITL 2021: TLF1 | ITL 2025: TLF1 | NUTS 2013: UKF1 | NUTS 2016: UKF1
+2,L2-016,unchanged area,"Leicestershire, Rutland and Northamptonshire",ITL 2021: TLF2 | ITL 2025: TLF2 | NUTS 2013: UKF2 | NUTS 2016: UKF2
+2,L2-017,unchanged area,Lincolnshire,ITL 2021: TLF3 | ITL 2025: TLF3 | NUTS 2013: UKF3 | NUTS 2016: UKF3
+2,L2-018,unchanged area,"Herefordshire, Worcestershire and Warwickshire",ITL 2021: TLG1 | ITL 2025: TLG1 | NUTS 2013: UKG1 | NUTS 2016: UKG1
+2,L2-019,unchanged area,Shropshire and Staffordshire,ITL 2021: TLG2 | ITL 2025: TLG2 | NUTS 2013: UKG2 | NUTS 2016: UKG2
+2,L2-020,unchanged area,West Midlands,ITL 2021: TLG3 | ITL 2025: TLG3 | NUTS 2013: UKG3 | NUTS 2016: UKG3
+2,L2-021,unchanged area,Bedfordshire and Hertfordshire,ITL 2021: TLH2 | ITL 2025: TLH2 | NUTS 2013: UKH2 | NUTS 2016: UKH2
+2,L2-022,unchanged area,Essex,ITL 2021: TLH3 | ITL 2025: TLH3 | NUTS 2013: UKH3 | NUTS 2016: UKH3
+2,L2-023,unchanged area,Inner London - West,ITL 2021: TLI3 | ITL 2025: TLI3 | NUTS 2013: UKI3 | NUTS 2016: UKI3
+2,L2-024,unchanged area,Inner London - East,ITL 2021: TLI4 | ITL 2025: TLI4 | NUTS 2013: UKI4 | NUTS 2016: UKI4
+2,L2-025,unchanged area,Outer London - East and North East,ITL 2021: TLI5 | ITL 2025: TLI5 | NUTS 2013: UKI5 | NUTS 2016: UKI5
+2,L2-026,unchanged area,Outer London - South,ITL 2021: TLI6 | ITL 2025: TLI6 | NUTS 2013: UKI6 | NUTS 2016: UKI6
+2,L2-027,unchanged area,Outer London - West and North West,ITL 2021: TLI7 | ITL 2025: TLI7 | NUTS 2013: UKI7 | NUTS 2016: UKI7
+2,L2-028,unchanged area,"Berkshire, Buckinghamshire and Oxfordshire",ITL 2021: TLJ1 | ITL 2025: TLJ1 | NUTS 2013: UKJ1 | NUTS 2016: UKJ1
+2,L2-029,unchanged area,"Surrey, East and West Sussex",ITL 2021: TLJ2 | ITL 2025: TLJ2 | NUTS 2013: UKJ2 | NUTS 2016: UKJ2
+2,L2-030,unchanged area,Hampshire and Isle of Wight,ITL 2021: TLJ3 | ITL 2025: TLJ3 | NUTS 2013: UKJ3 | NUTS 2016: UKJ3
+2,L2-031,unchanged area,Kent,ITL 2021: TLJ4 | ITL 2025: TLJ4 | NUTS 2013: UKJ4 | NUTS 2016: UKJ4
+2,L2-032,unchanged area,Cornwall and Isles of Scilly,ITL 2021: TLK3 | ITL 2025: TLK3 | NUTS 2013: UKK3 | NUTS 2016: UKK3
+2,L2-033,unchanged area,Devon,ITL 2021: TLK4 | ITL 2025: TLK4 | NUTS 2013: UKK4 | NUTS 2016: UKK4
+2,L2-034,unchanged area,North Eastern Scotland,ITL 2021: TLM5 | ITL 2025: TLM5 | NUTS 2013: UKM5 | NUTS 2016: UKM5
+2,L2-035,unchanged area,Northern Ireland,ITL 2021: TLN0 | ITL 2025: TLN0 | NUTS 2013: UKN0 | NUTS 2016: UKN0
+3,L3-001,merged group,East Cumbria + West Cumbria,ITL 2021: TLD11 TLD12 | ITL 2025: TLD13 TLD14 | NUTS 2016: UKD11 UKD12
+3,L3-002,merged group,"Barnsley, Doncaster and Rotherham",ITL 2021: TLE31 | ITL 2025: TLE33 TLE34 TLE35 | NUTS 2016: UKE31
+3,L3-003,merged group,Suffolk,ITL 2021: TLH14 | ITL 2025: TLH61 TLH62 TLH63 TLH64 | NUTS 2016: UKH14
+3,L3-004,merged group,Hertfordshire,ITL 2021: TLH23 | ITL 2025: TLH26 TLH27 | NUTS 2016: UKH23
+3,L3-005,merged group,Camden and City of London + Westminster,ITL 2021: TLI31 TLI32 | ITL 2025: TLI35 TLI36 | NUTS 2016: UKI31 UKI32
+3,L3-006,merged group,Berkshire,ITL 2021: TLJ11 | ITL 2025: TLJ15 TLJ16 | NUTS 2016: UKJ11
+3,L3-007,merged group,"Bath and North East Somerset, North Somerset and South Gloucestershire",ITL 2021: TLK12 | ITL 2025: TLK52 TLK61 | NUTS 2016: UKK12
+3,L3-008,merged group,Powys + South West Wales,ITL 2021: TLL14 TLL24 | ITL 2025: TLL41 TLL42 | NUTS 2016: UKL14 UKL24
+3,L3-009,merged group,Bridgend and Neath Port Talbot + Central Valleys,ITL 2021: TLL15 TLL17 | ITL 2025: TLL44 TLL51 | NUTS 2016: UKL15 UKL17
+3,L3-010,merged group,"Caithness and Sutherland and Ross and Cromarty + East Dunbartonshire, West Dunbartonshire and Helensburgh and Lomond + Inverness and Nairn and Moray, Badenoch and Strathspey + Lochaber, Skye and Lochalsh, Arran and Cumbrae and Argyll and Bute + Na h-Eileanan Siar + Orkney Islands + Shetland Islands",ITL 2021: TLM61 TLM62 TLM63 TLM64 TLM65 TLM66 TLM81 | ITL 2025: TLM20 TLM31 | NUTS 2016: UKM61 UKM62 UKM63 UKM64 UKM65 UKM66 UKM81
+3,L3-011,merged group,Glasgow City + North Lanarkshire,ITL 2021: TLM82 TLM84 | ITL 2025: TLM32 TLM34 | NUTS 2016: UKM82 UKM84
+3,L3-012,unchanged area,Hartlepool and Stockton-on-Tees,ITL 2021: TLC11 | ITL 2025: TLC31 | NUTS 2016: UKC11
+3,L3-013,unchanged area,South Teesside,ITL 2021: TLC12 | ITL 2025: TLC32 | NUTS 2016: UKC12
+3,L3-014,unchanged area,Darlington,ITL 2021: TLC13 | ITL 2025: TLC33 | NUTS 2016: UKC13
+3,L3-015,unchanged area,Durham CC,ITL 2021: TLC14 | ITL 2025: TLC41 | NUTS 2016: UKC14
+3,L3-016,unchanged area,Northumberland,ITL 2021: TLC21 | ITL 2025: TLC42 | NUTS 2016: UKC21
+3,L3-017,unchanged area,Tyneside,ITL 2021: TLC22 | ITL 2025: TLC43 | NUTS 2016: UKC22
+3,L3-018,unchanged area,Sunderland,ITL 2021: TLC23 | ITL 2025: TLC44 | NUTS 2016: UKC23
+3,L3-019,unchanged area,Manchester,ITL 2021: TLD33 | ITL 2025: TLD33 | NUTS 2016: UKD33
+3,L3-020,unchanged area,Greater Manchester South West,ITL 2021: TLD34 | ITL 2025: TLD34 | NUTS 2016: UKD34
+3,L3-021,unchanged area,Greater Manchester South East,ITL 2021: TLD35 | ITL 2025: TLD35 | NUTS 2016: UKD35
+3,L3-022,unchanged area,Greater Manchester North West,ITL 2021: TLD36 | ITL 2025: TLD36 | NUTS 2016: UKD36
+3,L3-023,unchanged area,Greater Manchester North East,ITL 2021: TLD37 | ITL 2025: TLD37 | NUTS 2016: UKD37
+3,L3-024,unchanged area,Blackburn with Darwen,ITL 2021: TLD41 | ITL 2025: TLD41 | NUTS 2016: UKD41
+3,L3-025,unchanged area,Blackpool,ITL 2021: TLD42 | ITL 2025: TLD42 | NUTS 2016: UKD42
+3,L3-026,unchanged area,Lancaster and Wyre,ITL 2021: TLD44 | ITL 2025: TLD44 | NUTS 2016: UKD44
+3,L3-027,unchanged area,Mid Lancashire,ITL 2021: TLD45 | ITL 2025: TLD45 | NUTS 2016: UKD45
+3,L3-028,unchanged area,East Lancashire,ITL 2021: TLD46 | ITL 2025: TLD46 | NUTS 2016: UKD46
+3,L3-029,unchanged area,Chorley and West Lancashire,ITL 2021: TLD47 | ITL 2025: TLD47 | NUTS 2016: UKD47
+3,L3-030,unchanged area,Warrington,ITL 2021: TLD61 | ITL 2025: TLD61 | NUTS 2016: UKD61
+3,L3-031,unchanged area,Cheshire East,ITL 2021: TLD62 | ITL 2025: TLD62 | NUTS 2016: UKD62
+3,L3-032,unchanged area,Cheshire West and Chester,ITL 2021: TLD63 | ITL 2025: TLD63 | NUTS 2016: UKD63
+3,L3-033,unchanged area,East Merseyside,ITL 2021: TLD71 | ITL 2025: TLD71 | NUTS 2016: UKD71
+3,L3-034,unchanged area,Liverpool,ITL 2021: TLD72 | ITL 2025: TLD72 | NUTS 2016: UKD72
+3,L3-035,unchanged area,Sefton,ITL 2021: TLD73 | ITL 2025: TLD73 | NUTS 2016: UKD73
+3,L3-036,unchanged area,Wirral,ITL 2021: TLD74 | ITL 2025: TLD74 | NUTS 2016: UKD74
+3,L3-037,unchanged area,"Kingston upon Hull, City of",ITL 2021: TLE11 | ITL 2025: TLE11 | NUTS 2016: UKE11
+3,L3-038,unchanged area,East Riding of Yorkshire,ITL 2021: TLE12 | ITL 2025: TLE12 | NUTS 2016: UKE12
+3,L3-039,unchanged area,North and North East Lincolnshire,ITL 2021: TLE13 | ITL 2025: TLE13 | NUTS 2016: UKE13
+3,L3-040,unchanged area,York,ITL 2021: TLE21 | ITL 2025: TLE21 | NUTS 2016: UKE21
+3,L3-041,unchanged area,North Yorkshire CC,ITL 2021: TLE22 | ITL 2025: TLE22 | NUTS 2016: UKE22
+3,L3-042,unchanged area,Sheffield,ITL 2021: TLE32 | ITL 2025: TLE32 | NUTS 2016: UKE32
+3,L3-043,unchanged area,Bradford,ITL 2021: TLE41 | ITL 2025: TLE41 | NUTS 2016: UKE41
+3,L3-044,unchanged area,Leeds,ITL 2021: TLE42 | ITL 2025: TLE42 | NUTS 2016: UKE42
+3,L3-045,unchanged area,Calderdale and Kirklees,ITL 2021: TLE44 | ITL 2025: TLE44 | NUTS 2016: UKE44
+3,L3-046,unchanged area,Wakefield,ITL 2021: TLE45 | ITL 2025: TLE45 | NUTS 2016: UKE45
+3,L3-047,unchanged area,Derby,ITL 2021: TLF11 | ITL 2025: TLF11 | NUTS 2016: UKF11
+3,L3-048,unchanged area,East Derbyshire,ITL 2021: TLF12 | ITL 2025: TLF12 | NUTS 2016: UKF12
+3,L3-049,unchanged area,South and West Derbyshire,ITL 2021: TLF13 | ITL 2025: TLF13 | NUTS 2016: UKF13
+3,L3-050,unchanged area,Nottingham,ITL 2021: TLF14 | ITL 2025: TLF14 | NUTS 2016: UKF14
+3,L3-051,unchanged area,North Nottinghamshire,ITL 2021: TLF15 | ITL 2025: TLF15 | NUTS 2016: UKF15
+3,L3-052,unchanged area,South Nottinghamshire,ITL 2021: TLF16 | ITL 2025: TLF16 | NUTS 2016: UKF16
+3,L3-053,unchanged area,Leicester,ITL 2021: TLF21 | ITL 2025: TLF21 | NUTS 2016: UKF21
+3,L3-054,unchanged area,Leicestershire CC and Rutland,ITL 2021: TLF22 | ITL 2025: TLF22 | NUTS 2016: UKF22
+3,L3-055,unchanged area,West Northamptonshire,ITL 2021: TLF24 | ITL 2025: TLF24 | NUTS 2016: UKF24
+3,L3-056,unchanged area,North Northamptonshire,ITL 2021: TLF25 | ITL 2025: TLF25 | NUTS 2016: UKF25
+3,L3-057,unchanged area,Lincolnshire,ITL 2021: TLF30 | ITL 2025: TLF30 | NUTS 2016: UKF30
+3,L3-058,unchanged area,"Herefordshire, County of",ITL 2021: TLG11 | ITL 2025: TLG11 | NUTS 2016: UKG11
+3,L3-059,unchanged area,Worcestershire,ITL 2021: TLG12 | ITL 2025: TLG12 | NUTS 2016: UKG12
+3,L3-060,unchanged area,Warwickshire,ITL 2021: TLG13 | ITL 2025: TLG13 | NUTS 2016: UKG13
+3,L3-061,unchanged area,Telford and Wrekin,ITL 2021: TLG21 | ITL 2025: TLG21 | NUTS 2016: UKG21
+3,L3-062,unchanged area,Shropshire CC,ITL 2021: TLG22 | ITL 2025: TLG22 | NUTS 2016: UKG22
+3,L3-063,unchanged area,Stoke-on-Trent,ITL 2021: TLG23 | ITL 2025: TLG23 | NUTS 2016: UKG23
+3,L3-064,unchanged area,Staffordshire CC,ITL 2021: TLG24 | ITL 2025: TLG24 | NUTS 2016: UKG24
+3,L3-065,unchanged area,Birmingham,ITL 2021: TLG31 | ITL 2025: TLG31 | NUTS 2016: UKG31
+3,L3-066,unchanged area,Solihull,ITL 2021: TLG32 | ITL 2025: TLG32 | NUTS 2016: UKG32
+3,L3-067,unchanged area,Coventry,ITL 2021: TLG33 | ITL 2025: TLG33 | NUTS 2016: UKG33
+3,L3-068,unchanged area,Dudley,ITL 2021: TLG36 | ITL 2025: TLG36 | NUTS 2016: UKG36
+3,L3-069,unchanged area,Sandwell,ITL 2021: TLG37 | ITL 2025: TLG37 | NUTS 2016: UKG37
+3,L3-070,unchanged area,Walsall,ITL 2021: TLG38 | ITL 2025: TLG38 | NUTS 2016: UKG38
+3,L3-071,unchanged area,Wolverhampton,ITL 2021: TLG39 | ITL 2025: TLG39 | NUTS 2016: UKG39
+3,L3-072,unchanged area,Peterborough,ITL 2021: TLH11 | ITL 2025: TLH41 | NUTS 2016: UKH11
+3,L3-073,unchanged area,Cambridgeshire CC,ITL 2021: TLH12 | ITL 2025: TLH42 | NUTS 2016: UKH12
+3,L3-074,unchanged area,Norwich and East Norfolk,ITL 2021: TLH15 | ITL 2025: TLH51 | NUTS 2016: UKH15
+3,L3-075,unchanged area,North and West Norfolk,ITL 2021: TLH16 | ITL 2025: TLH52 | NUTS 2016: UKH16
+3,L3-076,unchanged area,Breckland and South Norfolk,ITL 2021: TLH17 | ITL 2025: TLH53 | NUTS 2016: UKH17
+3,L3-077,unchanged area,Luton,ITL 2021: TLH21 | ITL 2025: TLH21 | NUTS 2016: UKH21
+3,L3-078,unchanged area,Bedford,ITL 2021: TLH24 | ITL 2025: TLH24 | NUTS 2016: UKH24
+3,L3-079,unchanged area,Central Bedfordshire,ITL 2021: TLH25 | ITL 2025: TLH25 | NUTS 2016: UKH25
+3,L3-080,unchanged area,Southend-on-Sea,ITL 2021: TLH31 | ITL 2025: TLH31 | NUTS 2016: UKH31
+3,L3-081,unchanged area,Thurrock,ITL 2021: TLH32 | ITL 2025: TLH32 | NUTS 2016: UKH32
+3,L3-082,unchanged area,Essex Haven Gateway,ITL 2021: TLH34 | ITL 2025: TLH34 | NUTS 2016: UKH34
+3,L3-083,unchanged area,West Essex,ITL 2021: TLH35 | ITL 2025: TLH35 | NUTS 2016: UKH35
+3,L3-084,unchanged area,Heart of Essex,ITL 2021: TLH36 | ITL 2025: TLH36 | NUTS 2016: UKH36
+3,L3-085,unchanged area,Essex Thames Gateway,ITL 2021: TLH37 | ITL 2025: TLH37 | NUTS 2016: UKH37
+3,L3-086,unchanged area,Kensington & Chelsea and Hammersmith & Fulham,ITL 2021: TLI33 | ITL 2025: TLI33 | NUTS 2016: UKI33
+3,L3-087,unchanged area,Wandsworth,ITL 2021: TLI34 | ITL 2025: TLI34 | NUTS 2016: UKI34
+3,L3-088,unchanged area,Hackney and Newham,ITL 2021: TLI41 | ITL 2025: TLI41 | NUTS 2016: UKI41
+3,L3-089,unchanged area,Tower Hamlets,ITL 2021: TLI42 | ITL 2025: TLI42 | NUTS 2016: UKI42
+3,L3-090,unchanged area,Haringey and Islington,ITL 2021: TLI43 | ITL 2025: TLI43 | NUTS 2016: UKI43
+3,L3-091,unchanged area,Lewisham and Southwark,ITL 2021: TLI44 | ITL 2025: TLI44 | NUTS 2016: UKI44
+3,L3-092,unchanged area,Lambeth,ITL 2021: TLI45 | ITL 2025: TLI45 | NUTS 2016: UKI45
+3,L3-093,unchanged area,Bexley and Greenwich,ITL 2021: TLI51 | ITL 2025: TLI51 | NUTS 2016: UKI51
+3,L3-094,unchanged area,Barking & Dagenham and Havering,ITL 2021: TLI52 | ITL 2025: TLI52 | NUTS 2016: UKI52
+3,L3-095,unchanged area,Redbridge and Waltham Forest,ITL 2021: TLI53 | ITL 2025: TLI53 | NUTS 2016: UKI53
+3,L3-096,unchanged area,Enfield,ITL 2021: TLI54 | ITL 2025: TLI54 | NUTS 2016: UKI54
+3,L3-097,unchanged area,Bromley,ITL 2021: TLI61 | ITL 2025: TLI61 | NUTS 2016: UKI61
+3,L3-098,unchanged area,Croydon,ITL 2021: TLI62 | ITL 2025: TLI62 | NUTS 2016: UKI62
+3,L3-099,unchanged area,"Merton, Kingston upon Thames and Sutton",ITL 2021: TLI63 | ITL 2025: TLI63 | NUTS 2016: UKI63
+3,L3-100,unchanged area,Barnet,ITL 2021: TLI71 | ITL 2025: TLI71 | NUTS 2016: UKI71
+3,L3-101,unchanged area,Brent,ITL 2021: TLI72 | ITL 2025: TLI72 | NUTS 2016: UKI72
+3,L3-102,unchanged area,Ealing,ITL 2021: TLI73 | ITL 2025: TLI73 | NUTS 2016: UKI73
+3,L3-103,unchanged area,Harrow and Hillingdon,ITL 2021: TLI74 | ITL 2025: TLI74 | NUTS 2016: UKI74
+3,L3-104,unchanged area,Hounslow and Richmond upon Thames,ITL 2021: TLI75 | ITL 2025: TLI75 | NUTS 2016: UKI75
+3,L3-105,unchanged area,Milton Keynes,ITL 2021: TLJ12 | ITL 2025: TLJ12 | NUTS 2016: UKJ12
+3,L3-106,unchanged area,Buckinghamshire CC,ITL 2021: TLJ13 | ITL 2025: TLJ13 | NUTS 2016: UKJ13
+3,L3-107,unchanged area,Oxfordshire,ITL 2021: TLJ14 | ITL 2025: TLJ14 | NUTS 2016: UKJ14
+3,L3-108,unchanged area,Brighton and Hove,ITL 2021: TLJ21 | ITL 2025: TLJ21 | NUTS 2016: UKJ21
+3,L3-109,unchanged area,East Sussex CC,ITL 2021: TLJ22 | ITL 2025: TLJ22 | NUTS 2016: UKJ22
+3,L3-110,unchanged area,West Surrey,ITL 2021: TLJ25 | ITL 2025: TLJ25 | NUTS 2016: UKJ25
+3,L3-111,unchanged area,East Surrey,ITL 2021: TLJ26 | ITL 2025: TLJ26 | NUTS 2016: UKJ26
+3,L3-112,unchanged area,West Sussex (South West),ITL 2021: TLJ27 | ITL 2025: TLJ27 | NUTS 2016: UKJ27
+3,L3-113,unchanged area,West Sussex (North East),ITL 2021: TLJ28 | ITL 2025: TLJ28 | NUTS 2016: UKJ28
+3,L3-114,unchanged area,Portsmouth,ITL 2021: TLJ31 | ITL 2025: TLJ31 | NUTS 2016: UKJ31
+3,L3-115,unchanged area,Southampton,ITL 2021: TLJ32 | ITL 2025: TLJ32 | NUTS 2016: UKJ32
+3,L3-116,unchanged area,Isle of Wight,ITL 2021: TLJ34 | ITL 2025: TLJ34 | NUTS 2016: UKJ34
+3,L3-117,unchanged area,South Hampshire,ITL 2021: TLJ35 | ITL 2025: TLJ35 | NUTS 2016: UKJ35
+3,L3-118,unchanged area,Central Hampshire,ITL 2021: TLJ36 | ITL 2025: TLJ36 | NUTS 2016: UKJ36
+3,L3-119,unchanged area,North Hampshire,ITL 2021: TLJ37 | ITL 2025: TLJ37 | NUTS 2016: UKJ37
+3,L3-120,unchanged area,Medway,ITL 2021: TLJ41 | ITL 2025: TLJ41 | NUTS 2016: UKJ41
+3,L3-121,unchanged area,Kent Thames Gateway,ITL 2021: TLJ43 | ITL 2025: TLJ43 | NUTS 2016: UKJ43
+3,L3-122,unchanged area,East Kent,ITL 2021: TLJ44 | ITL 2025: TLJ44 | NUTS 2016: UKJ44
+3,L3-123,unchanged area,Mid Kent,ITL 2021: TLJ45 | ITL 2025: TLJ45 | NUTS 2016: UKJ45
+3,L3-124,unchanged area,West Kent,ITL 2021: TLJ46 | ITL 2025: TLJ46 | NUTS 2016: UKJ46
+3,L3-125,unchanged area,"Bristol, City of",ITL 2021: TLK11 | ITL 2025: TLK51 | NUTS 2016: UKK11
+3,L3-126,unchanged area,Gloucestershire,ITL 2021: TLK13 | ITL 2025: TLK73 | NUTS 2016: UKK13
+3,L3-127,unchanged area,Swindon,ITL 2021: TLK14 | ITL 2025: TLK71 | NUTS 2016: UKK14
+3,L3-128,unchanged area,Wiltshire,ITL 2021: TLK15 | ITL 2025: TLK72 | NUTS 2016: UKK15
+3,L3-129,unchanged area,Somerset,ITL 2021: TLK23 | ITL 2025: TLK62 | NUTS 2016: UKK23
+3,L3-130,unchanged area,Cornwall and Isles of Scilly,ITL 2021: TLK30 | ITL 2025: TLK30 | NUTS 2016: UKK30
+3,L3-131,unchanged area,Plymouth,ITL 2021: TLK41 | ITL 2025: TLK41 | NUTS 2016: UKK41
+3,L3-132,unchanged area,Torbay,ITL 2021: TLK42 | ITL 2025: TLK42 | NUTS 2016: UKK42
+3,L3-133,unchanged area,Devon CC,ITL 2021: TLK43 | ITL 2025: TLK43 | NUTS 2016: UKK43
+3,L3-134,unchanged area,Isle of Anglesey,ITL 2021: TLL11 | ITL 2025: TLL31 | NUTS 2016: UKL11
+3,L3-135,unchanged area,Gwynedd,ITL 2021: TLL12 | ITL 2025: TLL32 | NUTS 2016: UKL12
+3,L3-136,unchanged area,Conwy and Denbighshire,ITL 2021: TLL13 | ITL 2025: TLL33 | NUTS 2016: UKL13
+3,L3-137,unchanged area,Gwent Valleys,ITL 2021: TLL16 | ITL 2025: TLL53 | NUTS 2016: UKL16
+3,L3-138,unchanged area,Swansea,ITL 2021: TLL18 | ITL 2025: TLL43 | NUTS 2016: UKL18
+3,L3-139,unchanged area,Monmouthshire and Newport,ITL 2021: TLL21 | ITL 2025: TLL54 | NUTS 2016: UKL21
+3,L3-140,unchanged area,Cardiff and Vale of Glamorgan,ITL 2021: TLL22 | ITL 2025: TLL52 | NUTS 2016: UKL22
+3,L3-141,unchanged area,Flintshire and Wrexham,ITL 2021: TLL23 | ITL 2025: TLL34 | NUTS 2016: UKL23
+3,L3-142,unchanged area,Aberdeen City and Aberdeenshire,ITL 2021: TLM50 | ITL 2025: TLM50 | NUTS 2016: UKM50
+3,L3-143,unchanged area,Angus and Dundee City,ITL 2021: TLM71 | ITL 2025: TLM03 | NUTS 2016: UKM71
+3,L3-144,unchanged area,Clackmannanshire and Fife,ITL 2021: TLM72 | ITL 2025: TLM01 | NUTS 2016: UKM72
+3,L3-145,unchanged area,East Lothian and Midlothian,ITL 2021: TLM73 | ITL 2025: TLM11 | NUTS 2016: UKM73
+3,L3-146,unchanged area,City of Edinburgh,ITL 2021: TLM75 | ITL 2025: TLM13 | NUTS 2016: UKM75
+3,L3-147,unchanged area,Falkirk,ITL 2021: TLM76 | ITL 2025: TLM12 | NUTS 2016: UKM76
+3,L3-148,unchanged area,Perth and Kinross and Stirling,ITL 2021: TLM77 | ITL 2025: TLM02 | NUTS 2016: UKM77
+3,L3-149,unchanged area,West Lothian,ITL 2021: TLM78 | ITL 2025: TLM14 | NUTS 2016: UKM78
+3,L3-150,unchanged area,"Inverclyde, East Renfrewshire and Renfrewshire",ITL 2021: TLM83 | ITL 2025: TLM33 | NUTS 2016: UKM83
+3,L3-151,unchanged area,Scottish Borders,ITL 2021: TLM91 | ITL 2025: TLM91 | NUTS 2016: UKM91
+3,L3-152,unchanged area,Dumfries and Galloway,ITL 2021: TLM92 | ITL 2025: TLM92 | NUTS 2016: UKM92
+3,L3-153,unchanged area,East Ayrshire and North Ayrshire mainland,ITL 2021: TLM93 | ITL 2025: TLM93 | NUTS 2016: UKM93
+3,L3-154,unchanged area,South Ayrshire,ITL 2021: TLM94 | ITL 2025: TLM94 | NUTS 2016: UKM94
+3,L3-155,unchanged area,South Lanarkshire,ITL 2021: TLM95 | ITL 2025: TLM95 | NUTS 2016: UKM95
+3,L3-156,unchanged area,Belfast,ITL 2021: TLN06 | ITL 2025: TLN06 | NUTS 2016: UKN06
+3,L3-157,unchanged area,"Armagh City, Banbridge and Craigavon",ITL 2021: TLN07 | ITL 2025: TLN07 | NUTS 2016: UKN07
+3,L3-158,unchanged area,"Newry, Mourne and Down",ITL 2021: TLN08 | ITL 2025: TLN08 | NUTS 2016: UKN08
+3,L3-159,unchanged area,Ards and North Down,ITL 2021: TLN09 | ITL 2025: TLN09 | NUTS 2016: UKN09
+3,L3-160,unchanged area,Derry City and Strabane,ITL 2021: TLN0A | ITL 2025: TLN0A | NUTS 2016: UKN10
+3,L3-161,unchanged area,Mid Ulster,ITL 2021: TLN0B | ITL 2025: TLN0B | NUTS 2016: UKN11
+3,L3-162,unchanged area,Causeway Coast and Glens,ITL 2021: TLN0C | ITL 2025: TLN0C | NUTS 2016: UKN12
+3,L3-163,unchanged area,Antrim and Newtownabbey,ITL 2021: TLN0D | ITL 2025: TLN0D | NUTS 2016: UKN13
+3,L3-164,unchanged area,Lisburn and Castlereagh,ITL 2021: TLN0E | ITL 2025: TLN0E | NUTS 2016: UKN14
+3,L3-165,unchanged area,Mid and East Antrim,ITL 2021: TLN0F | ITL 2025: TLN0F | NUTS 2016: UKN15
+3,L3-166,unchanged area,Fermanagh and Omagh,ITL 2021: TLN0G | ITL 2025: TLN0G | NUTS 2016: UKN16
+3,L3-167,merged group,Bournemouth and Poole + Dorset CC,ITL 2021: TLK24 TLK25 | ITL 2025: TLK63 TLK64 | NUTS 2016: UKK21 UKK22

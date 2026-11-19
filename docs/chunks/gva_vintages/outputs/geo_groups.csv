@@ -1,0 +1,500 @@
+break_name,level,group,type,verdict,old_areas,old_names,new_areas,new_names,n_old,n_new,old_cover,new_cover,real_leftovers,codes_names,ons_lookup_agrees,lad_lookup_agrees,data_gap,ordinary_p99,data_flag
+ITL 2021 to ITL 2025,1,1,one to one,unchanged,TLC,North East,TLC,North East,1,1,0.99998,0.99997,0,same code and name,,,7e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,2,one to one,unchanged,TLD,North West,TLD,North West,1,1,0.99997,0.99997,0,same code and name,,,3e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,3,one to one,unchanged,TLE,Yorkshire and The Humber,TLE,Yorkshire and The Humber,1,1,0.99998,0.99998,0,same code and name,,,-0,0.0024,FALSE
+ITL 2021 to ITL 2025,1,4,one to one,unchanged,TLF,East Midlands,TLF,East Midlands,1,1,0.99995,0.99996,0,same code and name,,,-0,0.0024,FALSE
+ITL 2021 to ITL 2025,1,5,one to one,unchanged,TLG,West Midlands,TLG,West Midlands,1,1,0.99994,0.99993,0,same code and name,,,3e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,6,one to one,unchanged,TLH,East of England,TLH,East,1,1,0.99998,0.99998,0,"same code, new name",,,-2e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,7,one to one,unchanged,TLI,London,TLI,London,1,1,0.99981,0.99986,0,same code and name,,,-1e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,8,one to one,unchanged,TLJ,South East,TLJ,South East,1,1,0.99997,0.99996,0,same code and name,,,-5e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,9,one to one,unchanged,TLK,South West,TLK,South West,1,1,0.99998,0.99998,0,same code and name,,,-6e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,1,10,one to one,unchanged,TLL,Wales,TLL,Wales,1,1,0.99999,0.99999,0,same code and name,,,0.0025,0.0024,FALSE
+ITL 2021 to ITL 2025,1,11,one to one,unchanged,TLM,Scotland,TLM,Scotland,1,1,1,1,0,same code and name,,,0.0011,0.0024,FALSE
+ITL 2021 to ITL 2025,1,12,one to one,unchanged,TLN,Northern Ireland,TLN,Northern Ireland,1,1,1,1,0,same code and name,,,-4e-4,0.0024,FALSE
+ITL 2021 to ITL 2025,2,1,tangled,group only,TLC1; TLC2,Tees Valley and Durham; Northumberland and Tyne and Wear,TLC3; TLC4,"Tees Valley; Northumberland, Durham and Tyne & Wear",2,2,0.99998,0.99997,0,,,,7e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,17,split,group only,TLH1,East Anglia,TLH4; TLH5; TLH6,Cambridgeshire and Peterborough; Norfolk; Suffolk,1,3,0.99998,0.99997,0,,,,-1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,29,tangled,group only,TLK1; TLK2,"Gloucestershire, Wiltshire and Bath/Bristol area; Dorset and Somerset",TLK5; TLK6; TLK7,"West of England; North Somerset, Somerset and Dorset; Gloucestershire and Wiltshire",2,3,0.99995,0.99996,0,,,,-8e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,32,tangled,group only,TLL1; TLL2,West Wales and The Valleys; East Wales,TLL3; TLL4; TLL5,North Wales; Mid and South West Wales; South East Wales,2,3,0.99999,0.99999,0,,,,0.0025,0.0025,FALSE
+ITL 2021 to ITL 2025,2,34,tangled,group only,TLM6; TLM8,Highlands and Islands; West Central Scotland,TLM2; TLM3,Highlands and Islands; West Central Scotland,2,2,0.99999,0.99999,0,,,,7e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,35,split,group only,TLM7,Eastern Scotland,TLM0; TLM1,Eastern Scotland; East Central Scotland,1,2,0.99999,0.99999,0,,,,0.001,0.0025,FALSE
+ITL 2021 to ITL 2025,2,2,one to one,unchanged,TLD1,Cumbria,TLD1,Cumbria,1,1,0.99998,0.99998,0,same code and name,,,-5e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,3,one to one,unchanged,TLD3,Greater Manchester,TLD3,Greater Manchester,1,1,0.99979,0.99979,0,same code and name,,,6e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,4,one to one,unchanged,TLD4,Lancashire,TLD4,Lancashire,1,1,0.99991,0.9999,0,same code and name,,,6e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,5,one to one,unchanged,TLD6,Cheshire,TLD6,Cheshire,1,1,0.99984,0.99986,0,same code and name,,,1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,6,one to one,unchanged,TLD7,Merseyside,TLD7,Merseyside,1,1,0.99976,0.99975,0,same code and name,,,1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,7,one to one,unchanged,TLE1,East Yorkshire and Northern Lincolnshire,TLE1,East Yorkshire and Northern Lincolnshire,1,1,0.99996,0.99997,0,same code and name,,,1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,8,one to one,unchanged,TLE2,North Yorkshire,TLE2,North Yorkshire,1,1,0.99995,0.99994,0,same code and name,,,-2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,9,one to one,unchanged,TLE3,South Yorkshire,TLE3,South Yorkshire,1,1,0.99992,0.99992,0,same code and name,,,0,0.0025,FALSE
+ITL 2021 to ITL 2025,2,10,one to one,unchanged,TLE4,West Yorkshire,TLE4,West Yorkshire,1,1,0.99988,0.9999,0,same code and name,,,1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,11,one to one,unchanged,TLF1,Derbyshire and Nottinghamshire,TLF1,Derbyshire and Nottinghamshire,1,1,0.9999,0.9999,0,same code and name,,,-1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,12,one to one,unchanged,TLF2,"Leicestershire, Rutland and Northamptonshire",TLF2,"Leicestershire, Rutland and Northamptonshire",1,1,0.9999,0.99992,0,same code and name,,,1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,13,one to one,unchanged,TLF3,Lincolnshire,TLF3,Lincolnshire,1,1,0.99996,0.99998,0,same code and name,,,-0,0.0025,FALSE
+ITL 2021 to ITL 2025,2,14,one to one,unchanged,TLG1,"Herefordshire, Worcestershire and Warwickshire",TLG1,"Herefordshire, Worcestershire and Warwickshire",1,1,0.99989,0.99987,0,same code and name,,,0,0.0025,FALSE
+ITL 2021 to ITL 2025,2,15,one to one,unchanged,TLG2,Shropshire and Staffordshire,TLG2,Shropshire and Staffordshire,1,1,0.99988,0.9999,0,same code and name,,,2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,16,one to one,unchanged,TLG3,West Midlands,TLG3,West Midlands,1,1,0.99977,0.99964,0,same code and name,,,4e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,18,one to one,unchanged,TLH2,Bedfordshire and Hertfordshire,TLH2,Bedfordshire and Hertfordshire,1,1,0.99988,0.99988,0,same code and name,,,-1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,19,one to one,unchanged,TLH3,Essex,TLH3,Essex,1,1,0.99994,0.99994,0,same code and name,,,-2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,20,one to one,unchanged,TLI3,Inner London - West,TLI3,Inner London - West,1,1,0.99907,0.99924,0,same code and name,,,-2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,21,one to one,unchanged,TLI4,Inner London - East,TLI4,Inner London - East,1,1,0.99929,0.99937,0,same code and name,,,5e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,22,one to one,unchanged,TLI5,Outer London - East and North East,TLI5,Outer London - East and North East,1,1,0.99956,0.99956,0,same code and name,,,1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,23,one to one,unchanged,TLI6,Outer London - South,TLI6,Outer London - South,1,1,0.99953,0.99961,0,same code and name,,,-2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,24,one to one,unchanged,TLI7,Outer London - West and North West,TLI7,Outer London - West and North West,1,1,0.99959,0.99963,0,same code and name,,,-1e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,25,one to one,unchanged,TLJ1,"Berkshire, Buckinghamshire and Oxfordshire",TLJ1,"Berkshire, Buckinghamshire and Oxfordshire",1,1,0.99992,0.99992,0,same code and name,,,-2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,26,one to one,unchanged,TLJ2,"Surrey, East and West Sussex",TLJ2,"Surrey, East and West Sussex",1,1,0.99993,0.99993,0,same code and name,,,-5e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,27,one to one,unchanged,TLJ3,Hampshire and Isle of Wight,TLJ3,Hampshire and Isle of Wight,1,1,0.99993,0.99991,0,same code and name,,,-2e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,28,one to one,unchanged,TLJ4,Kent,TLJ4,Kent,1,1,0.99996,0.99996,0,same code and name,,,-0.0011,0.0025,FALSE
+ITL 2021 to ITL 2025,2,30,one to one,unchanged,TLK3,Cornwall and Isles of Scilly,TLK3,Cornwall and Isles of Scilly,1,1,0.99995,0.99995,0,same code and name,,,-7e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,31,one to one,unchanged,TLK4,Devon,TLK4,Devon,1,1,0.99996,0.99995,0,same code and name,,,-0,0.0025,FALSE
+ITL 2021 to ITL 2025,2,33,one to one,unchanged,TLM5,North Eastern Scotland,TLM5,North Eastern Scotland,1,1,0.99998,0.99999,0,same code and name,,,4e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,2,36,one to one,unchanged,TLM9,Southern Scotland,TLM9,Southern Scotland,1,1,0.99999,0.99999,0,same code and name,,,0.003,0.0025,FALSE
+ITL 2021 to ITL 2025,2,37,one to one,unchanged,TLN0,Northern Ireland,TLN0,Northern Ireland,1,1,1,1,0,same code and name,,,-4e-4,0.0025,FALSE
+ITL 2021 to ITL 2025,3,8,tangled,group only,TLD11; TLD12,West Cumbria; East Cumbria,TLD13; TLD14,Cumberland; Westmorland and Furness,2,2,0.99998,0.99998,0,,TRUE,TRUE,-4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,32,split,group only,TLE31,"Barnsley, Doncaster and Rotherham",TLE33; TLE34; TLE35,Barnsley; Rotherham; Doncaster,1,3,0.99989,0.99987,0,,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,65,split,group only,TLH14,Suffolk CC,TLH61; TLH62; TLH63; TLH64,Babergh and Mid Suffolk; Ipswich; East Suffolk; West Suffolk,1,4,0.99989,0.9999,0,,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,70,split,group only,TLH23,Hertfordshire CC,TLH26; TLH27,North and East Hertfordshire; South West Hertfordshire,1,2,0.99982,0.99982,0,,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,79,tangled,group only,TLI31; TLI32,Camden and City of London; Westminster,TLI35; TLI36,Westminster and City of London; Camden,2,2,0.99856,0.99889,0,,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,99,split,group only,TLJ11,Berkshire,TLJ15; TLJ16,Berkshire East; Berkshire West,1,2,0.9997,0.99978,0,,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,121,split,group only,TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",TLK52; TLK61,Bath & North East Somerset and South Gloucestershire; North Somerset,1,2,0.99983,0.99975,0,,TRUE,TRUE,-0.001,0.0034,FALSE
+ITL 2021 to ITL 2025,3,133,tangled,group only,TLL14; TLL24,South West Wales; Powys,TLL41; TLL42,Mid Wales; South West Wales,2,2,0.99998,0.99998,0,,TRUE,TRUE,0.0028,0.0034,FALSE
+ITL 2021 to ITL 2025,3,134,tangled,group only,TLL15; TLL17,Central Valleys; Bridgend and Neath Port Talbot,TLL44; TLL51,Neath Port Talbot; Central Valleys and Bridgend,2,2,0.99991,0.99993,0,,TRUE,TRUE,0.0026,0.0034,FALSE
+ITL 2021 to ITL 2025,3,141,tangled,group only,TLM61; TLM62; TLM63; TLM64; TLM65; TLM66; TLM81,"Caithness and Sutherland, and Ross and Cromarty; Inverness and Nairn, Moray, and Badenoch and Strathspey; Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute; Na h-Eileanan Siar; Orkney Islands; Shetland Islands; East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond",TLM20; TLM31,Highlands and Islands; East Dunbartonshire and West Dunbartonshire,7,2,0.99999,1,0,,TRUE,FALSE,9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,149,tangled,group only,TLM82; TLM84,Glasgow City; North Lanarkshire,TLM32; TLM34,Glasgow City; North Lanarkshire,2,2,0.99987,0.99971,0,,FALSE,FALSE,5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,1,one to one,unchanged,TLC11,Hartlepool and Stockton-on-Tees,TLC31,Hartlepool and Stockton-on-Tees,1,1,0.99984,0.99978,0,"new code, same name",TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,2,one to one,unchanged,TLC12,South Teesside,TLC32,South Teesside,1,1,0.99994,0.99987,0,"new code, same name",TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,3,one to one,unchanged,TLC13,Darlington,TLC33,Darlington,1,1,0.99953,0.9994,0,"new code, same name",TRUE,TRUE,9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,4,one to one,unchanged,TLC14,Durham,TLC41,Durham,1,1,0.9999,0.99992,0,"new code, same name",TRUE,TRUE,5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,5,one to one,unchanged,TLC21,Northumberland,TLC42,Northumberland,1,1,0.99996,0.99994,0,"new code, same name",TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,6,one to one,unchanged,TLC22,Tyneside,TLC43,Tyneside,1,1,0.9996,0.99968,0,"new code, same name",TRUE,TRUE,0.0011,0.0034,FALSE
+ITL 2021 to ITL 2025,3,7,one to one,unchanged,TLC23,Sunderland,TLC44,Sunderland,1,1,0.99961,0.99956,0,"new code, same name",TRUE,TRUE,5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,9,one to one,unchanged,TLD33,Manchester,TLD33,Manchester,1,1,0.99946,0.99927,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,10,one to one,unchanged,TLD34,Greater Manchester South West,TLD34,Greater Manchester South West,1,1,0.99958,0.99954,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,11,one to one,unchanged,TLD35,Greater Manchester South East,TLD35,Greater Manchester South East,1,1,0.99965,0.99959,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,12,one to one,unchanged,TLD36,Greater Manchester North West,TLD36,Greater Manchester North West,1,1,0.99961,0.99966,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,13,one to one,unchanged,TLD37,Greater Manchester North East,TLD37,Greater Manchester North East,1,1,0.99965,0.99973,0,same code and name,TRUE,TRUE,9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,14,one to one,unchanged,TLD41,Blackburn with Darwen,TLD41,Blackburn with Darwen,1,1,0.99933,0.99938,0,same code and name,TRUE,TRUE,0.0011,0.0034,FALSE
+ITL 2021 to ITL 2025,3,15,one to one,unchanged,TLD42,Blackpool,TLD42,Blackpool,1,1,0.99931,0.99933,0,same code and name,TRUE,TRUE,0.0021,0.0034,FALSE
+ITL 2021 to ITL 2025,3,16,one to one,unchanged,TLD44,Lancaster and Wyre,TLD44,Lancaster and Wyre,1,1,0.99984,0.99985,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,17,one to one,unchanged,TLD45,Mid Lancashire,TLD45,Mid Lancashire,1,1,0.99974,0.9997,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,18,one to one,unchanged,TLD46,East Lancashire,TLD46,East Lancashire,1,1,0.99969,0.99964,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,19,one to one,unchanged,TLD47,Chorley and West Lancashire,TLD47,Chorley and West Lancashire,1,1,0.99963,0.99964,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,20,one to one,unchanged,TLD61,Warrington,TLD61,Warrington,1,1,0.99972,0.99968,0,same code and name,TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,21,one to one,unchanged,TLD62,Cheshire East,TLD62,Cheshire East,1,1,0.9998,0.99983,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,22,one to one,unchanged,TLD63,Cheshire West and Chester,TLD63,Cheshire West and Chester,1,1,0.99984,0.99985,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,23,one to one,unchanged,TLD71,East Merseyside,TLD71,East Merseyside,1,1,0.99953,0.99958,0,same code and name,TRUE,TRUE,1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,24,one to one,unchanged,TLD72,Liverpool,TLD72,Liverpool,1,1,0.99977,0.99966,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,25,one to one,unchanged,TLD73,Sefton,TLD73,Sefton,1,1,0.99951,0.99952,0,same code and name,TRUE,TRUE,5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,26,one to one,unchanged,TLD74,Wirral,TLD74,Wirral,1,1,0.99996,0.99987,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,27,one to one,unchanged,TLE11,"Kingston upon Hull, City of",TLE11,"Kingston upon Hull, City of",1,1,0.99962,0.99958,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,28,one to one,unchanged,TLE12,East Riding of Yorkshire,TLE12,East Riding of Yorkshire,1,1,0.99994,0.99996,0,same code and name,TRUE,TRUE,7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,29,one to one,unchanged,TLE13,North and North East Lincolnshire,TLE13,North and North East Lincolnshire,1,1,0.99997,0.99995,0,same code and name,TRUE,TRUE,-6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,30,one to one,unchanged,TLE21,York,TLE21,York,1,1,0.99956,0.99958,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,31,one to one,unchanged,TLE22,North Yorkshire CC,TLE22,North Yorkshire,1,1,0.99994,0.99993,0,"same code, new name",TRUE,TRUE,-0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,33,one to one,unchanged,TLE32,Sheffield,TLE32,Sheffield,1,1,0.9997,0.99977,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,34,one to one,unchanged,TLE41,Bradford,TLE41,Bradford,1,1,0.99975,0.99974,0,same code and name,TRUE,TRUE,0.0011,0.0034,FALSE
+ITL 2021 to ITL 2025,3,35,one to one,unchanged,TLE42,Leeds,TLE42,Leeds,1,1,0.99973,0.99981,0,same code and name,TRUE,TRUE,-4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,36,one to one,unchanged,TLE44,Calderdale and Kirklees,TLE44,Calderdale and Kirklees,1,1,0.99988,0.99988,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,37,one to one,unchanged,TLE45,Wakefield,TLE45,Wakefield,1,1,0.99977,0.99977,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,38,one to one,unchanged,TLF11,Derby,TLF11,Derby,1,1,0.99953,0.99952,0,same code and name,TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,39,one to one,unchanged,TLF12,East Derbyshire,TLF12,East Derbyshire,1,1,0.99975,0.99982,0,same code and name,TRUE,TRUE,1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,40,one to one,unchanged,TLF13,South and West Derbyshire,TLF13,South and West Derbyshire,1,1,0.99978,0.99978,0,same code and name,TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,41,one to one,unchanged,TLF14,Nottingham,TLF14,Nottingham,1,1,0.99941,0.99929,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,42,one to one,unchanged,TLF15,North Nottinghamshire,TLF15,North Nottinghamshire,1,1,0.99991,0.99989,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,43,one to one,unchanged,TLF16,South Nottinghamshire,TLF16,South Nottinghamshire,1,1,0.99972,0.9997,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,44,one to one,unchanged,TLF21,Leicester,TLF21,Leicester,1,1,0.9995,0.9993,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,45,one to one,unchanged,TLF22,Leicestershire CC and Rutland,TLF22,Leicestershire CC and Rutland,1,1,0.99983,0.99985,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,46,one to one,unchanged,TLF24,West Northamptonshire,TLF24,West Northamptonshire,1,1,0.99983,0.99986,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,47,one to one,unchanged,TLF25,North Northamptonshire,TLF25,North Northamptonshire,1,1,0.99986,0.99985,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,48,one to one,unchanged,TLF30,Lincolnshire CC,TLF30,Lincolnshire CC,1,1,0.99996,0.99998,0,same code and name,TRUE,TRUE,-0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,49,one to one,unchanged,TLG11,"Herefordshire, County of",TLG11,"Herefordshire, County of",1,1,0.99987,0.99986,0,same code and name,TRUE,TRUE,8e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,50,one to one,unchanged,TLG12,Worcestershire CC,TLG12,Worcestershire CC,1,1,0.99983,0.99982,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,51,one to one,unchanged,TLG13,Warwickshire CC,TLG13,Warwickshire CC,1,1,0.99982,0.99976,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,52,one to one,unchanged,TLG21,Telford and Wrekin,TLG21,Telford and Wrekin,1,1,0.99947,0.9996,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,53,one to one,unchanged,TLG22,Shropshire,TLG22,Shropshire,1,1,0.99987,0.99986,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,54,one to one,unchanged,TLG23,Stoke-on-Trent,TLG23,Stoke-on-Trent,1,1,0.99911,0.99932,0,same code and name,TRUE,TRUE,1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,55,one to one,unchanged,TLG24,Staffordshire CC,TLG24,Staffordshire CC,1,1,0.99973,0.99979,0,same code and name,TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,56,one to one,unchanged,TLG31,Birmingham,TLG31,Birmingham,1,1,0.99971,0.99963,0,same code and name,TRUE,TRUE,9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,57,one to one,unchanged,TLG32,Solihull,TLG32,Solihull,1,1,0.99951,0.99935,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,58,one to one,unchanged,TLG33,Coventry,TLG33,Coventry,1,1,0.99969,0.99944,0,same code and name,TRUE,TRUE,-4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,59,one to one,unchanged,TLG36,Dudley,TLG36,Dudley,1,1,0.99934,0.99905,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,60,one to one,unchanged,TLG37,Sandwell,TLG37,Sandwell,1,1,0.99927,0.99963,0,same code and name,TRUE,TRUE,5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,61,one to one,unchanged,TLG38,Walsall,TLG38,Walsall,1,1,0.99962,0.99917,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,62,one to one,unchanged,TLG39,Wolverhampton,TLG39,Wolverhampton,1,1,0.99931,0.99934,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,63,one to one,unchanged,TLH11,Peterborough,TLH41,Peterborough,1,1,0.99982,0.99962,0,"new code, same name",TRUE,TRUE,8e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,64,one to one,unchanged,TLH12,Cambridgeshire CC,TLH42,Cambridgeshire CC,1,1,0.99989,0.99989,0,"new code, same name",TRUE,TRUE,-8e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,66,one to one,unchanged,TLH15,Norwich and East Norfolk,TLH51,Norwich and East Norfolk,1,1,0.99985,0.99978,0,"new code, same name",TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,67,one to one,unchanged,TLH16,North and West Norfolk,TLH52,North and West Norfolk,1,1,0.99992,0.99994,0,"new code, same name",TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,68,one to one,unchanged,TLH17,Breckland and South Norfolk,TLH53,Breckland and South Norfolk,1,1,0.99989,0.99986,0,"new code, same name",TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,69,one to one,unchanged,TLH21,Luton,TLH21,Luton,1,1,0.99885,0.99927,0,same code and name,TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,71,one to one,unchanged,TLH24,Bedford,TLH24,Bedford,1,1,0.99981,0.99983,0,same code and name,TRUE,TRUE,-9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,72,one to one,unchanged,TLH25,Central Bedfordshire,TLH25,Central Bedfordshire,1,1,0.99975,0.99971,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,73,one to one,unchanged,TLH31,Southend-on-Sea,TLH31,Southend-on-Sea,1,1,0.99977,0.99983,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,74,one to one,unchanged,TLH32,Thurrock,TLH32,Thurrock,1,1,0.99972,0.99984,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,75,one to one,unchanged,TLH34,Essex Haven Gateway,TLH34,Essex Haven Gateway,1,1,0.99989,0.99987,0,same code and name,TRUE,TRUE,-5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,76,one to one,unchanged,TLH35,West Essex,TLH35,West Essex,1,1,0.99985,0.99984,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,77,one to one,unchanged,TLH36,Heart of Essex,TLH36,Heart of Essex,1,1,0.99988,0.99988,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,78,one to one,unchanged,TLH37,Essex Thames Gateway,TLH37,Essex Thames Gateway,1,1,0.99985,0.99981,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,80,one to one,unchanged,TLI33,Kensington & Chelsea and Hammersmith & Fulham,TLI33,Kensington & Chelsea and Hammersmith & Fulham,1,1,0.99924,0.99933,0,same code and name,TRUE,TRUE,1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,81,one to one,unchanged,TLI34,Wandsworth,TLI34,Wandsworth,1,1,0.99902,0.99903,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,82,one to one,unchanged,TLI41,Hackney and Newham,TLI41,Hackney and Newham,1,1,0.99883,0.99906,0,same code and name,TRUE,TRUE,9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,83,one to one,unchanged,TLI42,Tower Hamlets,TLI42,Tower Hamlets,1,1,0.99913,0.99898,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,84,one to one,unchanged,TLI43,Haringey and Islington,TLI43,Haringey and Islington,1,1,0.99864,0.9984,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,85,one to one,unchanged,TLI44,Lewisham and Southwark,TLI44,Lewisham and Southwark,1,1,0.99912,0.99929,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,86,one to one,unchanged,TLI45,Lambeth,TLI45,Lambeth,1,1,0.99849,0.9988,0,same code and name,TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,87,one to one,unchanged,TLI51,Bexley and Greenwich,TLI51,Bexley and Greenwich,1,1,0.99962,0.99954,0,same code and name,TRUE,TRUE,-4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,88,one to one,unchanged,TLI52,Barking & Dagenham and Havering,TLI52,Barking & Dagenham and Havering,1,1,0.99966,0.9997,0,same code and name,TRUE,TRUE,-0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,89,one to one,unchanged,TLI53,Redbridge and Waltham Forest,TLI53,Redbridge and Waltham Forest,1,1,0.99928,0.99918,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,90,one to one,unchanged,TLI54,Enfield,TLI54,Enfield,1,1,0.99906,0.99917,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,91,one to one,unchanged,TLI61,Bromley,TLI61,Bromley,1,1,0.99949,0.99952,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,92,one to one,unchanged,TLI62,Croydon,TLI62,Croydon,1,1,0.99908,0.99929,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,93,one to one,unchanged,TLI63,"Merton, Kingston upon Thames and Sutton",TLI63,"Merton, Kingston upon Thames and Sutton",1,1,0.99918,0.99921,0,same code and name,TRUE,TRUE,-6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,94,one to one,unchanged,TLI71,Barnet,TLI71,Barnet,1,1,0.99917,0.99917,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,95,one to one,unchanged,TLI72,Brent,TLI72,Brent,1,1,0.99815,0.99864,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,96,one to one,unchanged,TLI73,Ealing,TLI73,Ealing,1,1,0.99863,0.99855,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,97,one to one,unchanged,TLI74,Harrow and Hillingdon,TLI74,Harrow and Hillingdon,1,1,0.99916,0.99914,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,98,one to one,unchanged,TLI75,Hounslow and Richmond upon Thames,TLI75,Hounslow and Richmond upon Thames,1,1,0.99924,0.99926,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,100,one to one,unchanged,TLJ12,Milton Keynes,TLJ12,Milton Keynes,1,1,0.99984,0.99979,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,101,one to one,unchanged,TLJ13,Buckinghamshire,TLJ13,Buckinghamshire,1,1,0.99981,0.99976,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,102,one to one,unchanged,TLJ14,Oxfordshire CC,TLJ14,Oxfordshire CC,1,1,0.99988,0.99988,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,103,one to one,unchanged,TLJ21,Brighton and Hove,TLJ21,Brighton and Hove,1,1,0.99946,0.99967,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,104,one to one,unchanged,TLJ22,East Sussex CC,TLJ22,East Sussex CC,1,1,0.9999,0.99988,0,same code and name,TRUE,TRUE,-8e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,105,one to one,unchanged,TLJ25,West Surrey,TLJ25,West Surrey,1,1,0.99979,0.99978,0,same code and name,TRUE,TRUE,-5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,106,one to one,unchanged,TLJ26,East Surrey,TLJ26,East Surrey,1,1,0.99981,0.99971,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,107,one to one,unchanged,TLJ27,West Sussex (South West),TLJ27,West Sussex (South West),1,1,0.99986,0.99985,0,same code and name,TRUE,TRUE,-5e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,108,one to one,unchanged,TLJ28,West Sussex (North East),TLJ28,West Sussex (North East),1,1,0.99974,0.99983,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,109,one to one,unchanged,TLJ31,Portsmouth,TLJ31,Portsmouth,1,1,0.99944,0.99969,0,same code and name,TRUE,TRUE,-9e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,110,one to one,unchanged,TLJ32,Southampton,TLJ32,Southampton,1,1,0.99976,0.99984,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,111,one to one,unchanged,TLJ34,Isle of Wight,TLJ34,Isle of Wight,1,1,1,1,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,112,one to one,unchanged,TLJ35,South Hampshire,TLJ35,South Hampshire,1,1,0.99957,0.99957,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,113,one to one,unchanged,TLJ36,Central Hampshire,TLJ36,Central Hampshire,1,1,0.99986,0.99983,0,same code and name,TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,114,one to one,unchanged,TLJ37,North Hampshire,TLJ37,North Hampshire,1,1,0.99987,0.99984,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,115,one to one,unchanged,TLJ41,Medway,TLJ41,Medway,1,1,0.99988,0.99991,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,116,one to one,unchanged,TLJ43,Kent Thames Gateway,TLJ43,Kent Thames Gateway,1,1,0.99991,0.99986,0,same code and name,TRUE,TRUE,-0.0012,0.0034,FALSE
+ITL 2021 to ITL 2025,3,117,one to one,unchanged,TLJ44,East Kent,TLJ44,East Kent,1,1,0.99995,0.99997,0,same code and name,TRUE,TRUE,-0.0011,0.0034,FALSE
+ITL 2021 to ITL 2025,3,118,one to one,unchanged,TLJ45,Mid Kent,TLJ45,Mid Kent,1,1,0.99986,0.99985,0,same code and name,TRUE,TRUE,-0.0014,0.0034,FALSE
+ITL 2021 to ITL 2025,3,119,one to one,unchanged,TLJ46,West Kent,TLJ46,West Kent,1,1,0.99976,0.99975,0,same code and name,TRUE,TRUE,-6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,120,one to one,unchanged,TLK11,"Bristol, City of",TLK51,"Bristol, City of",1,1,0.99928,0.99947,0,"new code, same name",TRUE,TRUE,-8e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,122,one to one,unchanged,TLK13,Gloucestershire CC,TLK73,Gloucestershire CC,1,1,0.99984,0.99988,0,"new code, same name",TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,123,one to one,unchanged,TLK14,Swindon,TLK71,Swindon,1,1,0.99942,0.99948,0,"new code, same name",TRUE,TRUE,-2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,124,one to one,unchanged,TLK15,Wiltshire,TLK72,Wiltshire,1,1,0.99983,0.99984,0,"new code, same name",TRUE,TRUE,-0.001,0.0034,FALSE
+ITL 2021 to ITL 2025,3,125,one to one,unchanged,TLK23,Somerset CC,TLK62,Somerset,1,1,0.99988,0.99991,0,new code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,126,one to one,unchanged,TLK30,Cornwall and Isles of Scilly,TLK30,Cornwall and Isles of Scilly,1,1,0.99995,0.99995,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,127,one to one,unchanged,TLK41,Plymouth,TLK41,Plymouth,1,1,0.99973,0.99988,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,128,one to one,unchanged,TLK42,Torbay,TLK42,Torbay,1,1,0.9995,0.99946,0,same code and name,TRUE,TRUE,3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,129,one to one,unchanged,TLK43,Devon CC,TLK43,Devon CC,1,1,0.99995,0.99994,0,same code and name,TRUE,TRUE,-3e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,130,one to one,unchanged,TLL11,Isle of Anglesey,TLL31,Isle of Anglesey,1,1,1,1,0,"new code, same name",TRUE,TRUE,0.0029,0.0034,FALSE
+ITL 2021 to ITL 2025,3,131,one to one,unchanged,TLL12,Gwynedd,TLL32,Gwynedd,1,1,0.99998,0.99998,0,"new code, same name",TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,132,one to one,unchanged,TLL13,Conwy and Denbighshire,TLL33,Conwy and Denbighshire,1,1,0.99997,0.99997,0,"new code, same name",TRUE,TRUE,0.0031,0.0034,FALSE
+ITL 2021 to ITL 2025,3,135,one to one,unchanged,TLL16,Gwent Valleys,TLL53,Gwent Valleys,1,1,0.99986,0.99988,0,"new code, same name",TRUE,TRUE,0.004,0.0034,FALSE
+ITL 2021 to ITL 2025,3,136,one to one,unchanged,TLL18,Swansea,TLL43,Swansea,1,1,0.99995,0.9999,0,"new code, same name",TRUE,TRUE,0.0016,0.0034,FALSE
+ITL 2021 to ITL 2025,3,137,one to one,unchanged,TLL21,Monmouthshire and Newport,TLL54,Monmouthshire and Newport,1,1,0.9999,0.99989,0,"new code, same name",TRUE,TRUE,0.0024,0.0034,FALSE
+ITL 2021 to ITL 2025,3,138,one to one,unchanged,TLL22,Cardiff and Vale of Glamorgan,TLL52,Cardiff and Vale of Glamorgan,1,1,0.99995,0.99992,0,"new code, same name",TRUE,TRUE,0.001,0.0034,FALSE
+ITL 2021 to ITL 2025,3,139,one to one,unchanged,TLL23,Flintshire and Wrexham,TLL34,Flintshire and Wrexham,1,1,0.99986,0.99985,0,"new code, same name",TRUE,TRUE,0.0027,0.0034,FALSE
+ITL 2021 to ITL 2025,3,140,one to one,unchanged,TLM50,Aberdeen City and Aberdeenshire,TLM50,Aberdeen City and Aberdeenshire,1,1,0.99998,0.99999,0,same code and name,TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,142,one to one,unchanged,TLM71,Angus and Dundee City,TLM03,Angus and Dundee City,1,1,0.99996,0.99998,0,"new code, same name",TRUE,TRUE,4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,143,one to one,unchanged,TLM72,Clackmannanshire and Fife,TLM01,Clackmannanshire and Fife,1,1,0.99994,0.99994,0,"new code, same name",TRUE,TRUE,0.0018,0.0034,FALSE
+ITL 2021 to ITL 2025,3,144,one to one,unchanged,TLM73,East Lothian and Midlothian,TLM11,East Lothian and Midlothian,1,1,0.99996,0.99997,0,"new code, same name",TRUE,TRUE,0.0033,0.0034,FALSE
+ITL 2021 to ITL 2025,3,145,one to one,unchanged,TLM75,City of Edinburgh,TLM13,City of Edinburgh,1,1,0.99991,0.9999,0,"new code, same name",TRUE,TRUE,-0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,146,one to one,unchanged,TLM76,Falkirk,TLM12,Falkirk,1,1,0.9999,0.99986,0,"new code, same name",TRUE,TRUE,0.0022,0.0034,FALSE
+ITL 2021 to ITL 2025,3,147,one to one,unchanged,TLM77,"Perth and Kinross, and Stirling",TLM02,"Perth and Kinross, and Stirling",1,1,0.99998,0.99997,0,"new code, same name",TRUE,TRUE,0.001,0.0034,FALSE
+ITL 2021 to ITL 2025,3,148,one to one,unchanged,TLM78,West Lothian,TLM14,West Lothian,1,1,0.99987,0.99989,0,"new code, same name",TRUE,TRUE,0.0025,0.0034,FALSE
+ITL 2021 to ITL 2025,3,150,one to one,unchanged,TLM83,"Inverclyde, East Renfrewshire, and Renfrewshire",TLM33,"Inverclyde, East Renfrewshire, and Renfrewshire",1,1,0.99992,0.9999,0,"new code, same name",TRUE,TRUE,6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,151,one to one,unchanged,TLM91,Scottish Borders,TLM91,Scottish Borders,1,1,0.99997,0.99997,0,same code and name,TRUE,TRUE,0.0033,0.0034,FALSE
+ITL 2021 to ITL 2025,3,152,one to one,unchanged,TLM92,Dumfries and Galloway,TLM92,Dumfries and Galloway,1,1,0.99998,0.99999,0,same code and name,TRUE,TRUE,0.0027,0.0034,FALSE
+ITL 2021 to ITL 2025,3,153,one to one,unchanged,TLM93,East Ayrshire and North Ayrshire mainland,TLM93,North Ayrshire and East Ayrshire,1,1,0.99989,0.99989,0,"same code, new name",TRUE,FALSE,0.003,0.0034,FALSE
+ITL 2021 to ITL 2025,3,154,one to one,unchanged,TLM94,South Ayrshire,TLM94,South Ayrshire,1,1,0.99991,0.9999,0,same code and name,TRUE,TRUE,0.0035,0.0034,FALSE
+ITL 2021 to ITL 2025,3,155,one to one,unchanged,TLM95,South Lanarkshire,TLM95,South Lanarkshire,1,1,0.99993,0.99994,0,same code and name,TRUE,TRUE,0.0026,0.0034,FALSE
+ITL 2021 to ITL 2025,3,156,one to one,unchanged,TLN06,Belfast,TLN06,Belfast,1,1,0.99051,0.99024,0,same code and name,TRUE,TRUE,-1e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,157,one to one,unchanged,TLN07,"Armagh City, Banbridge and Craigavon",TLN07,"Armagh City, Banbridge and Craigavon",1,1,0.99687,0.99766,0,same code and name,TRUE,TRUE,-4e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,158,one to one,unchanged,TLN08,"Newry, Mourne and Down",TLN08,"Newry, Mourne and Down",1,1,0.99861,0.99748,0,same code and name,TRUE,TRUE,-0.0019,0.0034,FALSE
+ITL 2021 to ITL 2025,3,159,one to one,unchanged,TLN09,Ards and North Down,TLN09,Ards and North Down,1,1,0.9991,0.99542,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,160,one to one,unchanged,TLN0A,Derry City and Strabane,TLN0A,Derry City and Strabane,1,1,0.99719,0.99958,0,same code and name,TRUE,TRUE,-6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,161,one to one,unchanged,TLN0B,Mid Ulster,TLN0B,Mid Ulster,1,1,0.99719,0.99735,0,same code and name,TRUE,TRUE,-0.0012,0.0034,FALSE
+ITL 2021 to ITL 2025,3,162,one to one,unchanged,TLN0C,Causeway Coast and Glens,TLN0C,Causeway Coast and Glens,1,1,0.99832,0.99858,0,same code and name,TRUE,TRUE,-6e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,163,one to one,unchanged,TLN0D,Antrim and Newtownabbey,TLN0D,Antrim and Newtownabbey,1,1,0.99589,0.9957,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,164,one to one,unchanged,TLN0E,Lisburn and Castlereagh,TLN0E,Lisburn and Castlereagh,1,1,0.99349,0.99374,0,same code and name,TRUE,TRUE,2e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,165,one to one,unchanged,TLN0F,Mid and East Antrim,TLN0F,Mid and East Antrim,1,1,0.99828,0.99598,0,same code and name,TRUE,TRUE,0,0.0034,FALSE
+ITL 2021 to ITL 2025,3,166,one to one,unchanged,TLN0G,Fermanagh and Omagh,TLN0G,Fermanagh and Omagh,1,1,0.99877,0.99927,0,same code and name,TRUE,TRUE,-7e-4,0.0034,FALSE
+ITL 2021 to ITL 2025,3,167,one to one,unchanged,TLK24,"Bournemouth, Christchurch and Poole",TLK63,"Bournemouth, Christchurch and Poole",1,1,0.99974,0.99958,0,"new code, same name",TRUE,TRUE,-0.0025,0.0034,FALSE
+ITL 2021 to ITL 2025,3,168,one to one,unchanged,TLK25,Dorset,TLK64,Dorset,1,1,0.9999,0.99991,0,"new code, same name",TRUE,TRUE,6e-4,0.0034,FALSE
+NUTS 2013 to NUTS 2016,1,1,one to one,unchanged,UKC,North East,UKC,North East,1,1,0.99997,0.99997,0,same code and name,,,0.0047,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,2,one to one,unchanged,UKD,North West,UKD,North West,1,1,0.99999,0.99999,0,same code and name,,,0.0019,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,3,one to one,unchanged,UKE,Yorkshire and The Humber,UKE,Yorkshire and The Humber,1,1,1,1,0,same code and name,,,9e-4,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,4,one to one,unchanged,UKF,East Midlands,UKF,East Midlands,1,1,1,1,0,same code and name,,,0.0011,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,5,one to one,unchanged,UKG,West Midlands,UKG,West Midlands,1,1,1,1,0,same code and name,,,0.0024,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,6,one to one,unchanged,UKH,East of England,UKH,East of England,1,1,1,1,0,same code and name,,,0.0039,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,7,one to one,unchanged,UKI,London,UKI,London,1,1,0.99999,0.99998,0,same code and name,,,0.0033,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,8,one to one,unchanged,UKJ,South East,UKJ,South East,1,1,1,1,0,same code and name,,,0.0053,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,9,one to one,unchanged,UKK,South West,UKK,South West,1,1,1,1,0,same code and name,,,0.0027,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,10,one to one,unchanged,UKL,Wales,UKL,Wales,1,1,1,1,0,same code and name,,,0.0062,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,11,one to one,unchanged,UKM,Scotland,UKM,Scotland,1,1,1,1,0,same code and name,,,0.0035,0.0061,FALSE
+NUTS 2013 to NUTS 2016,1,12,one to one,unchanged,UKN,Northern Ireland,UKN,Northern Ireland,1,1,1,1,0,same code and name,,,0.0045,0.0061,FALSE
+NUTS 2013 to NUTS 2016,2,36,tangled,group only,UKM2; UKM3,Eastern Scotland; South Western Scotland,UKM7; UKM8; UKM9,Eastern Scotland; West Central Scotland; Southern Scotland,2,3,0.99999,0.99999,0,,,,-0.0166,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,1,one to one,unchanged,UKC1,Tees Valley and Durham,UKC1,Tees Valley and Durham,1,1,0.99999,0.99999,0,same code and name,,,0.0054,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,2,one to one,unchanged,UKC2,Northumberland and Tyne and Wear,UKC2,Northumberland and Tyne and Wear,1,1,0.99996,0.99995,0,same code and name,,,0.0043,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,3,one to one,unchanged,UKD1,Cumbria,UKD1,Cumbria,1,1,0.99998,0.99998,0,same code and name,,,-0.0026,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,4,one to one,unchanged,UKD3,Greater Manchester,UKD3,Greater Manchester,1,1,1,1,0,same code and name,,,0.0034,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,5,one to one,unchanged,UKD4,Lancashire,UKD4,Lancashire,1,1,1,1,0,same code and name,,,-9e-4,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,6,one to one,unchanged,UKD6,Cheshire,UKD6,Cheshire,1,1,1,1,0,same code and name,,,0.0035,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,7,one to one,unchanged,UKD7,Merseyside,UKD7,Merseyside,1,1,0.99999,0.99999,0,same code and name,,,-1e-4,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,8,one to one,unchanged,UKE1,East Yorkshire and Northern Lincolnshire,UKE1,East Yorkshire and Northern Lincolnshire,1,1,0.99999,1,0,same code and name,,,-0.004,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,9,one to one,unchanged,UKE2,North Yorkshire,UKE2,North Yorkshire,1,1,0.99999,0.99999,0,same code and name,,,0.0022,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,10,one to one,unchanged,UKE3,South Yorkshire,UKE3,South Yorkshire,1,1,0.99991,0.99993,0,same code and name,,,0.0027,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,11,one to one,unchanged,UKE4,West Yorkshire,UKE4,West Yorkshire,1,1,0.99995,0.99993,0,same code and name,,,0.0029,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,12,one to one,unchanged,UKF1,Derbyshire and Nottinghamshire,UKF1,Derbyshire and Nottinghamshire,1,1,0.99999,0.99999,0,same code and name,,,4e-4,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,13,one to one,unchanged,UKF2,"Leicestershire, Rutland and Northamptonshire",UKF2,"Leicestershire, Rutland and Northamptonshire",1,1,0.99999,0.99999,0,same code and name,,,0.0021,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,14,one to one,unchanged,UKF3,Lincolnshire,UKF3,Lincolnshire,1,1,1,1,0,same code and name,,,0.0012,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,15,one to one,unchanged,UKG1,"Herefordshire, Worcestershire and Warwickshire",UKG1,"Herefordshire, Worcestershire and Warwickshire",1,1,0.99999,0.99999,0,same code and name,,,0.001,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,16,one to one,unchanged,UKG2,Shropshire and Staffordshire,UKG2,Shropshire and Staffordshire,1,1,0.99999,1,0,same code and name,,,0.0015,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,17,one to one,unchanged,UKG3,West Midlands,UKG3,West Midlands,1,1,0.99998,0.99997,0,same code and name,,,0.0045,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,18,one to one,unchanged,UKH1,East Anglia,UKH1,East Anglia,1,1,1,1,0,same code and name,,,0.0068,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,19,one to one,unchanged,UKH2,Bedfordshire and Hertfordshire,UKH2,Bedfordshire and Hertfordshire,1,1,0.99998,0.99999,0,same code and name,,,0.0042,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,20,one to one,unchanged,UKH3,Essex,UKH3,Essex,1,1,0.99999,0.99999,0,same code and name,,,0.0046,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,21,one to one,unchanged,UKI3,Inner London - West,UKI3,Inner London - West,1,1,0.99998,1,0,same code and name,,,0.0042,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,22,one to one,unchanged,UKI4,Inner London - East,UKI4,Inner London - East,1,1,1,0.99999,0,same code and name,,,0.0143,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,23,one to one,unchanged,UKI5,Outer London - East and North East,UKI5,Outer London - East and North East,1,1,1,1,0,same code and name,,,-0.0038,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,24,one to one,unchanged,UKI6,Outer London - South,UKI6,Outer London - South,1,1,1,1,0,same code and name,,,-0.0045,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,25,one to one,unchanged,UKI7,Outer London - West and North West,UKI7,Outer London - West and North West,1,1,0.99996,0.99993,0,same code and name,,,-0.0086,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,26,one to one,unchanged,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",1,1,0.99999,0.99999,0,same code and name,,,0.0067,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,27,one to one,unchanged,UKJ2,"Surrey, East and West Sussex",UKJ2,"Surrey, East and West Sussex",1,1,1,1,0,same code and name,,,0.0044,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,28,one to one,unchanged,UKJ3,Hampshire and Isle of Wight,UKJ3,Hampshire and Isle of Wight,1,1,1,1,0,same code and name,,,0.005,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,29,one to one,unchanged,UKJ4,Kent,UKJ4,Kent,1,1,1,1,0,same code and name,,,0.0033,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,30,one to one,unchanged,UKK1,"Gloucestershire, Wiltshire and Bristol/Bath area",UKK1,"Gloucestershire, Wiltshire and Bath/Bristol area",1,1,1,0.99999,0,"same code, new name",,,0.0035,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,31,one to one,unchanged,UKK2,Dorset and Somerset,UKK2,Dorset and Somerset,1,1,1,1,0,same code and name,,,-0.0019,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,32,one to one,unchanged,UKK3,Cornwall and Isles of Scilly,UKK3,Cornwall and Isles of Scilly,1,1,0.99999,0.99999,0,same code and name,,,0.0062,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,33,one to one,unchanged,UKK4,Devon,UKK4,Devon,1,1,1,1,0,same code and name,,,0.0035,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,34,one to one,unchanged,UKL1,West Wales and The Valleys,UKL1,West Wales and The Valleys,1,1,0.99998,0.99998,0,same code and name,,,0.0024,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,35,one to one,unchanged,UKL2,East Wales,UKL2,East Wales,1,1,0.99997,0.99996,0,same code and name,,,0.0132,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,37,one to one,unchanged,UKM5,North Eastern Scotland,UKM5,North Eastern Scotland,1,1,0.99999,0.99999,0,same code and name,,,0.0771,0.077,TRUE
+NUTS 2013 to NUTS 2016,2,38,one to one,unchanged,UKM6,Highlands and Islands,UKM6,Highlands and Islands,1,1,1,1,0,same code and name,,,0.077,0.077,FALSE
+NUTS 2013 to NUTS 2016,2,39,one to one,unchanged,UKN0,Northern Ireland,UKN0,Northern Ireland,1,1,1,1,0,same code and name,,,0.0045,0.077,FALSE
+NUTS 2016 to ITL 2021,1,1,one to one,unchanged,UKC,North East,TLC,North East,1,1,1,1,0,"new code, same name",,,-0.0031,0.006,FALSE
+NUTS 2016 to ITL 2021,1,2,one to one,unchanged,UKD,North West,TLD,North West,1,1,1,1,0,"new code, same name",,,-7e-4,0.006,FALSE
+NUTS 2016 to ITL 2021,1,3,one to one,unchanged,UKE,Yorkshire and The Humber,TLE,Yorkshire and The Humber,1,1,1,1,0,"new code, same name",,,5e-4,0.006,FALSE
+NUTS 2016 to ITL 2021,1,4,one to one,unchanged,UKF,East Midlands,TLF,East Midlands,1,1,1,1,0,"new code, same name",,,5e-4,0.006,FALSE
+NUTS 2016 to ITL 2021,1,5,one to one,unchanged,UKG,West Midlands,TLG,West Midlands,1,1,1,1,0,"new code, same name",,,3e-4,0.006,FALSE
+NUTS 2016 to ITL 2021,1,6,one to one,unchanged,UKH,East of England,TLH,East of England,1,1,1,1,0,"new code, same name",,,4e-4,0.006,FALSE
+NUTS 2016 to ITL 2021,1,7,one to one,unchanged,UKI,London,TLI,London,1,1,1,1,0,"new code, same name",,,-0.0023,0.006,FALSE
+NUTS 2016 to ITL 2021,1,8,one to one,unchanged,UKJ,South East,TLJ,South East,1,1,1,1,0,"new code, same name",,,-3e-4,0.006,FALSE
+NUTS 2016 to ITL 2021,1,9,one to one,unchanged,UKK,South West,TLK,South West,1,1,1,1,0,"new code, same name",,,-0,0.006,FALSE
+NUTS 2016 to ITL 2021,1,10,one to one,unchanged,UKL,Wales,TLL,Wales,1,1,1,1,0,"new code, same name",,,-0.0019,0.006,FALSE
+NUTS 2016 to ITL 2021,1,11,one to one,unchanged,UKM,Scotland,TLM,Scotland,1,1,1,1,0,"new code, same name",,,-0,0.006,FALSE
+NUTS 2016 to ITL 2021,1,12,one to one,unchanged,UKN,Northern Ireland,TLN,Northern Ireland,1,1,1,1,0,"new code, same name",,,-0.0063,0.006,FALSE
+NUTS 2016 to ITL 2021,2,1,one to one,unchanged,UKC1,Tees Valley and Durham,TLC1,Tees Valley and Durham,1,1,1,1,0,"new code, same name",,,-0.0029,0.133,FALSE
+NUTS 2016 to ITL 2021,2,2,one to one,unchanged,UKC2,Northumberland and Tyne and Wear,TLC2,Northumberland and Tyne and Wear,1,1,1,1,0,"new code, same name",,,-0.0021,0.133,FALSE
+NUTS 2016 to ITL 2021,2,3,one to one,unchanged,UKD1,Cumbria,TLD1,Cumbria,1,1,1,1,0,"new code, same name",,,-0.0017,0.133,FALSE
+NUTS 2016 to ITL 2021,2,4,one to one,unchanged,UKD3,Greater Manchester,TLD3,Greater Manchester,1,1,1,1,0,"new code, same name",,,5e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,5,one to one,unchanged,UKD4,Lancashire,TLD4,Lancashire,1,1,1,1,0,"new code, same name",,,-0.0012,0.133,FALSE
+NUTS 2016 to ITL 2021,2,6,one to one,unchanged,UKD6,Cheshire,TLD6,Cheshire,1,1,1,1,0,"new code, same name",,,-0.0033,0.133,FALSE
+NUTS 2016 to ITL 2021,2,7,one to one,unchanged,UKD7,Merseyside,TLD7,Merseyside,1,1,1,1,0,"new code, same name",,,6e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,8,one to one,unchanged,UKE1,East Yorkshire and Northern Lincolnshire,TLE1,East Yorkshire and Northern Lincolnshire,1,1,1,1,0,"new code, same name",,,-0.0034,0.133,FALSE
+NUTS 2016 to ITL 2021,2,9,one to one,unchanged,UKE2,North Yorkshire,TLE2,North Yorkshire,1,1,1,1,0,"new code, same name",,,0.0056,0.133,FALSE
+NUTS 2016 to ITL 2021,2,10,one to one,unchanged,UKE3,South Yorkshire,TLE3,South Yorkshire,1,1,1,1,0,"new code, same name",,,0.0029,0.133,FALSE
+NUTS 2016 to ITL 2021,2,11,one to one,unchanged,UKE4,West Yorkshire,TLE4,West Yorkshire,1,1,1,1,0,"new code, same name",,,-0.0012,0.133,FALSE
+NUTS 2016 to ITL 2021,2,12,one to one,unchanged,UKF1,Derbyshire and Nottinghamshire,TLF1,Derbyshire and Nottinghamshire,1,1,1,1,0,"new code, same name",,,8e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,13,one to one,unchanged,UKF2,"Leicestershire, Rutland and Northamptonshire",TLF2,"Leicestershire, Rutland and Northamptonshire",1,1,1,1,0,"new code, same name",,,6e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,14,one to one,unchanged,UKF3,Lincolnshire,TLF3,Lincolnshire,1,1,1,1,0,"new code, same name",,,-6e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,15,one to one,unchanged,UKG1,"Herefordshire, Worcestershire and Warwickshire",TLG1,"Herefordshire, Worcestershire and Warwickshire",1,1,1,1,0,"new code, same name",,,-8e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,16,one to one,unchanged,UKG2,Shropshire and Staffordshire,TLG2,Shropshire and Staffordshire,1,1,1,1,0,"new code, same name",,,-0.0017,0.133,FALSE
+NUTS 2016 to ITL 2021,2,17,one to one,unchanged,UKG3,West Midlands,TLG3,West Midlands,1,1,1,1,0,"new code, same name",,,0.0023,0.133,FALSE
+NUTS 2016 to ITL 2021,2,18,one to one,unchanged,UKH1,East Anglia,TLH1,East Anglia,1,1,1,1,0,"new code, same name",,,0.004,0.133,FALSE
+NUTS 2016 to ITL 2021,2,19,one to one,unchanged,UKH2,Bedfordshire and Hertfordshire,TLH2,Bedfordshire and Hertfordshire,1,1,1,1,0,"new code, same name",,,-5e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,20,one to one,unchanged,UKH3,Essex,TLH3,Essex,1,1,1,1,0,"new code, same name",,,-0.0012,0.133,FALSE
+NUTS 2016 to ITL 2021,2,21,one to one,unchanged,UKI3,Inner London - West,TLI3,Inner London - West,1,1,1,1,0,"new code, same name",,,-0.0029,0.133,FALSE
+NUTS 2016 to ITL 2021,2,22,one to one,unchanged,UKI4,Inner London - East,TLI4,Inner London - East,1,1,1,1,0,"new code, same name",,,-0.004,0.133,FALSE
+NUTS 2016 to ITL 2021,2,23,one to one,unchanged,UKI5,Outer London - East and North East,TLI5,Outer London - East and North East,1,1,1,1,0,"new code, same name",,,-8e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,24,one to one,unchanged,UKI6,Outer London - South,TLI6,Outer London - South,1,1,1,1,0,"new code, same name",,,-0.004,0.133,FALSE
+NUTS 2016 to ITL 2021,2,25,one to one,unchanged,UKI7,Outer London - West and North West,TLI7,Outer London - West and North West,1,1,1,1,0,"new code, same name",,,-0.0022,0.133,FALSE
+NUTS 2016 to ITL 2021,2,26,one to one,unchanged,UKJ1,"Berkshire, Buckinghamshire and Oxfordshire",TLJ1,"Berkshire, Buckinghamshire and Oxfordshire",1,1,1,1,0,"new code, same name",,,0.0014,0.133,FALSE
+NUTS 2016 to ITL 2021,2,27,one to one,unchanged,UKJ2,"Surrey, East and West Sussex",TLJ2,"Surrey, East and West Sussex",1,1,1,1,0,"new code, same name",,,-0.003,0.133,FALSE
+NUTS 2016 to ITL 2021,2,28,one to one,unchanged,UKJ3,Hampshire and Isle of Wight,TLJ3,Hampshire and Isle of Wight,1,1,1,1,0,"new code, same name",,,0.0024,0.133,FALSE
+NUTS 2016 to ITL 2021,2,29,one to one,unchanged,UKJ4,Kent,TLJ4,Kent,1,1,1,1,0,"new code, same name",,,5e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,30,one to one,unchanged,UKK1,"Gloucestershire, Wiltshire and Bath/Bristol area",TLK1,"Gloucestershire, Wiltshire and Bath/Bristol area",1,1,1,1,0,"new code, same name",,,0.0015,0.133,FALSE
+NUTS 2016 to ITL 2021,2,31,one to one,unchanged,UKK2,Dorset and Somerset,TLK2,Dorset and Somerset,1,1,1,1,0,"new code, same name",,,-0.0055,0.133,FALSE
+NUTS 2016 to ITL 2021,2,32,one to one,unchanged,UKK3,Cornwall and Isles of Scilly,TLK3,Cornwall and Isles of Scilly,1,1,1,1,0,"new code, same name",,,0.002,0.133,FALSE
+NUTS 2016 to ITL 2021,2,33,one to one,unchanged,UKK4,Devon,TLK4,Devon,1,1,1,1,0,"new code, same name",,,5e-4,0.133,FALSE
+NUTS 2016 to ITL 2021,2,34,one to one,unchanged,UKL1,West Wales and The Valleys,TLL1,West Wales and The Valleys,1,1,1,1,0,"new code, same name",,,-0.0023,0.133,FALSE
+NUTS 2016 to ITL 2021,2,35,one to one,unchanged,UKL2,East Wales,TLL2,East Wales,1,1,1,1,0,"new code, same name",,,-0.0011,0.133,FALSE
+NUTS 2016 to ITL 2021,2,36,one to one,unchanged,UKM5,North Eastern Scotland,TLM5,North Eastern Scotland,1,1,1,1,0,"new code, same name",,,-0.0567,0.133,FALSE
+NUTS 2016 to ITL 2021,2,37,one to one,unchanged,UKM6,Highlands and Islands,TLM6,Highlands and Islands,1,1,1,1,0,"new code, same name",,,-0.0616,0.133,FALSE
+NUTS 2016 to ITL 2021,2,38,one to one,unchanged,UKM7,Eastern Scotland,TLM7,Eastern Scotland,1,1,1,1,0,"new code, same name",,,-0.0471,0.133,FALSE
+NUTS 2016 to ITL 2021,2,39,one to one,unchanged,UKM8,West Central Scotland,TLM8,West Central Scotland,1,1,1,1,0,"new code, same name",,,0.0395,0.133,FALSE
+NUTS 2016 to ITL 2021,2,40,one to one,unchanged,UKM9,Southern Scotland,TLM9,Southern Scotland,1,1,1,1,0,"new code, same name",,,0.1806,0.133,TRUE
+NUTS 2016 to ITL 2021,2,41,one to one,unchanged,UKN0,Northern Ireland,TLN0,Northern Ireland,1,1,1,1,0,"new code, same name",,,-0.0063,0.133,FALSE
+NUTS 2016 to ITL 2021,3,127,tangled,group only,UKK21; UKK22,Bournemouth and Poole; Dorset CC,TLK24; TLK25,"Bournemouth, Christchurch and Poole; Dorset",2,2,0.99999,1,0,,,,-0.0258,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,1,one to one,unchanged,UKC11,Hartlepool and Stockton-on-Tees,TLC11,Hartlepool and Stockton-on-Tees,1,1,1,1,0,"new code, same name",,,-0.0363,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,2,one to one,unchanged,UKC12,South Teesside,TLC12,South Teesside,1,1,1,1,0,"new code, same name",,,0.0211,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,3,one to one,unchanged,UKC13,Darlington,TLC13,Darlington,1,1,1,1,0,"new code, same name",,,0.0255,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,4,one to one,unchanged,UKC14,Durham CC,TLC14,Durham,1,1,1,1,0,new code and name,,,0.0015,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,5,one to one,unchanged,UKC21,Northumberland,TLC21,Northumberland,1,1,1,1,0,"new code, same name",,,-0.0158,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,6,one to one,unchanged,UKC22,Tyneside,TLC22,Tyneside,1,1,1,1,0,"new code, same name",,,-0.0035,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,7,one to one,unchanged,UKC23,Sunderland,TLC23,Sunderland,1,1,1,1,0,"new code, same name",,,0.0156,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,8,one to one,unchanged,UKD11,West Cumbria,TLD11,West Cumbria,1,1,1,1,0,"new code, same name",,,-0.0095,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,9,one to one,unchanged,UKD12,East Cumbria,TLD12,East Cumbria,1,1,1,1,0,"new code, same name",,,0.0088,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,10,one to one,unchanged,UKD33,Manchester,TLD33,Manchester,1,1,1,1,0,"new code, same name",,,-0.0134,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,11,one to one,unchanged,UKD34,Greater Manchester South West,TLD34,Greater Manchester South West,1,1,1,1,0,"new code, same name",,,0.0229,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,12,one to one,unchanged,UKD35,Greater Manchester South East,TLD35,Greater Manchester South East,1,1,1,1,0,"new code, same name",,,0.0306,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,13,one to one,unchanged,UKD36,Greater Manchester North West,TLD36,Greater Manchester North West,1,1,1,1,0,"new code, same name",,,-0.0582,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,14,one to one,unchanged,UKD37,Greater Manchester North East,TLD37,Greater Manchester North East,1,1,1,1,0,"new code, same name",,,0.028,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,15,one to one,unchanged,UKD41,Blackburn with Darwen,TLD41,Blackburn with Darwen,1,1,1,1,0,"new code, same name",,,0.0417,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,16,one to one,unchanged,UKD42,Blackpool,TLD42,Blackpool,1,1,1,1,0,"new code, same name",,,-0.0851,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,17,one to one,unchanged,UKD44,Lancaster and Wyre,TLD44,Lancaster and Wyre,1,1,1,1,0,"new code, same name",,,-0.0753,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,18,one to one,unchanged,UKD45,Mid Lancashire,TLD45,Mid Lancashire,1,1,1,1,0,"new code, same name",,,0.1693,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,19,one to one,unchanged,UKD46,East Lancashire,TLD46,East Lancashire,1,1,1,1,0,"new code, same name",,,-0.1722,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,20,one to one,unchanged,UKD47,Chorley and West Lancashire,TLD47,Chorley and West Lancashire,1,1,1,1,0,"new code, same name",,,-0.0448,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,21,one to one,unchanged,UKD61,Warrington,TLD61,Warrington,1,1,1,1,0,"new code, same name",,,0.0101,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,22,one to one,unchanged,UKD62,Cheshire East,TLD62,Cheshire East,1,1,1,1,0,"new code, same name",,,-0.0165,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,23,one to one,unchanged,UKD63,Cheshire West and Chester,TLD63,Cheshire West and Chester,1,1,1,1,0,"new code, same name",,,0.0137,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,24,one to one,unchanged,UKD71,East Merseyside,TLD71,East Merseyside,1,1,1,1,0,"new code, same name",,,0.0199,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,25,one to one,unchanged,UKD72,Liverpool,TLD72,Liverpool,1,1,1,1,0,"new code, same name",,,-0.0222,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,26,one to one,unchanged,UKD73,Sefton,TLD73,Sefton,1,1,1,1,0,"new code, same name",,,0.0157,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,27,one to one,unchanged,UKD74,Wirral,TLD74,Wirral,1,1,1,1,0,"new code, same name",,,0.0079,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,28,one to one,unchanged,UKE11,"Kingston upon Hull, City of",TLE11,"Kingston upon Hull, City of",1,1,1,1,0,"new code, same name",,,-0.0586,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,29,one to one,unchanged,UKE12,East Riding of Yorkshire,TLE12,East Riding of Yorkshire,1,1,1,1,0,"new code, same name",,,0.0337,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,30,one to one,unchanged,UKE13,North and North East Lincolnshire,TLE13,North and North East Lincolnshire,1,1,1,1,0,"new code, same name",,,0.0207,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,31,one to one,unchanged,UKE21,York,TLE21,York,1,1,1,1,0,"new code, same name",,,-0.0191,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,32,one to one,unchanged,UKE22,North Yorkshire CC,TLE22,North Yorkshire CC,1,1,1,1,0,"new code, same name",,,0.0178,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,33,one to one,unchanged,UKE31,"Barnsley, Doncaster and Rotherham",TLE31,"Barnsley, Doncaster and Rotherham",1,1,1,1,0,"new code, same name",,,-0.0021,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,34,one to one,unchanged,UKE32,Sheffield,TLE32,Sheffield,1,1,1,1,0,"new code, same name",,,0.0075,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,35,one to one,unchanged,UKE41,Bradford,TLE41,Bradford,1,1,1,1,0,"new code, same name",,,0.0296,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,36,one to one,unchanged,UKE42,Leeds,TLE42,Leeds,1,1,1,1,0,"new code, same name",,,-0.0171,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,37,one to one,unchanged,UKE44,Calderdale and Kirklees,TLE44,Calderdale and Kirklees,1,1,1,1,0,"new code, same name",,,-0.0045,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,38,one to one,unchanged,UKE45,Wakefield,TLE45,Wakefield,1,1,1,1,0,"new code, same name",,,0.0146,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,39,one to one,unchanged,UKF11,Derby,TLF11,Derby,1,1,1,1,0,"new code, same name",,,-0.0022,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,40,one to one,unchanged,UKF12,East Derbyshire,TLF12,East Derbyshire,1,1,1,1,0,"new code, same name",,,0.0178,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,41,one to one,unchanged,UKF13,South and West Derbyshire,TLF13,South and West Derbyshire,1,1,1,1,0,"new code, same name",,,-0.0035,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,42,one to one,unchanged,UKF14,Nottingham,TLF14,Nottingham,1,1,1,1,0,"new code, same name",,,0.0118,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,43,one to one,unchanged,UKF15,North Nottinghamshire,TLF15,North Nottinghamshire,1,1,1,1,0,"new code, same name",,,0.054,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,44,one to one,unchanged,UKF16,South Nottinghamshire,TLF16,South Nottinghamshire,1,1,1,1,0,"new code, same name",,,-0.0806,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,45,one to one,unchanged,UKF21,Leicester,TLF21,Leicester,1,1,1,1,0,"new code, same name",,,-0.0373,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,46,one to one,unchanged,UKF22,Leicestershire CC and Rutland,TLF22,Leicestershire CC and Rutland,1,1,1,1,0,"new code, same name",,,1e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,47,one to one,unchanged,UKF24,West Northamptonshire,TLF24,West Northamptonshire,1,1,1,1,0,"new code, same name",,,0.0147,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,48,one to one,unchanged,UKF25,North Northamptonshire,TLF25,North Northamptonshire,1,1,1,1,0,"new code, same name",,,0.0188,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,49,one to one,unchanged,UKF30,Lincolnshire,TLF30,Lincolnshire CC,1,1,1,1,0,new code and name,,,-6e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,50,one to one,unchanged,UKG11,"Herefordshire, County of",TLG11,"Herefordshire, County of",1,1,1,1,0,"new code, same name",,,-0.0468,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,51,one to one,unchanged,UKG12,Worcestershire,TLG12,Worcestershire CC,1,1,1,1,0,new code and name,,,0.0151,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,52,one to one,unchanged,UKG13,Warwickshire,TLG13,Warwickshire CC,1,1,1,1,0,new code and name,,,-0.0022,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,53,one to one,unchanged,UKG21,Telford and Wrekin,TLG21,Telford and Wrekin,1,1,1,1,0,"new code, same name",,,-0.0665,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,54,one to one,unchanged,UKG22,Shropshire CC,TLG22,Shropshire,1,1,1,1,0,new code and name,,,-0.003,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,55,one to one,unchanged,UKG23,Stoke-on-Trent,TLG23,Stoke-on-Trent,1,1,1,1,0,"new code, same name",,,0.033,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,56,one to one,unchanged,UKG24,Staffordshire CC,TLG24,Staffordshire CC,1,1,1,1,0,"new code, same name",,,-0.0018,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,57,one to one,unchanged,UKG31,Birmingham,TLG31,Birmingham,1,1,1,1,0,"new code, same name",,,-0.0417,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,58,one to one,unchanged,UKG32,Solihull,TLG32,Solihull,1,1,1,1,0,"new code, same name",,,0.0026,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,59,one to one,unchanged,UKG33,Coventry,TLG33,Coventry,1,1,1,1,0,"new code, same name",,,0.0176,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,60,one to one,unchanged,UKG36,Dudley,TLG36,Dudley,1,1,1,1,0,"new code, same name",,,0.0331,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,61,one to one,unchanged,UKG37,Sandwell,TLG37,Sandwell,1,1,1,1,0,"new code, same name",,,0.0874,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,62,one to one,unchanged,UKG38,Walsall,TLG38,Walsall,1,1,1,1,0,"new code, same name",,,0.03,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,63,one to one,unchanged,UKG39,Wolverhampton,TLG39,Wolverhampton,1,1,1,1,0,"new code, same name",,,0.0718,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,64,one to one,unchanged,UKH11,Peterborough,TLH11,Peterborough,1,1,1,1,0,"new code, same name",,,0.0069,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,65,one to one,unchanged,UKH12,Cambridgeshire CC,TLH12,Cambridgeshire CC,1,1,1,1,0,"new code, same name",,,0.0127,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,66,one to one,unchanged,UKH14,Suffolk,TLH14,Suffolk CC,1,1,1,1,0,new code and name,,,-0.0015,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,67,one to one,unchanged,UKH15,Norwich and East Norfolk,TLH15,Norwich and East Norfolk,1,1,1,1,0,"new code, same name",,,-0.0284,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,68,one to one,unchanged,UKH16,North and West Norfolk,TLH16,North and West Norfolk,1,1,1,1,0,"new code, same name",,,0.0315,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,69,one to one,unchanged,UKH17,Breckland and South Norfolk,TLH17,Breckland and South Norfolk,1,1,1,1,0,"new code, same name",,,0.0183,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,70,one to one,unchanged,UKH21,Luton,TLH21,Luton,1,1,1,1,0,"new code, same name",,,0.0302,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,71,one to one,unchanged,UKH23,Hertfordshire,TLH23,Hertfordshire CC,1,1,1,1,0,new code and name,,,-2e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,72,one to one,unchanged,UKH24,Bedford,TLH24,Bedford,1,1,1,1,0,"new code, same name",,,-0.0051,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,73,one to one,unchanged,UKH25,Central Bedfordshire,TLH25,Central Bedfordshire,1,1,1,1,0,"new code, same name",,,-0.0333,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,74,one to one,unchanged,UKH31,Southend-on-Sea,TLH31,Southend-on-Sea,1,1,1,1,0,"new code, same name",,,0.0057,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,75,one to one,unchanged,UKH32,Thurrock,TLH32,Thurrock,1,1,1,1,0,"new code, same name",,,0.0038,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,76,one to one,unchanged,UKH34,Essex Haven Gateway,TLH34,Essex Haven Gateway,1,1,1,1,0,"new code, same name",,,-0.0157,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,77,one to one,unchanged,UKH35,West Essex,TLH35,West Essex,1,1,1,1,0,"new code, same name",,,0.0316,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,78,one to one,unchanged,UKH36,Heart of Essex,TLH36,Heart of Essex,1,1,1,1,0,"new code, same name",,,-0.0121,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,79,one to one,unchanged,UKH37,Essex Thames Gateway,TLH37,Essex Thames Gateway,1,1,1,1,0,"new code, same name",,,-0.0107,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,80,one to one,unchanged,UKI31,Camden and City of London,TLI31,Camden and City of London,1,1,1,1,0,"new code, same name",,,-0.0068,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,81,one to one,unchanged,UKI32,Westminster,TLI32,Westminster,1,1,1,1,0,"new code, same name",,,-0.0043,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,82,one to one,unchanged,UKI33,Kensington & Chelsea and Hammersmith & Fulham,TLI33,Kensington & Chelsea and Hammersmith & Fulham,1,1,1,1,0,"new code, same name",,,5e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,83,one to one,unchanged,UKI34,Wandsworth,TLI34,Wandsworth,1,1,1,1,0,"new code, same name",,,0.0079,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,84,one to one,unchanged,UKI41,Hackney and Newham,TLI41,Hackney and Newham,1,1,1,1,0,"new code, same name",,,0.007,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,85,one to one,unchanged,UKI42,Tower Hamlets,TLI42,Tower Hamlets,1,1,1,1,0,"new code, same name",,,4e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,86,one to one,unchanged,UKI43,Haringey and Islington,TLI43,Haringey and Islington,1,1,1,1,0,"new code, same name",,,-0.008,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,87,one to one,unchanged,UKI44,Lewisham and Southwark,TLI44,Lewisham and Southwark,1,1,1,1,0,"new code, same name",,,-0.0223,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,88,one to one,unchanged,UKI45,Lambeth,TLI45,Lambeth,1,1,1,1,0,"new code, same name",,,0.0086,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,89,one to one,unchanged,UKI51,Bexley and Greenwich,TLI51,Bexley and Greenwich,1,1,1,1,0,"new code, same name",,,-0.0071,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,90,one to one,unchanged,UKI52,Barking & Dagenham and Havering,TLI52,Barking & Dagenham and Havering,1,1,1,1,0,"new code, same name",,,0.0054,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,91,one to one,unchanged,UKI53,Redbridge and Waltham Forest,TLI53,Redbridge and Waltham Forest,1,1,1,1,0,"new code, same name",,,-0.0054,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,92,one to one,unchanged,UKI54,Enfield,TLI54,Enfield,1,1,1,1,0,"new code, same name",,,9e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,93,one to one,unchanged,UKI61,Bromley,TLI61,Bromley,1,1,1,1,0,"new code, same name",,,-0.0119,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,94,one to one,unchanged,UKI62,Croydon,TLI62,Croydon,1,1,1,1,0,"new code, same name",,,7e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,95,one to one,unchanged,UKI63,"Merton, Kingston upon Thames and Sutton",TLI63,"Merton, Kingston upon Thames and Sutton",1,1,1,1,0,"new code, same name",,,-0.0051,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,96,one to one,unchanged,UKI71,Barnet,TLI71,Barnet,1,1,1,1,0,"new code, same name",,,0.0035,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,97,one to one,unchanged,UKI72,Brent,TLI72,Brent,1,1,1,1,0,"new code, same name",,,0.0093,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,98,one to one,unchanged,UKI73,Ealing,TLI73,Ealing,1,1,1,1,0,"new code, same name",,,0.0184,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,99,one to one,unchanged,UKI74,Harrow and Hillingdon,TLI74,Harrow and Hillingdon,1,1,1,1,0,"new code, same name",,,-0.0086,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,100,one to one,unchanged,UKI75,Hounslow and Richmond upon Thames,TLI75,Hounslow and Richmond upon Thames,1,1,1,1,0,"new code, same name",,,-0.0058,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,101,one to one,unchanged,UKJ11,Berkshire,TLJ11,Berkshire,1,1,1,1,0,"new code, same name",,,0.0119,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,102,one to one,unchanged,UKJ12,Milton Keynes,TLJ12,Milton Keynes,1,1,1,1,0,"new code, same name",,,-0.0071,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,103,one to one,unchanged,UKJ13,Buckinghamshire CC,TLJ13,Buckinghamshire,1,1,1,1,0,new code and name,,,-0.0054,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,104,one to one,unchanged,UKJ14,Oxfordshire,TLJ14,Oxfordshire CC,1,1,1,1,0,new code and name,,,-0.0151,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,105,one to one,unchanged,UKJ21,Brighton and Hove,TLJ21,Brighton and Hove,1,1,1,1,0,"new code, same name",,,-0.0217,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,106,one to one,unchanged,UKJ22,East Sussex CC,TLJ22,East Sussex CC,1,1,1,1,0,"new code, same name",,,-0.0057,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,107,one to one,unchanged,UKJ25,West Surrey,TLJ25,West Surrey,1,1,1,1,0,"new code, same name",,,0.0068,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,108,one to one,unchanged,UKJ26,East Surrey,TLJ26,East Surrey,1,1,1,1,0,"new code, same name",,,0.0063,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,109,one to one,unchanged,UKJ27,West Sussex (South West),TLJ27,West Sussex (South West),1,1,1,1,0,"new code, same name",,,-0.0031,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,110,one to one,unchanged,UKJ28,West Sussex (North East),TLJ28,West Sussex (North East),1,1,1,1,0,"new code, same name",,,-0.0153,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,111,one to one,unchanged,UKJ31,Portsmouth,TLJ31,Portsmouth,1,1,1,1,0,"new code, same name",,,-0.0055,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,112,one to one,unchanged,UKJ32,Southampton,TLJ32,Southampton,1,1,1,1,0,"new code, same name",,,-0.0492,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,113,one to one,unchanged,UKJ34,Isle of Wight,TLJ34,Isle of Wight,1,1,1,1,0,"new code, same name",,,0.0282,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,114,one to one,unchanged,UKJ35,South Hampshire,TLJ35,South Hampshire,1,1,1,1,0,"new code, same name",,,0.0268,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,115,one to one,unchanged,UKJ36,Central Hampshire,TLJ36,Central Hampshire,1,1,1,1,0,"new code, same name",,,0.0108,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,116,one to one,unchanged,UKJ37,North Hampshire,TLJ37,North Hampshire,1,1,1,1,0,"new code, same name",,,5e-4,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,117,one to one,unchanged,UKJ41,Medway,TLJ41,Medway,1,1,1,1,0,"new code, same name",,,0.0093,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,118,one to one,unchanged,UKJ43,Kent Thames Gateway,TLJ43,Kent Thames Gateway,1,1,1,1,0,"new code, same name",,,0.0115,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,119,one to one,unchanged,UKJ44,East Kent,TLJ44,East Kent,1,1,1,1,0,"new code, same name",,,-0.0127,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,120,one to one,unchanged,UKJ45,Mid Kent,TLJ45,Mid Kent,1,1,1,1,0,"new code, same name",,,0.0093,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,121,one to one,unchanged,UKJ46,West Kent,TLJ46,West Kent,1,1,1,1,0,"new code, same name",,,-0.0029,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,122,one to one,unchanged,UKK11,"Bristol, City of",TLK11,"Bristol, City of",1,1,1,1,0,"new code, same name",,,0.0176,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,123,one to one,unchanged,UKK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",1,1,1,1,0,"new code, same name",,,-0.0277,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,124,one to one,unchanged,UKK13,Gloucestershire,TLK13,Gloucestershire CC,1,1,1,1,0,new code and name,,,0.0654,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,125,one to one,unchanged,UKK14,Swindon,TLK14,Swindon,1,1,1,1,0,"new code, same name",,,0.0019,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,126,one to one,unchanged,UKK15,Wiltshire,TLK15,Wiltshire,1,1,1,1,0,"new code, same name",,,-0.0521,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,128,one to one,unchanged,UKK23,Somerset,TLK23,Somerset CC,1,1,1,1,0,new code and name,,,0.0248,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,129,one to one,unchanged,UKK30,Cornwall and Isles of Scilly,TLK30,Cornwall and Isles of Scilly,1,1,1,1,0,"new code, same name",,,0.002,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,130,one to one,unchanged,UKK41,Plymouth,TLK41,Plymouth,1,1,1,1,0,"new code, same name",,,0.0082,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,131,one to one,unchanged,UKK42,Torbay,TLK42,Torbay,1,1,1,1,0,"new code, same name",,,-0.0101,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,132,one to one,unchanged,UKK43,Devon CC,TLK43,Devon CC,1,1,1,1,0,"new code, same name",,,-0.0011,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,133,one to one,unchanged,UKL11,Isle of Anglesey,TLL11,Isle of Anglesey,1,1,1,1,0,"new code, same name",,,-0.0168,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,134,one to one,unchanged,UKL12,Gwynedd,TLL12,Gwynedd,1,1,1,1,0,"new code, same name",,,-0.0874,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,135,one to one,unchanged,UKL13,Conwy and Denbighshire,TLL13,Conwy and Denbighshire,1,1,1,1,0,"new code, same name",,,-0.0026,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,136,one to one,unchanged,UKL14,South West Wales,TLL14,South West Wales,1,1,1,1,0,"new code, same name",,,0.0081,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,137,one to one,unchanged,UKL15,Central Valleys,TLL15,Central Valleys,1,1,1,1,0,"new code, same name",,,0.0225,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,138,one to one,unchanged,UKL16,Gwent Valleys,TLL16,Gwent Valleys,1,1,1,1,0,"new code, same name",,,0.0131,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,139,one to one,unchanged,UKL17,Bridgend and Neath Port Talbot,TLL17,Bridgend and Neath Port Talbot,1,1,1,1,0,"new code, same name",,,-0.0197,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,140,one to one,unchanged,UKL18,Swansea,TLL18,Swansea,1,1,1,1,0,"new code, same name",,,0.0142,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,141,one to one,unchanged,UKL21,Monmouthshire and Newport,TLL21,Monmouthshire and Newport,1,1,1,1,0,"new code, same name",,,-0.0282,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,142,one to one,unchanged,UKL22,Cardiff and Vale of Glamorgan,TLL22,Cardiff and Vale of Glamorgan,1,1,1,1,0,"new code, same name",,,-0.0233,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,143,one to one,unchanged,UKL23,Flintshire and Wrexham,TLL23,Flintshire and Wrexham,1,1,1,1,0,"new code, same name",,,0.057,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,144,one to one,unchanged,UKL24,Powys,TLL24,Powys,1,1,1,1,0,"new code, same name",,,0.0225,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,145,one to one,unchanged,UKM50,Aberdeen City and Aberdeenshire,TLM50,Aberdeen City and Aberdeenshire,1,1,1,1,0,"new code, same name",,,-0.0567,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,146,one to one,unchanged,UKM61,Caithness & Sutherland and Ross & Cromarty,TLM61,"Caithness and Sutherland, and Ross and Cromarty",1,1,1,1,0,"new code, same name",,,-0.042,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,147,one to one,unchanged,UKM62,"Inverness & Nairn and Moray, Badenoch & Strathspey",TLM62,"Inverness and Nairn, Moray, and Badenoch and Strathspey",1,1,1,1,0,new code and name,,,-0.076,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,148,one to one,unchanged,UKM63,"Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute",TLM63,"Lochaber, Skye and Lochalsh, Arran and Cumbrae, and Argyll and Bute",1,1,1,1,0,"new code, same name",,,-0.0302,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,149,one to one,unchanged,UKM64,Na h-Eileanan Siar (Western Isles),TLM64,Na h-Eileanan Siar,1,1,1,1,0,new code and name,,,-0.0598,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,150,one to one,unchanged,UKM65,Orkney Islands,TLM65,Orkney Islands,1,1,1,1,0,"new code, same name",,,-0.0724,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,151,one to one,unchanged,UKM66,Shetland Islands,TLM66,Shetland Islands,1,1,1,1,0,"new code, same name",,,-0.1145,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,152,one to one,unchanged,UKM71,Angus and Dundee City,TLM71,Angus and Dundee City,1,1,1,1,0,"new code, same name",,,-0.0524,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,153,one to one,unchanged,UKM72,Clackmannanshire and Fife,TLM72,Clackmannanshire and Fife,1,1,1,1,0,"new code, same name",,,-0.0571,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,154,one to one,unchanged,UKM73,East Lothian and Midlothian,TLM73,East Lothian and Midlothian,1,1,1,1,0,"new code, same name",,,-0.0161,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,155,one to one,unchanged,UKM75,"Edinburgh, City of",TLM75,City of Edinburgh,1,1,1,1,0,new code and name,,,-0.0451,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,156,one to one,unchanged,UKM76,Falkirk,TLM76,Falkirk,1,1,1,1,0,"new code, same name",,,-0.0181,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,157,one to one,unchanged,UKM77,Perth & Kinross and Stirling,TLM77,"Perth and Kinross, and Stirling",1,1,1,1,0,"new code, same name",,,-0.0748,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,158,one to one,unchanged,UKM78,West Lothian,TLM78,West Lothian,1,1,1,1,0,"new code, same name",,,-0.0455,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,159,one to one,unchanged,UKM81,"East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond",TLM81,"East Dunbartonshire, West Dunbartonshire, and Helensburgh and Lomond",1,1,1,1,0,"new code, same name",,,0.0408,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,160,one to one,unchanged,UKM82,Glasgow City,TLM82,Glasgow City,1,1,1,1,0,"new code, same name",,,0.0388,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,161,one to one,unchanged,UKM83,"Inverclyde, East Renfrewshire and Renfrewshire",TLM83,"Inverclyde, East Renfrewshire, and Renfrewshire",1,1,1,1,0,"new code, same name",,,0.0623,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,162,one to one,unchanged,UKM84,North Lanarkshire,TLM84,North Lanarkshire,1,1,1,1,0,"new code, same name",,,0.017,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,163,one to one,unchanged,UKM91,Scottish Borders,TLM91,Scottish Borders,1,1,1,1,0,"new code, same name",,,0.1549,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,164,one to one,unchanged,UKM92,Dumfries & Galloway,TLM92,Dumfries and Galloway,1,1,1,1,0,"new code, same name",,,0.1939,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,165,one to one,unchanged,UKM93,East Ayrshire and North Ayrshire mainland,TLM93,East Ayrshire and North Ayrshire mainland,1,1,1,1,0,"new code, same name",,,0.116,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,166,one to one,unchanged,UKM94,South Ayrshire,TLM94,South Ayrshire,1,1,1,1,0,"new code, same name",,,0.2608,0.1948,TRUE
+NUTS 2016 to ITL 2021,3,167,one to one,unchanged,UKM95,South Lanarkshire,TLM95,South Lanarkshire,1,1,1,1,0,"new code, same name",,,0.1975,0.1948,TRUE
+NUTS 2016 to ITL 2021,3,168,one to one,unchanged,UKN06,Belfast,TLN06,Belfast,1,1,1,1,0,"new code, same name",,,-0.0266,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,169,one to one,unchanged,UKN07,"Armagh City, Banbridge and Craigavon",TLN07,"Armagh City, Banbridge and Craigavon",1,1,1,1,0,"new code, same name",,,0.0081,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,170,one to one,unchanged,UKN08,"Newry, Mourne and Down",TLN08,"Newry, Mourne and Down",1,1,1,1,0,"new code, same name",,,0.008,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,171,one to one,unchanged,UKN09,Ards and North Down,TLN09,Ards and North Down,1,1,1,1,0,"new code, same name",,,0.0185,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,172,one to one,unchanged,UKN10,Derry City and Strabane,TLN0A,Derry City and Strabane,1,1,1,1,0,"new code, same name",,,0.0229,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,173,one to one,unchanged,UKN11,Mid Ulster,TLN0B,Mid Ulster,1,1,1,1,0,"new code, same name",,,0.0343,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,174,one to one,unchanged,UKN12,Causeway Coast and Glens,TLN0C,Causeway Coast and Glens,1,1,1,1,0,"new code, same name",,,0.0033,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,175,one to one,unchanged,UKN13,Antrim and Newtownabbey,TLN0D,Antrim and Newtownabbey,1,1,1,1,0,"new code, same name",,,0.0206,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,176,one to one,unchanged,UKN14,Lisburn and Castlereagh,TLN0E,Lisburn and Castlereagh,1,1,1,1,0,"new code, same name",,,-0.0333,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,177,one to one,unchanged,UKN15,Mid and East Antrim,TLN0F,Mid and East Antrim,1,1,1,1,0,"new code, same name",,,-0.0216,0.1948,FALSE
+NUTS 2016 to ITL 2021,3,178,one to one,unchanged,UKN16,Fermanagh and Omagh,TLN0G,Fermanagh and Omagh,1,1,1,1,0,"new code, same name",,,-0.0019,0.1948,FALSE

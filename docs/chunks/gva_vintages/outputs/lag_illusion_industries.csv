@@ -1,0 +1,47 @@
+industry,ind_desc
+41,Construction of buildings
+42,Civil engineering
+43,Specialised construction activities
+45,Motor trades
+46,Wholesale trade
+47,Retail trade
+49-51,"Land, water and air transport"
+52,Warehousing and transport support activities
+53,Postal and courier activities
+55,Accommodation
+56,Food and beverage service activities
+58-60,Publishing; film and TV production and broadcasting
+61-63,Telecommunications; information technology
+64,Financial service activities
+65-66,"Insurance, pension funding and auxiliary financial activities"
+68,"Real estate activities, excluding imputed rental"
+69,Legal and accounting activities
+70,Head offices and management consultancy
+71,Architectural and engineering activities
+72-73,Research and development; advertising and market research
+74,"Other professional, scientific and technical activities"
+75,Veterinary activities
+77,Rental and leasing activities
+78-80,Employment activities; tourism and security services
+81,Services to buildings and landscape activities
+82,Office administration and business support activities
+86,Human health activities
+87,Residential care activities
+88,Social work activities
+90-91,"Creative, arts, entertainment and cultural activities"
+92-93,Gambling and betting; sports and recreation activities
+94,Activities of membership organisations
+95,"Repair of computers, personal and household goods"
+96,Other personal service activities
+AB,"Agriculture, forestry and fishing; mining and quarrying"
+CA,"Manufacture of food, beverages and tobacco"
+CB,"Manufacture of textiles, wearing apparel and leather"
+CC,Manufacture of wood and paper products and printing
+CD-CG,"Manufacture of petroleum, chemicals and other minerals"
+CH,Manufacture of basic and fabricated metal products
+CI-CJ,"Manufacture of electronic, optical and electrical products"
+CK-CL,Manufacture of machinery and transport equipment
+CM,"Other manufacturing, repair and installation"
+DE,"Electricity, gas, water; sewerage and waste management"
+O,Public administration and defence
+P,Education

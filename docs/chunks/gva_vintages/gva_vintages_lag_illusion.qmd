@@ -1,0 +1,512 @@
+---
+title: "When jobs move before GVA does"
+subtitle: "Working note: how BRES timing makes GVA per job jump in local areas, and whether averaging over years removes it"
+author: "Drafted by Claude Code (Claude Opus 5.5) for Dan Olner"
+date: 2026-11-18
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    output-file: gva_vintages_lag_illusion.html
+    embed-resources: true
+    fig-width: 8
+    fig-height: 5
+    fig-dpi: 150
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+
+suppressPackageStartupMessages({
+  library(tidyverse)
+  library(knitr)
+  library(sf)
+  library(patchwork)
+  library(leaflet)
+})
+options(scipen = 999)
+
+# The scripts use paths relative to the project root; this file lives in docs/chunks/gva_vintages/.
+# Run code/gva_vintages/00_run_all.R (or scripts 01 to 12 in order) before rendering
+knitr::opts_knit$set(root.dir = normalizePath('../../..'))
+```
+
+```{r}
+#| label: palette
+
+# Reference palette from the dataviz guidance, light mode, as in the other chunks. The four versions of GVA per job
+# take the first four categorical slots in fixed order (validated: passes CVD and normal-vision separation; two slots
+# are below 3:1 contrast, so every series is direct-labelled and the numbers are in tables)
+cat_cols <- c('#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#e87ba4')
+ink <- '#0b0b0b'; ink_2 <- '#52514e'; muted <- '#898781'; grid_col <- '#e1e0d9'; surface <- '#fcfcfb'
+diverge_low <- '#e34948'; diverge_mid <- '#f0efec'; diverge_high <- '#2a78d6'
+blue_ramp <- c('#cde2fb', '#86b6ef', '#3987e5', '#1c5cab', '#104281')
+no_data <- '#dcdbd5'
+
+theme_note <- function() {
+  theme_minimal(base_size = 11) +
+    theme(
+      plot.background = element_rect(fill = surface, colour = NA),
+      panel.grid.major = element_line(colour = grid_col, linewidth = 0.3),
+      panel.grid.minor = element_blank(),
+      axis.text = element_text(colour = ink_2),
+      axis.title = element_text(colour = ink_2),
+      plot.title = element_text(colour = ink, face = 'bold', size = 12),
+      plot.subtitle = element_text(colour = ink_2, size = 10),
+      plot.caption = element_text(colour = muted, size = 8, hjust = 0),
+      strip.text = element_text(colour = ink, face = 'bold', hjust = 0),
+      legend.position = 'top',
+      legend.justification = 'left',
+      legend.text = element_text(colour = ink_2),
+      legend.title = element_text(colour = ink_2)
+    )
+}
+map_theme <- function() {
+  theme_void(base_size = 10) +
+    theme(plot.background = element_rect(fill = surface, colour = NA),
+          legend.position = 'bottom', legend.text = element_text(colour = ink_2, size = 8),
+          legend.title = element_text(colour = ink_2, size = 9),
+          plot.title = element_text(colour = ink, face = 'bold', size = 11),
+          strip.text = element_text(colour = ink, face = 'bold', size = 9))
+}
+
+num <- function(x, digits = 0) format(round(x, digits), big.mark = ',', nsmall = digits, scientific = FALSE)
+times <- function(x) paste0(num(x, 2), '×')
+
+# Direct labels: spread label positions so they're at least 'gap' apart, keeping their average where it was
+spread_labels <- function(y, gap) {
+  o <- order(y); z <- y[o]
+  for (i in seq_len(50)) {
+    d <- diff(z)
+    if (all(d >= gap - 1e-9)) break
+    for (j in which(d < gap)) { push <- (gap - d[j]) / 2; z[j] <- z[j] - push; z[j + 1] <- z[j + 1] + push }
+  }
+  out <- numeric(length(y)); out[o] <- z; out
+}
+```
+
+```{r}
+#| label: data
+
+out <- 'docs/chunks/gva_vintages/outputs'
+rd <- function(f) read_csv(file.path(out, f), show_col_types = FALSE)
+
+variants <- rd('lag_illusion_variants.csv')
+v_levels <- variants$variant
+v_short <- c(annual = 'Single year', two_year = 'Two-year average', three_centred = 'Three-year average',
+             lag_matched = 'Jobs matched to GVA timing')
+v_cols <- setNames(cat_cols[1:4], v_levels)
+
+industries <- rd('lag_illusion_industries.csv')
+ind_name <- function(k) industries$ind_desc[match(k, industries$industry)]
+series <- rd('lag_illusion_series.csv')
+top_steps <- rd('lag_illusion_top_steps.csv')
+paths <- rd('lag_illusion_paths.csv')
+exc <- rd('lag_illusion_excursions.csv')
+ev_exc <- rd('lag_illusion_event_excursions.csv')
+bounces <- rd('lag_illusion_bounces.csv')
+flags <- rd('lag_illusion_flags.csv')
+by_area <- rd('lag_illusion_by_area.csv')
+steps <- rd('lag_illusion_steps.csv')
+london <- rd('lag_illusion_london_transport.csv')
+lag_events <- rd('jobs_lag_events.csv')
+same_year <- rd('jobs_lag_same_year_share.csv')
+
+areas_sf <- st_read('local/gva_vintages/itl3_2021_map.gpkg', quiet = TRUE)
+```
+
+```{r}
+#| label: key-numbers
+
+ex <- function(g, v, col = 'median_pct') exc[[col]][exc$group == g & exc$variant == v]
+fl <- function(v, col) flags[[col]][flags$variant == v]
+bo <- function(v, col) bounces[[col]][bounces$variant == v]
+sy <- function(g, col = 'median_share_in_same_year') same_year[[col]][same_year$group == g]
+n_steps <- nrow(lag_events)
+n_step_areas <- n_distinct(lag_events$area)
+late_total <- sum(steps$late_gva, na.rm = TRUE)
+hh <- function(a, y, col) series[[col]][series$area == a & series$industry == '49-51' & series$year == y]
+cw <- function(y, col) series[[col]][series$area == 'TLD63' & series$industry == '72-73' & series$year == y]
+```
+
+**In short.**
+
+- **The illusion.** BRES counts jobs in September. In market industries, a large part of ONS's GVA for an area follows those jobs a year late ([the lag test](gva_vintages_jobs_lag.md)). So when a firm moves jobs between areas, GVA per job dips in the area that gained them and spikes in the one that lost them, then partly corrects a year later.
+- **How big.** At `r num(n_distinct(ev_exc$id))` clean steps in jobs (2012–2017), GVA per job overshoots both its earlier level and its settled level by a median of `r ex('clean jobs steps', 'annual')`% in the direction the lag predicts. For big steps (jobs doubling or halving, by 1,000 or more) it's `r ex('big steps (doubling or halving, 1,000+ jobs)', 'annual')`%. Where jobs were stable, the median is `r ex('stable jobs (noise baseline)', 'annual')`%, and only `r ex('stable jobs (noise baseline)', 'annual', 'over_10pct')`% overshoot by more than 10%.
+- **Averaging helps but doesn't remove it.** A two-year average cuts the median overshoot to `r ex('clean jobs steps', 'two_year')`%, and a three-year average to `r ex('clean jobs steps', 'three_centred')`%. Even with three years, `r ex('clean jobs steps', 'three_centred', 'over_10pct')`% of steps still overshoot by more than 10%, and big steps by a median of `r ex('big steps (doubling or halving, 1,000+ jobs)', 'three_centred')`%. Averaging also blurs real changes: a closure looks gradual.
+- **A second illusion, which averaging does remove.** Most year-to-year bounces in GVA per job (`r num(bo('annual', 'jobs_side'))` of `r num(bo('annual', 'bounces'))`) come from one-year blips in BRES jobs, not from the lag. A three-year average leaves `r num(bo('three_centred', 'bounces'))`.
+- **Where.** Clean steps happened in `r n_step_areas` of 162 areas in 2011–2020, and about £`r num(late_total / 1000, 1)` billion of GVA moved in the year after its jobs did. Heathrow's two areas and central London top the list; the rest is spread widely, with the top 15 areas holding under half.
+
+## 1. What the illusion is
+
+GVA per job in an area and industry is the area's GVA divided by its jobs. Here it's always shown **relative to the industry's average across Great Britain**: 1 means average, 2 means twice the average.
+
+Jobs come from the Business Register and Employment Survey (BRES), which counts them at a point in September. ONS shares out a firm's GVA between its sites using employment held on the business register, which BRES updates. The [lag test](gva_vintages_jobs_lag.md) found that in market industries a large part of that sharing-out uses employment a year old. Where an area's GVA follows a step in its jobs, only about `r round(100 * sy('everything else'))`% of the move shows in the step year outside public services, against about 72% if value tracked when the work moved.
+
+So when a firm moves work from area A to area B and BRES first counts it in B in September of year t:
+
+- in year t, B's jobs are up but much of the value is still placed in A. B's GVA per job dips; A's spikes;
+- in year t+1, more of the value catches up. Both move back towards a settled level.
+
+That's the illusion: a one- or two-year swing in GVA per job that comes from timing, not from anything the workers in either place did.
+
+There's a second, lasting effect, which isn't an illusion of timing. At a typical clean step, the area's GVA share moves only about a quarter to a third as much as its jobs share, even after two years. So GVA per job also changes for good. Some of that will be real (the jobs that moved may produce less or more value than average), and some will be other mismatches between BRES and ONS's GVA. Averaging can't remove a lasting change, and isn't meant to. The question here is only the temporary swing.
+
+## 2. Heathrow, 2015
+
+Heathrow straddles the border of two ITL3 areas. Between the September 2014 and September 2015 counts, BRES moved about 22,000 transport jobs from Harrow and Hillingdon to Hounslow and Richmond: most likely a large employer's workplaces re-recorded on the register (the case checks, case 14).
+
+```{r}
+#| label: fig-heathrow-levels
+#| fig-cap: "Land, water and air transport (SIC 49–51), Harrow and Hillingdon and Hounslow and Richmond upon Thames, 2010–2019. Jobs moved in the 2015 count; GVA followed mostly in 2016. Sources: BRES (Nomis); ONS regional GVA(B) by industry, April 2024 edition, current prices."
+#| fig-height: 4
+
+hw <- series %>% filter(area %in% c('TLI74', 'TLI75'), industry == '49-51', year %in% 2010:2019) %>%
+  mutate(area_short = if_else(area == 'TLI74', 'Harrow and Hillingdon', 'Hounslow and Richmond'))
+lvl <- hw %>% transmute(area_short, year, `Jobs (thousands)` = jobs / 1000, `GVA (£ billion)` = gva / 1000) %>%
+  pivot_longer(-c(area_short, year)) %>% mutate(name = factor(name, c('Jobs (thousands)', 'GVA (£ billion)')))
+ggplot(lvl, aes(year, value)) +
+  annotate('rect', xmin = 2014.5, xmax = 2015.5, ymin = -Inf, ymax = Inf, fill = grid_col, alpha = 0.5) +
+  geom_line(linewidth = 0.8, colour = cat_cols[1]) + geom_point(size = 1.8, colour = cat_cols[1]) +
+  facet_grid(name ~ area_short, scales = 'free_y', switch = 'y') +
+  scale_x_continuous(breaks = seq(2010, 2019, 3)) +
+  scale_y_continuous(limits = c(0, NA)) +
+  labs(x = NULL, y = NULL) + theme_note() + theme(strip.placement = 'outside', strip.text.y.left = element_text(angle = 90, face = 'plain', colour = ink_2))
+```
+
+```{r}
+#| label: fig-heathrow-rp
+#| fig-cap: "GVA per job relative to the industry's average across Great Britain, four ways. Single year: each year on its own. Two-year average: this year and last, GVA and jobs each summed. Three-year average: last, this and next year. Jobs matched to GVA timing: this year's GVA against jobs averaged over this year and last. The shaded year is the jobs step. Sources as above."
+#| fig-height: 4.6
+
+rp_long <- function(d) d %>% select(area, industry, year, starts_with('rp_')) %>%
+  pivot_longer(starts_with('rp_'), names_to = 'variant', names_prefix = 'rp_', values_to = 'rp') %>%
+  filter(variant %in% v_levels, !is.na(rp)) %>% mutate(variant = factor(variant, v_levels))
+hw_rp <- rp_long(hw) %>% left_join(hw %>% distinct(area, area_short), by = 'area')
+rp_plot <- function(d, step_year, facet = NULL) {
+  lab <- d %>% group_by(across(any_of(c(facet, 'variant')))) %>% filter(year == max(year)) %>% ungroup()
+  if (!is.null(facet)) lab <- lab %>% filter(.data[[facet]] == last(sort(unique(.data[[facet]]))))
+  g <- ggplot(d, aes(year, rp, colour = variant)) +
+    annotate('rect', xmin = step_year - 0.5, xmax = step_year + 0.5, ymin = 0, ymax = Inf, fill = grid_col, alpha = 0.5) +
+    geom_hline(yintercept = 1, colour = muted, linewidth = 0.4, linetype = 'dashed') +
+    geom_line(linewidth = 0.8) + geom_point(size = 1.6) +
+    geom_text(data = lab %>% mutate(lab_y = 10^spread_labels(log10(rp), 0.065 * diff(range(log10(d$rp))))), aes(x = year + 0.35, y = lab_y, label = v_short[as.character(variant)]),
+              hjust = 0, size = 2.7, show.legend = FALSE) +
+    scale_colour_manual(values = v_cols, labels = v_short, name = NULL) +
+    scale_y_log10(labels = \(x) paste0(x, '×')) +
+    coord_cartesian(clip = 'off') +
+    labs(x = NULL, y = 'GVA per job, relative (log scale)') + theme_note() + theme(plot.margin = margin(5, 95, 5, 5))
+  if (!is.null(facet)) g <- g + facet_wrap(vars(.data[[facet]]))
+  g
+}
+rp_plot(hw_rp, 2015, 'area_short') + scale_x_continuous(breaks = seq(2010, 2019, 3))
+```
+
+```{r}
+#| label: tbl-heathrow
+
+hw %>% filter(year %in% 2013:2018) %>%
+  transmute(Area = area_short, Year = year, Jobs = num(jobs), `GVA (£m)` = num(gva),
+            `Single year` = times(rp_annual), `Two-year` = times(rp_two_year), `Three-year` = times(rp_three_centred),
+            `Jobs matched` = times(rp_lag_matched)) %>%
+  kable(align = 'llrrrrrr', caption = 'GVA per job relative to the industry average, Heathrow areas, transport (49–51)')
+```
+
+- **Single year.** Harrow and Hillingdon jumps from `r times(hh('TLI74', 2014, 'rp_annual'))` in 2014 to `r times(hh('TLI74', 2015, 'rp_annual'))` in 2015, then settles around `r times(hh('TLI74', 2017, 'rp_annual'))`. Hounslow and Richmond falls from `r times(hh('TLI75', 2014, 'rp_annual'))` to `r times(hh('TLI75', 2015, 'rp_annual'))`, then settles near 1. The 2015 figures are the illusion. The workers didn't become more productive in Hillingdon, or less in Hounslow.
+- **Averaged.** The two- and three-year averages spread the swing out instead of removing it. With three years, Hounslow sits at about 0.8 for three years running, where it should move once from about 1.3 to about 1. Harrow and Hillingdon's three-year figure for 2016 (`r times(hh('TLI74', 2016, 'rp_three_centred'))`) is still above where it settles.
+- **Matching jobs to GVA's timing** (jobs averaged over this year and last) removes Harrow and Hillingdon's spike and more than halves Hounslow's dip, because Heathrow's GVA moved mostly a year late.
+
+```{r}
+#| label: fig-london-map
+#| fig-cap: "GVA per job in land, water and air transport relative to the industry's average across Great Britain, London's ITL3 areas, 2013–2017. Top row: single years. Bottom row: three-year averages. Heathrow's two areas are outlined. Red is below average, blue above; grey areas are too small to measure (fewer than 200 jobs or £10 million in a year). Sources: as above; ONS ITL3 (January 2021) boundaries."
+#| fig-height: 3.9
+
+lon_sf <- areas_sf %>% filter(str_starts(area, 'TLI'))
+lon_d <- london %>% filter(year %in% 2013:2017) %>% mutate(rp = if_else(ok, rp, NA_real_)) %>%
+  mutate(variant = factor(if_else(variant == 'annual', 'Single year', 'Three-year average'), c('Single year', 'Three-year average')))
+lon_map <- lon_sf %>% inner_join(lon_d, by = 'area', relationship = 'one-to-many')
+heathrow_outline <- lon_sf %>% filter(area %in% c('TLI74', 'TLI75'))
+ggplot(lon_map) +
+  geom_sf(aes(fill = log2(pmin(pmax(rp, 0.25), 4))), colour = surface, linewidth = 0.25) +
+  geom_sf(data = heathrow_outline, fill = NA, colour = ink, linewidth = 0.5) +
+  facet_grid(variant ~ year, switch = 'y') +
+  scale_fill_gradient2(low = diverge_low, mid = diverge_mid, high = diverge_high, midpoint = 0, limits = c(-2, 2),
+                       breaks = -2:2, labels = c('¼×', '½×', '1×', '2×', '4×'), na.value = no_data,
+                       name = 'GVA per job, relative to Great Britain',
+                       guide = guide_colourbar(barwidth = 12, barheight = 0.5, title.position = 'top')) +
+  map_theme() + theme(strip.text.y.left = element_text(angle = 90))
+```
+
+## 3. Cheshire West and Chester, research
+
+The case checks found research jobs in Cheshire West and Chester falling from about 900 to about 225 in 2014, with GVA following in 2015. Here, at ITL3, research is combined with advertising (SIC 72–73).
+
+```{r}
+#| label: fig-cheshire
+#| fig-cap: "Research and development and advertising (SIC 72–73), Cheshire West and Chester, 2010–2019: GVA per job relative to the industry average, four ways (log scale). The shaded year is the jobs step. Sources: BRES (Nomis); ONS regional GVA(B), April 2024 edition."
+#| fig-height: 4
+
+cw_d <- series %>% filter(area == 'TLD63', industry == '72-73', year %in% 2010:2019)
+rp_plot(rp_long(cw_d), 2014) + scale_x_continuous(breaks = 2010:2019)
+```
+
+- **Single year.** `r times(cw(2013, 'rp_annual'))` in 2013, `r times(cw(2014, 'rp_annual'))` in 2014 (jobs gone, GVA not yet), `r times(cw(2015, 'rp_annual'))` in 2015.
+- **Three-year average.** `r times(cw(2014, 'rp_three_centred'))` in 2014 and `r times(cw(2015, 'rp_three_centred'))` in 2015. The spike has gone, but so has the sharpness of a real closure: averaged, it looks as if research value drained away over three years.
+
+## 4. The largest steps
+
+The twelve largest clean steps in jobs, 2011–2020. A clean step is a rise or fall of half or more in the area's share of the industry's jobs, by at least 500 jobs, with little change in the year before and the year after.
+
+```{r}
+#| label: fig-gallery
+#| fig-cap: "The twelve largest clean jobs steps: GVA per job relative to the industry average, single year, two-year and three-year averages (log scale). The shaded year is the jobs step. Sources: BRES; ONS regional GVA(B), April 2024 edition."
+#| fig-height: 10
+
+gal <- top_steps %>% mutate(panel = sprintf('%s\n%s\n%d: %s → %s jobs', str_trunc(area_name, 30), str_trunc(ind_name(industry), 32), year, num(jobs_before), num(jobs)),
+                            order = row_number())
+gal_d <- series %>% inner_join(gal %>% select(area, industry, step = year, panel, order), by = c('area', 'industry')) %>%
+  filter(year >= step - 4, year <= step + 4) %>% rp_long() %>%
+  left_join(gal %>% select(area, industry, step = year, panel, order), by = c('area', 'industry')) %>%
+  filter(variant != 'lag_matched') %>% mutate(panel = fct_reorder(panel, order))
+ggplot(gal_d, aes(year, rp, colour = variant)) +
+  geom_rect(data = gal %>% mutate(panel = fct_reorder(panel, order)), inherit.aes = FALSE,
+            aes(xmin = year - 0.5, xmax = year + 0.5, ymin = 0, ymax = Inf), fill = grid_col, alpha = 0.6) +
+  geom_hline(yintercept = 1, colour = muted, linewidth = 0.3, linetype = 'dashed') +
+  geom_line(linewidth = 0.7) + geom_point(size = 1.1) +
+  facet_wrap(~panel, ncol = 3, scales = 'free') +
+  scale_colour_manual(values = v_cols, labels = v_short, name = NULL) +
+  scale_y_log10(labels = \(x) paste0(x, '×')) +
+  scale_x_continuous(breaks = scales::breaks_width(2)) +
+  labs(x = NULL, y = 'GVA per job, relative (log scale)') +
+  theme_note() + theme(strip.text = element_text(size = 7.5, face = 'plain'), axis.text = element_text(size = 7))
+```
+
+Not every step shows the illusion. In some (Tower Hamlets insurance in 2011, South West Wales agriculture and mining in 2018) GVA hardly followed the jobs at all, so GVA per job changes for good instead. That's the lasting effect from section 1, which averaging doesn't touch.
+
+## 5. Across all areas: how big, and what averaging does
+
+```{r}
+#| label: fig-paths
+#| fig-cap: "The typical path of GVA per job around a clean jobs step (median across steps, 2012–2017), against each version's own level before the step: the last year whose window ends before the step year (the year before for single years, two-year averages and matched jobs; two years before for three-year averages, whose window for the year before already includes the step). Left: jobs up. Right: jobs down. Each version is labelled by the year its window ends at, or is centred on. Sources: BRES; ONS regional GVA(B), April 2024 edition; my calculation."
+#| fig-height: 4.4
+
+pd <- paths %>% mutate(variant = factor(variant, v_levels), direction = factor(direction, c('jobs up', 'jobs down'), c('Jobs up', 'Jobs down')),
+                       pct = 100 * (exp(median_rel) - 1))
+ggplot(pd, aes(k, pct, colour = variant)) +
+  annotate('rect', xmin = -0.5, xmax = 0.5, ymin = -Inf, ymax = Inf, fill = grid_col, alpha = 0.5) +
+  geom_hline(yintercept = 0, colour = muted, linewidth = 0.4) +
+  geom_line(linewidth = 0.8) + geom_point(size = 1.6) +
+  geom_text(data = pd %>% filter(k == 4) %>% group_by(direction) %>%
+              mutate(lab_y = spread_labels(pct, 0.065 * diff(range(pd$pct[pd$direction == first(direction)])))) %>% ungroup(),
+            aes(x = 4.3, y = lab_y, label = v_short[as.character(variant)]), hjust = 0, size = 2.7, show.legend = FALSE) +
+  facet_wrap(~direction, scales = 'free_y') +
+  scale_colour_manual(values = v_cols, labels = v_short, name = NULL) +
+  scale_x_continuous(breaks = -4:4, labels = c('t−4', 't−3', 't−2', 't−1', 'step', 't+1', 't+2', 't+3', 't+4'), expand = expansion(add = c(0.3, 3.6))) +
+  coord_cartesian(clip = 'off') +
+  labs(x = NULL, y = 'GVA per job, % change from before the step') +
+  theme_note() + theme(legend.position = 'none', plot.margin = margin(5, 30, 5, 5), panel.spacing = unit(2.2, 'lines'))
+```
+
+- **Single years.** When jobs rise, GVA per job falls sharply in the step year, then recovers part of the way. When jobs fall, the mirror image.
+- **Averages** turn the V into a gentler, wider dip, which still goes beyond where GVA per job settles. All versions end at about the same settled level: averaging can't change that.
+
+The size of the illusion, step by step: how far GVA per job goes beyond both its level before the step and its settled level after, in the direction the lag predicts. "Before" and "after" are measured with windows that don't touch the step year or the year after it, so every version is judged the same way.
+
+```{r}
+#| label: fig-excursions
+#| fig-cap: "Share of cases where GVA per job overshoots its before and after levels by more than 10%, in the direction the lag predicts, by version. Clean steps and big steps, 2012–2017; stable cells are area-industries whose jobs barely changed, a baseline for ordinary noise. Sources: as above."
+#| fig-height: 3.6
+
+grp_levels <- c('big steps (doubling or halving, 1,000+ jobs)', 'clean jobs steps', 'stable jobs (noise baseline)')
+grp_labels <- c('Big steps', 'All clean steps', 'Stable jobs (baseline)')
+ed <- exc %>% filter(group %in% grp_levels) %>% mutate(group = factor(group, rev(grp_levels), rev(grp_labels)), variant = factor(variant, v_levels))
+ggplot(ed, aes(over_10pct, group, fill = variant)) +
+  geom_segment(data = ed %>% group_by(group) %>% summarise(lo = min(over_10pct), hi = max(over_10pct)),
+               aes(x = lo, xend = hi, y = group, yend = group), inherit.aes = FALSE, colour = grid_col, linewidth = 2) +
+  geom_point(size = 3.4, shape = 21, colour = surface, stroke = 0.8) +
+  scale_fill_manual(values = v_cols, labels = v_short, name = NULL) +
+  scale_x_continuous(labels = \(x) paste0(x, '%'), limits = c(0, 100), expand = expansion(mult = c(0, 0.02))) +
+  labs(x = 'Overshooting by more than 10%', y = NULL) + theme_note() + guides(fill = guide_legend(nrow = 2))
+```
+
+```{r}
+#| label: tbl-excursions
+
+exc %>% filter(group %in% c(grp_levels, 'jobs up (dips)', 'jobs down (spikes)')) %>%
+  mutate(group = factor(group, c('clean jobs steps', 'jobs up (dips)', 'jobs down (spikes)', 'big steps (doubling or halving, 1,000+ jobs)', 'stable jobs (noise baseline)')),
+         variant = factor(variant, v_levels)) %>% arrange(group, variant) %>%
+  transmute(` ` = str_to_sentence(as.character(group)), Version = v_short[as.character(variant)], Cells = num(n),
+            `Median overshoot` = paste0(median_pct, '%'), `Mean` = paste0(mean_pct, '%'),
+            `Over 10%` = paste0(over_10pct, '%'), `Over 25%` = paste0(over_25pct, '%')) %>%
+  kable(align = 'llrrrrr', caption = 'Overshoot of GVA per job at clean jobs steps and in stable cells, by version')
+```
+
+- **Two years** roughly halve the overshoot (median `r ex('clean jobs steps', 'annual')`% to `r ex('clean jobs steps', 'two_year')`%).
+- **Three years** cut it by about three-fifths, to `r ex('clean jobs steps', 'three_centred')`%. Half of all steps, and `r ex('big steps (doubling or halving, 1,000+ jobs)', 'three_centred', 'over_10pct')`% of big ones, still overshoot by more than 10%. In stable cells that happens `r ex('stable jobs (noise baseline)', 'three_centred', 'over_10pct')`% of the time.
+- **Matching jobs to GVA's timing** does about as well as a two-year average on the typical step, and worse than three years. The lag differs from case to case (Heathrow's was nearly a full year; elsewhere less), so no single adjustment fits all.
+- A trailing three-year average (this year and the two before) gives the same numbers as the centred one, a year later. It isn't shown separately.
+
+```{r}
+#| label: fig-distribution
+#| fig-cap: "How much of the illusion is left, step by step: the share of clean jobs steps (2012–2017) whose GVA per job overshoots by more than a given amount, by version. The dashed grey line is stable cells with single years, the noise baseline. Every step's overshoot in every version is in outputs/lag_illusion_event_excursions.csv. Sources: BRES; ONS regional GVA(B), April 2024 edition; my calculation."
+#| fig-height: 4.4
+
+# The two-year and matched-jobs curves run almost on top of each other, so this chart keeps the legend and has no direct labels
+
+grid_x <- seq(0, 100, by = 1)
+surv <- function(e) map_dbl(grid_x, \(x) mean(100 * (exp(e) - 1) > x))
+dist <- ev_exc %>% group_by(variant) %>% summarise(x = list(grid_x), share = list(surv(excursion)), .groups = 'drop') %>%
+  unnest(c(x, share)) %>% mutate(variant = factor(variant, v_levels))
+st_base <- exc %>% filter(group == 'stable jobs (noise baseline)', variant == 'annual')
+ggplot(dist, aes(x, share, colour = variant)) +
+  geom_line(linewidth = 0.9) +
+  annotate('segment', x = 10, xend = 10, y = 0, yend = st_base$over_10pct / 100, colour = muted, linetype = 'dashed', linewidth = 0.4) +
+  annotate('point', x = 10, y = st_base$over_10pct / 100, colour = muted, size = 2) +
+  annotate('text', x = 11.5, y = st_base$over_10pct / 100, hjust = 0, size = 2.7, colour = ink_2,
+           label = sprintf('Stable jobs, single year: %s%% over 10%%', st_base$over_10pct)) +
+  scale_colour_manual(values = v_cols, labels = v_short, name = NULL) +
+  scale_x_continuous(labels = \(x) paste0(x, '%'), expand = expansion(mult = c(0, 0.02))) +
+  scale_y_continuous(labels = scales::percent, limits = c(0, 1), expand = expansion(mult = c(0, 0.02))) +
+  labs(x = 'Overshoot of more than…', y = 'Share of clean jobs steps') + theme_note()
+```
+
+## 6. A second illusion: one-year blips in BRES
+
+The lag isn't the only thing that makes GVA per job jump. Count every "bounce": a move of 50% or more in an area's relative GVA per job that reverses by at least half the next year.
+
+```{r}
+#| label: tbl-bounces
+
+bounces %>% mutate(variant = factor(variant, v_levels)) %>% arrange(variant) %>%
+  transmute(Version = v_short[as.character(variant)], `Area-industry-years` = num(cells), Bounces = num(bounces),
+            `Per 1,000` = per_1000, `Within a year of a clean step` = num(near_a_step)) %>%
+  kable(align = 'lrrrr', caption = 'Bounces in GVA per job, 2010–2020 (cells with at least 200 jobs and £10 million in every year used)')
+```
+
+- With single years there are `r num(bo('annual', 'bounces'))` bounces, `r num(bo('annual', 'per_1000'), 1)` in every 1,000 area-industry-years. Only `r bo('annual', 'near_a_step')` sit within a year of a clean jobs step.
+- `r num(bo('annual', 'jobs_side'))` of them (`r round(100 * bo('annual', 'jobs_side') / bo('annual', 'bounces'))`%) are driven by the jobs side: BRES jobs jump for one year and fall back. That's sampling noise and register changes in BRES, not the lag.
+- Averages remove nearly all of these: `r num(bo('two_year', 'bounces'))` remain with two years, `r num(bo('three_centred', 'bounces'))` with three.
+
+The same shows in extreme values: GVA per job at three times the industry average or more, or a third or less.
+
+```{r}
+#| label: tbl-flags
+
+flags %>% mutate(variant = factor(variant, v_levels)) %>% arrange(variant) %>%
+  transmute(Version = v_short[as.character(variant)], `Area-industry-years` = num(cell_years), `Extreme` = num(extreme_years),
+            `Extreme for one year only` = num(transient_years), `Area-industries ever extreme` = num(area_industries_ever_extreme)) %>%
+  kable(align = 'lrrrr', caption = 'GVA per job at 3× the industry average or more, or ⅓ or less, 2010–2020')
+```
+
+- One-year extremes fall from `r num(fl('annual', 'transient_years'))` to `r num(fl('three_centred', 'transient_years'))` with three-year averages.
+- Most extremes are lasting, though: `r num(fl('three_centred', 'extreme_years'))` area-industry-years stay extreme even averaged. Many will be booking cases (value placed where a firm's head office or trading arm is, with few jobs there), like Lambeth's wholesale; some are real differences, as in capital-heavy industries. Averaging doesn't touch them, and shouldn't.
+
+## 7. Where it happens
+
+```{r}
+#| label: fig-maps-steps
+#| fig-cap: "Left: clean jobs steps per ITL3 area, 2011–2020 (all industries). Right: GVA that moved a year after its jobs at those steps, £ million (the change in the area's GVA share from the step year to the next, valued at the next year's industry total). Insets: London. Grey: Northern Ireland and five Scottish areas, not in the test. Sources: BRES; ONS regional GVA(B), April 2024 edition; ONS ITL3 (January 2021) boundaries; my calculation."
+#| fig-height: 7.5
+#| fig-dpi: 110
+
+gb <- areas_sf %>% mutate(in_panel = as.logical(in_panel)) %>% left_join(by_area %>% select(-area_name), by = 'area') %>%
+  mutate(across(c(steps, late_gva, transient_annual, transient_three_centred, bounces_annual, bounces_three_centred),
+                \(x) if_else(in_panel, coalesce(x, 0), NA_real_)))
+london_codes <- gb$area[str_starts(gb$area, 'TLI')]
+gb_map <- function(var, scale, title) {
+  main <- ggplot(gb) + geom_sf(aes(fill = .data[[var]]), colour = surface, linewidth = 0.1) + scale + labs(title = title) + map_theme()
+  inset <- ggplot(gb %>% filter(area %in% london_codes)) + geom_sf(aes(fill = .data[[var]]), colour = surface, linewidth = 0.25) +
+    scale + labs(title = 'London') + map_theme() +
+    theme(legend.position = 'none', plot.title = element_text(colour = ink_2, face = 'plain', size = 8),
+          plot.background = element_rect(fill = surface, colour = grid_col, linewidth = 0.4))
+  main + inset_element(inset, left = 0.6, bottom = 0.55, right = 1, top = 0.85)
+}
+seq_scale <- function(name, trans = 'identity', labels = waiver(), limits = NULL, breaks = waiver()) scale_fill_gradientn(
+  colours = blue_ramp, na.value = no_data, name = name, trans = trans, labels = labels, limits = limits, breaks = breaks,
+  guide = guide_colourbar(barwidth = 9, barheight = 0.5, title.position = 'top'))
+wrap_plots(
+  gb_map('steps', seq_scale('Clean jobs steps'), 'Jobs steps'),
+  gb_map('late_gva', seq_scale('£ million (log scale)', trans = scales::pseudo_log_trans(sigma = 10),
+                                breaks = c(0, 10, 100, 1000), labels = \(x) num(x)), 'GVA that moved a year late'))
+```
+
+```{r}
+#| label: fig-maps-flags
+#| fig-cap: "One-year extremes in GVA per job (3× the industry average or more, or ⅓ or less, in one year but not the years either side), per ITL3 area, 2010–2020, all industries. Left: single years. Right: three-year averages. Same scale. Sources: as above."
+#| fig-height: 7.5
+#| fig-dpi: 110
+
+flag_lim <- c(0, max(gb$transient_annual, na.rm = TRUE))
+wrap_plots(gb_map('transient_annual', seq_scale('One-year extremes', limits = flag_lim), 'Single years'),
+           gb_map('transient_three_centred', seq_scale('One-year extremes', limits = flag_lim), 'Three-year averages'))
+```
+
+- The most GVA moved late at Heathrow (Hounslow and Richmond, Harrow and Hillingdon), then central and east London (Camden and the City, Tower Hamlets), then a mix of city and county areas. Steps themselves are everywhere: almost every area has some.
+- With single years, almost every area has some one-year extremes in some industry. With three-year averages, most areas have none.
+
+### Explore the steps
+
+Hover over an area for its numbers; click for its largest steps.
+
+```{r}
+#| label: fig-leaflet
+#| fig-cap: "ITL3 areas shaded by GVA that moved a year after its jobs, 2011–2020. Pop-ups list each area's five largest clean steps, with GVA per job relative to the industry average in the step year, single year and three-year average."
+
+pop_steps <- steps %>% mutate(size = abs(jobs - jobs_before)) %>% group_by(area) %>% slice_max(size, n = 5, with_ties = FALSE) %>%
+  summarise(html = paste0('<tr><td>', year, '</td><td>', ind_name(industry), '</td><td style="text-align:right">', num(jobs_before), ' → ', num(jobs),
+                          '</td><td style="text-align:right">', ifelse(is.na(rp_annual), '–', times(rp_annual)),
+                          '</td><td style="text-align:right">', ifelse(is.na(rp_three_centred), '–', times(rp_three_centred)), '</td></tr>', collapse = ''))
+ll <- gb %>% left_join(pop_steps, by = 'area') %>% st_simplify(dTolerance = 250, preserveTopology = TRUE) %>% st_transform(4326) %>%
+  mutate(label = sprintf('%s: %s steps, £%s million moved a year late', area_name, ifelse(is.na(steps), '–', num(steps)), ifelse(is.na(late_gva), '–', num(late_gva))),
+         popup = if_else(is.na(html), paste0('<b>', area_name, '</b><br>No clean steps, or not in the test'),
+                         paste0('<b>', area_name, '</b><br>', num(steps), ' clean steps; £', num(late_gva), ' million moved a year late',
+                                '<table style="font-size:11px;margin-top:4px"><tr><th>Year</th><th>Industry</th><th>Jobs</th><th>Single year</th><th>Three-year</th></tr>',
+                                html, '</table>')))
+pal <- colorNumeric(blue_ramp, domain = log10(pmax(ll$late_gva, 1)), na.color = no_data)
+# No background tiles: the map is self-contained (and works where outside images are blocked)
+leaflet(ll, options = leafletOptions(preferCanvas = TRUE)) %>%
+  htmlwidgets::onRender("function(el) { el.style.background = '#fcfcfb'; }") %>%
+  addPolygons(fillColor = ~pal(log10(pmax(late_gva, 1))), fillOpacity = 0.85, color = surface, weight = 0.6,
+              label = ~label, popup = ~popup, highlightOptions = highlightOptions(weight = 2, color = ink, bringToFront = TRUE)) %>%
+  addLegend('bottomright', pal = pal, values = ~log10(pmax(late_gva, 1)), title = 'GVA moved late (£m)',
+            labFormat = labelFormat(transform = \(x) round(10^x)), opacity = 0.85)
+```
+
+
+## 8. What to do about it
+
+- **Don't read one year's GVA per job for an area and industry.** Around a jobs step it can be off by a quarter or more. Check the jobs: if BRES jobs stepped that year, or the year before, treat GVA per job as unsettled.
+- **A three-year average is a sensible default** for GVA per job at ITL3 by industry. It removes nearly all the one-year noise from BRES and cuts the timing illusion by about three-fifths. It doesn't remove the illusion for big steps, and it blurs the timing of real events.
+- **To date a real change** (a closure, an opening), don't average. Look at jobs and GVA year by year, and expect GVA to show the change partly a year late.
+- **Lasting extremes are a different problem.** Areas with GVA per job far above average year after year are often booking cases. Averaging doesn't help; company accounts can.
+
+::: {.callout-note collapse="true"}
+## Method and caveats
+
+**Data.**
+
+- GVA: ONS *Regional gross value added (balanced) by industry*, April 2024 edition (the last on ITL 2021 areas), current prices, ITL3, 2009–2021. 2022 was that edition's provisional year and isn't used.
+- Jobs: BRES employment (employees plus working owners), open access, from Nomis, built up from local authorities to ITL3 areas (`code/gva_vintages/03_bres.R`). 2009–2014 come from the older dataset (NM_172_1) and 2015–2021 from the newer one (NM_189_1); year-on-year changes are taken within one dataset.
+- Areas: 162 ITL3 areas in Great Britain. BRES doesn't cover Northern Ireland. West and East Cumbria are combined, and five Scottish areas whose councils straddle ITL3 borders are left out.
+- Industries: the 46 most detailed industries in the ITL3 table, households left out.
+
+**GVA per job, relative.** An area's share of an industry's GVA divided by its share of the industry's jobs, across the 162 areas. For averages, GVA and jobs are each summed over the window for the area and for all areas, then divided. A cell is used only if it has at least 200 jobs and £10 million of GVA in every year of the window.
+
+**Clean steps** come from the lag test (`11_jobs_lag.R`): the area's jobs share rises or falls by half or more, by at least 500 jobs, with less than 20% change in the year before and the year after.
+
+**Overshoot.** For each step and version: the level before (the last year whose window ends before the step year), the settled level after (the first year whose window starts two years after the step), and the furthest the years between go beyond both, in the direction the lag predicts (down when jobs rise, up when they fall). Steps in 2012–2017 only, so every version can be measured the same way; `r num(n_distinct(ev_exc$id))` steps. Stable cells: area-industries with at least 500 jobs whose jobs share moved less than 5% in the year and less than 10% in the years either side, measured both ways.
+
+**Caveats.**
+
+- BRES open-access figures are rounded and carry sampling noise; that's the second illusion.
+- Many BRES steps are register reclassifications rather than real moves. That doesn't matter for the illusion, which is about what the published figures show.
+- The overshoot measure can't separate the lag from other one-off changes in the same years. The stable-cell baseline shows how often those happen anyway.
+- One edition and one geography. The lag test found the same lag in every edition from December 2018 to September 2026.
+
+**Code.** `code/gva_vintages/12_lag_illusion.R` builds every table used here from `11_jobs_lag.R`'s panel; this report only reads them. `code/gva_vintages/00_run_all.R` runs the whole pipeline and renders this file. Tables are in `docs/chunks/gva_vintages/outputs/lag_illusion_*.csv`.
+:::

@@ -1,0 +1,484 @@
+area,area_name,industry,year,direction,jobs_before,jobs,gva,t-2,t-1,t,t+1,t+2,timing
+TLC13,Darlington,53,2011,jobs down,1000,500,22,-0.004,0,-0.017,0.253,0.606,mostly the year after
+TLC21,Northumberland,CI-CJ,2011,jobs down,1500,1000,72,0.253,0,0.272,0.527,0.48,mostly the same year
+TLC21,Northumberland,DE,2011,jobs up,850,1355,168,0.156,0,-0.265,-0.336,-1.328,mostly the year after
+TLC22,Tyneside,65-66,2011,jobs up,2340,3775,182,-0.655,0,0.334,1.484,1.231,mostly the year after
+TLC23,Sunderland,52,2011,jobs up,1250,2500,90,-0.034,0,0.142,0.229,0.474,GVA hardly moved
+TLD37,Greater Manchester North East,95,2011,jobs down,1175,625,33,-0.173,0,0.002,0.16,0.662,GVA hardly moved
+TLD41,Blackburn with Darwen,87,2011,jobs down,1750,1250,26,0.068,0,0.159,0.226,0.025,GVA hardly moved
+TLD45,Mid Lancashire,42,2011,jobs up,5325,10700,390,0.171,0,0.131,0.032,0.132,GVA hardly moved
+TLD46,East Lancashire,61-63,2011,jobs up,1645,2890,91,0.058,0,-0.116,-0.027,0.018,GVA hardly moved
+TLD46,East Lancashire,78-80,2011,jobs up,1785,2790,44,-0.323,0,-0.118,-0.289,-0.313,mostly the same year
+TLD62,Cheshire East,DE,2011,jobs down,2150,1165,188,0.234,0,-0.048,-0.04,0.011,GVA hardly moved
+TLD72,Liverpool,58-60,2011,jobs up,1600,6975,136,0.041,0,0.02,0.009,0.037,GVA hardly moved
+TLD74,Wirral,46,2011,jobs up,2000,3000,51,-0.028,0,-0.448,-0.926,-1.127,mostly the same year
+TLE12,East Riding of Yorkshire,69,2011,jobs up,900,1500,70,0.404,0,-0.214,0.083,0.638,GVA hardly moved
+TLE44,Calderdale and Kirklees,58-60,2011,jobs down,3005,750,53,-0.046,0,0.041,0.228,0.368,GVA hardly moved
+TLF13,South and West Derbyshire,53,2011,jobs down,2475,1275,59,0.085,0,0.103,0.152,0.104,GVA hardly moved
+TLF14,Nottingham,CA,2011,jobs down,3120,1875,477,0.399,0,-0.249,-0.257,-0.335,mostly the year after
+TLF15,North Nottinghamshire,53,2011,jobs down,2000,1000,53,0.092,0,0.079,0.141,0.32,GVA hardly moved
+TLF16,South Nottinghamshire,49-51,2011,jobs down,2515,1525,78,0.15,0,0.109,0.019,0.038,GVA hardly moved
+TLF21,Leicester,72-73,2011,jobs down,1500,600,69,-0.022,0,0.055,0.056,-0.392,GVA hardly moved
+TLF24,West Northamptonshire,65-66,2011,jobs down,1645,1060,83,-0.074,0,0.009,0.261,-0.257,mostly the year after
+TLF25,North Northamptonshire,53,2011,jobs down,2600,900,47,0.105,0,0.097,0.282,0.177,mostly the year after
+TLG23,Stoke-on-Trent,53,2011,jobs down,2500,1000,31,0.046,0,-0.233,-0.137,0.092,GVA hardly moved
+TLG32,Solihull,72-73,2011,jobs up,1020,1795,62,0.159,0,0.016,-0.159,-0.332,GVA hardly moved
+TLG32,Solihull,88,2011,jobs up,2250,3500,53,0.007,0,0.132,0.498,0.569,mostly the year after
+TLG33,Coventry,70,2011,jobs down,3000,2000,148,0.008,0,-0.115,0.033,-0.282,GVA hardly moved
+TLG36,Dudley,82,2011,jobs down,1750,1250,170,0.095,0,0.203,0.201,2.25,GVA hardly moved
+TLH16,North and West Norfolk,78-80,2011,jobs down,3850,2200,56,0.073,0,-0.042,0.051,0.158,GVA hardly moved
+TLH21,Luton,69,2011,jobs up,1500,2500,105,-0.178,0,0.261,0.41,0.423,mostly the same year
+TLH25,Central Bedfordshire,96,2011,jobs down,2000,1250,70,0.075,0,0.039,-0.149,-0.413,GVA hardly moved
+TLI31,Camden and City of London,52,2011,jobs down,12900,4750,832,-0.035,0,0.295,0.634,0.842,mostly the year after
+TLI42,Tower Hamlets,65-66,2011,jobs up,17250,34000,2706,-0.028,0,0.275,0.24,0.254,GVA hardly moved
+TLI43,Haringey and Islington,52,2011,jobs up,800,1700,128,0.182,0,0.102,0.155,0.206,GVA hardly moved
+TLI43,Haringey and Islington,87,2011,jobs down,5500,3250,61,-0.13,0,0.721,1.133,1.458,mostly the same year
+TLI44,Lewisham and Southwark,52,2011,jobs up,1300,2300,276,0.267,0,0.149,-0.227,-1.216,GVA hardly moved
+TLI54,Enfield,53,2011,jobs down,1500,700,47,-0.004,0,-0.048,0.024,-0.446,GVA hardly moved
+TLI54,Enfield,64,2011,jobs down,1500,1000,115,-0.341,0,0.652,0.688,0.697,mostly the same year
+TLI62,Croydon,81,2011,jobs down,6000,3000,26,0.04,0,-0.017,0.054,0.065,GVA hardly moved
+TLI73,Ealing,O,2011,jobs up,4000,6000,233,0.136,0,0.448,0.642,0.42,mostly the same year
+TLI74,Harrow and Hillingdon,74,2011,jobs up,800,1300,88,-0.283,0,0.021,0.209,-0.295,GVA hardly moved
+TLJ12,Milton Keynes,53,2011,jobs down,3500,1500,64,-0.05,0,-0.172,-0.066,0.001,GVA hardly moved
+TLJ12,Milton Keynes,71,2011,jobs down,3000,1750,66,0.078,0,-0.044,0.224,-0.151,GVA hardly moved
+TLJ13,Buckinghamshire,64,2011,jobs down,3100,2000,137,-0.147,0,-0.025,0.63,0.889,mostly the year after
+TLJ13,Buckinghamshire,CD-CG,2011,jobs up,1805,3080,358,0.192,0,-0.182,-0.182,-0.304,GVA hardly moved
+TLJ14,Oxfordshire CC,42,2011,jobs down,2025,1140,100,-0.031,0,-0.142,-0.627,-1.133,mostly the same year
+TLJ22,East Sussex CC,42,2011,jobs down,2000,1125,109,0.164,0,0.075,0.308,0.132,mostly the year after
+TLJ25,West Surrey,90-91,2011,jobs up,1685,2415,127,0.049,0,-0.057,0.118,0.2,GVA hardly moved
+TLJ25,West Surrey,CH,2011,jobs down,2715,1785,108,0.079,0,0.22,0.278,0.705,mostly the same year
+TLJ25,West Surrey,CK-CL,2011,jobs down,9110,6075,541,0.716,0,0.33,0.188,0.308,GVA hardly moved
+TLJ26,East Surrey,42,2011,jobs down,1575,810,187,0.15,0,0.063,0.069,0.19,GVA hardly moved
+TLJ27,West Sussex (South West),CA,2011,jobs up,1235,1945,108,-0.16,0,0.047,0.276,0.463,mostly the year after
+TLJ28,West Sussex (North East),42,2011,jobs down,1900,1050,189,0.17,0,0.071,0.389,0.738,mostly the year after
+TLJ32,Southampton,71,2011,jobs down,2000,1000,37,0.011,0,-0.096,0.432,0.545,mostly the year after
+TLJ32,Southampton,CA,2011,jobs down,1000,350,248,0.239,0,-0.133,-0.32,-0.064,mostly the same year
+TLJ37,North Hampshire,CK-CL,2011,jobs down,2425,1365,135,-0.187,0,-0.082,0.083,0.492,GVA hardly moved
+TLJ45,Mid Kent,42,2011,jobs down,2500,925,144,-0.006,0,0.034,0.132,0.375,GVA hardly moved
+TLK11,"Bristol, City of",CA,2011,jobs down,2350,1560,294,-0.076,0,0.136,-0.302,-0.15,mostly the same year
+TLK13,Gloucestershire CC,94,2011,jobs down,2325,1600,25,-0.385,0,0.402,-0.246,-0.071,GVA hardly moved
+TLK24,"Bournemouth, Christchurch and Poole",46,2011,jobs down,7000,4500,229,0.043,0,0.324,0.948,1.12,mostly the year after
+TLK24,"Bournemouth, Christchurch and Poole",CI-CJ,2011,jobs up,1500,2500,142,-0.355,0,0.135,0.305,0.292,mostly the year after
+TLK42,Torbay,78-80,2011,jobs up,1625,2750,30,0.15,0,0.187,0.043,-0.289,GVA hardly moved
+TLK43,Devon CC,41,2011,jobs down,11050,6000,301,-0.076,0,0.249,0.241,0.145,GVA hardly moved
+TLK43,Devon CC,69,2011,jobs down,7725,5550,169,-0.061,0,0.319,0.373,0.332,mostly the same year
+TLL16,Gwent Valleys,42,2011,jobs down,1100,500,35,-0.052,0,-0.025,0.361,0.52,mostly the year after
+TLL16,Gwent Valleys,71,2011,jobs down,1175,540,17,-0.097,0,0.024,0.248,0.021,GVA hardly moved
+TLL21,Monmouthshire and Newport,52,2011,jobs up,850,1600,58,-0.158,0,-0.355,-0.01,-0.225,GVA hardly moved
+TLL22,Cardiff and Vale of Glamorgan,52,2011,jobs down,2950,1850,92,0.11,0,0.276,0.514,0.343,mostly the same year
+TLM50,Aberdeen City and Aberdeenshire,78-80,2011,jobs up,7375,13500,373,-0.047,0,0.179,0.28,0.176,mostly the same year
+TLM50,Aberdeen City and Aberdeenshire,94,2011,jobs down,2050,1300,31,-0.433,0,0.462,0.442,0.154,mostly the same year
+TLM66,Shetland Islands,86,2011,jobs down,2000,1250,46,-0.172,0,0.205,0.571,0.666,mostly the year after
+TLM71,Angus and Dundee City,CK-CL,2011,jobs down,1830,1115,100,0.038,0,0.556,1.081,0.996,mostly the same year
+TLM73,East Lothian and Midlothian,41,2011,jobs down,1800,1200,26,-0.348,0,0.014,-0.39,0.124,mostly the same year
+TLM75,City of Edinburgh,52,2011,jobs down,3000,2250,38,-0.255,0,0.064,0.7,1.07,mostly the year after
+TLM76,Falkirk,52,2011,jobs up,1250,2500,343,0.204,0,-0.051,0.223,0.315,GVA hardly moved
+TLM76,Falkirk,86,2011,jobs up,6000,9000,312,0.255,0,0.274,0.277,0.218,mostly the same year
+TLM77,"Perth and Kinross, and Stirling",86,2011,jobs down,10000,6250,233,-0.157,0,0.141,0.4,0.354,mostly the year after
+TLM78,West Lothian,41,2011,jobs down,1500,1000,30,-0.324,0,0.027,-0.6,-0.276,mostly the same year
+TLM82,Glasgow City,74,2011,jobs down,2250,1500,66,-0.05,0,0.006,-0.095,-0.196,GVA hardly moved
+TLM95,South Lanarkshire,86,2011,jobs up,8000,12000,371,-0.174,0,0.267,0.277,0.23,mostly the same year
+TLC11,Hartlepool and Stockton-on-Tees,61-63,2012,jobs down,1990,1085,51,-0.05,0,0.255,0.652,0.521,mostly the year after
+TLC14,Durham,78-80,2012,jobs up,2850,4700,58,0.11,0,0.168,0.273,0.371,mostly the same year
+TLC23,Sunderland,DE,2012,jobs up,2920,4700,619,0.696,0,0.449,0.784,0.862,mostly the same year
+TLD33,Manchester,74,2012,jobs up,1250,2250,50,0.016,0,0.075,0.539,0.276,mostly the year after
+TLD36,Greater Manchester North West,74,2012,jobs up,650,1300,21,0.008,0,-0.126,-0.112,0.026,GVA hardly moved
+TLD37,Greater Manchester North East,74,2012,jobs up,525,1050,15,-0.026,0,-0.082,0.285,0.33,mostly the year after
+TLD41,Blackburn with Darwen,CM,2012,jobs up,1100,2075,47,-0.156,0,0.173,0.15,0.244,GVA hardly moved
+TLD47,Chorley and West Lancashire,70,2012,jobs up,1000,1600,24,0.239,0,0.457,0.557,1.099,mostly the same year
+TLD62,Cheshire East,74,2012,jobs up,700,1500,41,-0.108,0,-0.082,-0.261,-0.561,mostly the same year
+TLD71,East Merseyside,CA,2012,jobs down,1700,1010,89,-0.145,0,0.086,-0.59,-0.756,mostly the same year
+TLE32,Sheffield,42,2012,jobs down,1750,1000,118,0.309,0,0.144,0.358,0.778,mostly the year after
+TLF22,Leicestershire CC and Rutland,70,2012,jobs up,8075,14550,155,-0.101,0,-0.196,0.024,-0.111,GVA hardly moved
+TLF24,West Northamptonshire,78-80,2012,jobs down,17110,10950,260,-0.032,0,0.223,0.677,0.759,mostly the year after
+TLF25,North Northamptonshire,42,2012,jobs down,1350,775,80,-0.092,0,-0.026,-0.197,-0.15,GVA hardly moved
+TLF25,North Northamptonshire,92-93,2012,jobs down,2575,1515,37,-0.095,0,0.037,0.048,0.041,GVA hardly moved
+TLG38,Walsall,82,2012,jobs up,1500,2250,21,0.088,0,0.326,1.166,2.13,mostly the year after
+TLH17,Breckland and South Norfolk,78-80,2012,jobs up,1765,4045,51,-0.05,0,0.012,0.053,0.102,GVA hardly moved
+TLH31,Southend-on-Sea,CM,2012,jobs up,825,2000,121,0.008,0,0.067,0.14,0.087,GVA hardly moved
+TLH32,Thurrock,46,2012,jobs down,5000,3000,183,-0.672,0,0.249,0.423,0.581,mostly the same year
+TLH34,Essex Haven Gateway,58-60,2012,jobs down,2980,2075,61,0.09,0,0.337,0.523,0.475,mostly the same year
+TLH35,West Essex,78-80,2012,jobs down,6100,3780,148,0.008,0,0.188,0.533,0.588,mostly the year after
+TLH36,Heart of Essex,52,2012,jobs up,900,1450,44,0.205,0,-0.114,-0.415,-0.285,mostly the same year
+TLH37,Essex Thames Gateway,58-60,2012,jobs up,635,1775,16,-0.097,0,-0.031,0.153,0.282,GVA hardly moved
+TLI31,Camden and City of London,43,2012,jobs up,2000,3500,146,0.081,0,-0.061,0.135,0.166,GVA hardly moved
+TLI34,Wandsworth,53,2012,jobs down,2250,1000,77,-0.067,0,0.396,1.18,0.97,mostly the year after
+TLI41,Hackney and Newham,52,2012,jobs down,4000,2400,161,0.126,0,0.155,-0.502,-0.829,mostly the same year
+TLI44,Lewisham and Southwark,DE,2012,jobs down,1325,815,322,-0.541,0,-0.15,0.768,2.145,mostly the year after
+TLI54,Enfield,CA,2012,jobs up,1250,2000,115,0.015,0,0.183,0.156,-0.033,GVA hardly moved
+TLI73,Ealing,87,2012,jobs up,1500,2250,130,-0.4,0,-0.01,0.029,0.129,GVA hardly moved
+TLI75,Hounslow and Richmond upon Thames,CA,2012,jobs up,650,1150,139,-0.062,0,0.2,0.057,0.686,GVA hardly moved
+TLJ21,Brighton and Hove,58-60,2012,jobs up,835,1735,108,-0.174,0,0.128,0.291,0.283,mostly the year after
+TLJ25,West Surrey,58-60,2012,jobs up,2125,3645,310,-0.38,0,-0.299,-0.292,-0.603,mostly the year after
+TLJ26,East Surrey,49-51,2012,jobs up,1380,2095,70,0.082,0,0.074,0.243,0.944,GVA hardly moved
+TLJ43,Kent Thames Gateway,CM,2012,jobs down,1615,1075,94,-0.201,0,0.053,0.35,0.376,mostly the year after
+TLJ44,East Kent,41,2012,jobs down,3350,2100,111,0.088,0,0.024,0.287,0.903,mostly the year after
+TLJ45,Mid Kent,52,2012,jobs down,3250,1900,79,0.271,0,0.119,0.746,0.835,mostly the year after
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",70,2012,jobs down,11250,6000,190,-0.136,0,-0.277,0.156,0.069,GVA hardly moved
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",94,2012,jobs up,1650,2450,39,0.359,0,0.826,0.817,0.376,mostly the same year
+TLK23,Somerset CC,49-51,2012,jobs down,5800,3660,176,-0.189,0,0.195,0.306,0.224,mostly the same year
+TLL14,South West Wales,CK-CL,2012,jobs up,1370,2405,96,0.1,0,0.146,0.148,0.164,GVA hardly moved
+TLL21,Monmouthshire and Newport,64,2012,jobs down,3300,2000,150,0.051,0,0.128,0.81,0.903,mostly the year after
+TLL22,Cardiff and Vale of Glamorgan,CK-CL,2012,jobs up,865,1585,42,-0.066,0,0.034,1.117,0.309,mostly the year after
+TLL24,Powys,55,2012,jobs up,1500,2250,31,-0.085,0,-0,-0.149,-0.266,GVA hardly moved
+TLL24,Powys,O,2012,jobs up,2000,3500,158,0.026,0,0.456,0.409,0.484,mostly the same year
+TLM72,Clackmannanshire and Fife,69,2012,jobs down,2225,1425,44,-0.033,0,0.425,0.4,0.362,mostly the same year
+TLM77,"Perth and Kinross, and Stirling",DE,2012,jobs down,3075,1655,849,0.046,0,-0.154,0.159,0.245,GVA hardly moved
+TLM84,North Lanarkshire,41,2012,jobs down,4500,2500,96,-0.064,0,-0.107,0.324,0.066,mostly the year after
+TLM95,South Lanarkshire,81,2012,jobs down,7000,4500,54,0.203,0,-0.062,0.112,-0.03,GVA hardly moved
+TLC12,South Teesside,78-80,2013,jobs down,3725,2430,64,-0.617,0,-0.004,0.64,0.39,mostly the year after
+TLD33,Manchester,58-60,2013,jobs down,2850,1200,334,-0.054,0,0.078,0.689,0.942,mostly the year after
+TLD33,Manchester,82,2013,jobs up,5000,9000,199,-0.056,0,-0.025,0.359,0.014,mostly the year after
+TLD36,Greater Manchester North West,70,2013,jobs up,2500,4750,22,-0.253,0,0.372,1.065,1.101,mostly the year after
+TLD63,Cheshire West and Chester,92-93,2013,jobs up,1600,3850,58,-0.124,0,-0.015,0.002,0.008,GVA hardly moved
+TLD72,Liverpool,58-60,2013,jobs down,6850,1800,150,-0.013,0,-0.032,-0.072,0.159,GVA hardly moved
+TLE13,North and North East Lincolnshire,CM,2013,jobs up,1950,2810,94,-0.186,0,0.539,0.863,1.347,mostly the same year
+TLE22,North Yorkshire CC,58-60,2013,jobs down,6750,785,148,-0.074,0,0.061,0.062,0.175,GVA hardly moved
+TLE31,"Barnsley, Doncaster and Rotherham",81,2013,jobs up,4000,7750,70,-0.071,0,0.153,0.113,0.084,GVA hardly moved
+TLF11,Derby,CH,2013,jobs down,2050,1325,134,0.273,0,-0.874,-0.566,-0.045,mostly the year after
+TLF13,South and West Derbyshire,72-73,2013,jobs up,560,1080,66,-0.037,0,-0.242,-0.225,-0.104,GVA hardly moved
+TLF14,Nottingham,82,2013,jobs down,5000,2000,123,-0.13,0,-0.266,-0.162,-0.335,GVA hardly moved
+TLF16,South Nottinghamshire,52,2013,jobs up,775,1350,29,0.334,0,-0.477,-0.286,-1.594,mostly the year after
+TLF30,Lincolnshire CC,DE,2013,jobs up,3350,5095,501,0.035,0,0.067,-0.125,-0.153,GVA hardly moved
+TLG32,Solihull,72-73,2013,jobs down,1550,820,50,-0.147,0,0.145,0.451,0.444,mostly the year after
+TLG36,Dudley,61-63,2013,jobs down,2425,1550,109,-0.25,0,0.455,1.046,1.171,mostly the year after
+TLH12,Cambridgeshire CC,53,2013,jobs down,3650,1950,117,-0.073,0,0.1,0.302,0.352,mostly the year after
+TLH14,Suffolk CC,CM,2013,jobs down,5070,3020,172,-0.219,0,-0.043,0.306,0.276,mostly the year after
+TLH35,West Essex,CK-CL,2013,jobs down,1735,960,28,-0.266,0,0.133,0.303,0.133,mostly the year after
+TLH37,Essex Thames Gateway,81,2013,jobs up,2200,3600,65,-0.207,0,0.833,1.331,1.4,mostly the same year
+TLI43,Haringey and Islington,78-80,2013,jobs up,12700,19425,654,0.027,0,0.062,0.153,0.276,GVA hardly moved
+TLI52,Barking & Dagenham and Havering,CK-CL,2013,jobs down,4895,3265,921,0.121,0,-0.398,-0.486,-0.007,mostly the year after
+TLI53,Redbridge and Waltham Forest,70,2013,jobs up,1400,2450,84,-0.168,0,0.117,0.159,0.5,GVA hardly moved
+TLI53,Redbridge and Waltham Forest,81,2013,jobs up,2500,7500,59,-0.128,0,0.338,0.353,0.358,mostly the same year
+TLI73,Ealing,81,2013,jobs down,1750,1000,27,-0.103,0,-0.325,-0.421,-0.44,mostly the year after
+TLI73,Ealing,82,2013,jobs up,1250,2500,135,-0.167,0,0.431,0.378,0.389,mostly the same year
+TLI73,Ealing,O,2013,jobs down,6000,3500,233,0.18,0,0.207,0.111,-0.087,GVA hardly moved
+TLJ25,West Surrey,75,2013,jobs down,2025,875,47,0.211,0,0.035,-0.018,-0.129,GVA hardly moved
+TLJ31,Portsmouth,81,2013,jobs down,2000,1250,37,-0.426,0,0.823,2.011,1.167,mostly the year after
+TLJ32,Southampton,82,2013,jobs up,350,900,9,0.151,0,-0.433,0.103,0.058,GVA hardly moved
+TLJ32,Southampton,CK-CL,2013,jobs down,1275,560,73,0.243,0,-0.245,0.94,1.414,mostly the year after
+TLJ36,Central Hampshire,81,2013,jobs down,9150,5200,120,0.268,0,0.06,0.236,0.576,GVA hardly moved
+TLJ37,North Hampshire,81,2013,jobs up,3150,5000,62,0.373,0,-0.002,-0.425,-0.196,mostly the same year
+TLJ44,East Kent,81,2013,jobs up,2000,3050,31,0.088,0,-0.427,-0.543,-0.923,mostly the year after
+TLK41,Plymouth,81,2013,jobs down,3000,1500,20,0.067,0,0.101,0.314,0.629,mostly the year after
+TLL15,Central Valleys,52,2013,jobs down,1650,950,22,-0.592,0,0.101,0.098,-0.166,GVA hardly moved
+TLL23,Flintshire and Wrexham,82,2013,jobs down,1400,900,19,0.774,0,-0.276,-2.127,-2.043,mostly the same year
+TLM76,Falkirk,CM,2013,jobs up,680,1250,55,-0.036,0,0.662,1.079,0.881,mostly the same year
+TLM78,West Lothian,81,2013,jobs down,3000,1750,34,0.059,0,-0.278,0.785,0.598,mostly the year after
+TLM84,North Lanarkshire,82,2013,jobs down,4500,3000,105,-0.931,0,0.23,0.155,0.118,GVA hardly moved
+TLM84,North Lanarkshire,DE,2013,jobs up,1720,3115,454,-0.239,0,0.219,0.788,0.601,mostly the year after
+TLC12,South Teesside,81,2014,jobs up,1050,1900,27,-0.692,0,0.103,0.129,0.067,GVA hardly moved
+TLC12,South Teesside,CD-CG,2014,jobs down,3835,1745,200,0.03,0,0.078,-0.277,-0.164,mostly the same year
+TLC12,South Teesside,DE,2014,jobs down,1325,795,58,0.045,0,0.087,0.069,-0.6,GVA hardly moved
+TLC14,Durham,DE,2014,jobs down,2980,1530,446,-0.063,0,0.077,-0.009,0.391,GVA hardly moved
+TLC21,Northumberland,92-93,2014,jobs down,3300,1850,42,0.184,0,0.079,-0.012,0.424,GVA hardly moved
+TLC23,Sunderland,82,2014,jobs up,1500,3000,22,0.085,0,-1.077,1.085,1.27,mostly the year after
+TLC23,Sunderland,CD-CG,2014,jobs down,1480,865,54,0.363,0,-0.229,-0.212,-0.137,GVA hardly moved
+TLD34,Greater Manchester South West,41,2014,jobs down,5500,4000,356,-0.262,0,0.223,0.159,0.165,GVA hardly moved
+TLD34,Greater Manchester South West,92-93,2014,jobs up,4050,6750,378,-0.153,0,0.508,0.327,0.772,mostly the same year
+TLD35,Greater Manchester South East,42,2014,jobs down,1025,525,68,0.23,0,-0.02,0.245,-0.14,GVA hardly moved
+TLD45,Mid Lancashire,46,2014,jobs down,14700,9000,702,-0.213,0,-0.108,-0.222,-0.343,GVA hardly moved
+TLD71,East Merseyside,42,2014,jobs down,1400,875,118,0.444,0,-0.387,-0.659,-0.799,mostly the year after
+TLD71,East Merseyside,CA,2014,jobs up,1010,1650,143,-0.739,0,0.181,0.354,0.143,mostly the same year
+TLD74,Wirral,CK-CL,2014,jobs up,800,1400,43,0.005,0,-0.506,-0.778,-0.737,mostly the year after
+TLE31,"Barnsley, Doncaster and Rotherham",53,2014,jobs down,4000,1900,158,-0.004,0,0.165,0.724,0.806,mostly the year after
+TLE31,"Barnsley, Doncaster and Rotherham",77,2014,jobs up,1025,1650,56,0.108,0,-0.343,-0.03,0.321,GVA hardly moved
+TLE32,Sheffield,77,2014,jobs up,700,1250,83,-0.313,0,0.285,0.349,0.512,mostly the same year
+TLE42,Leeds,65-66,2014,jobs up,7700,13000,619,0.419,0,-0.489,-0.937,-1.193,mostly the year after
+TLE45,Wakefield,CM,2014,jobs up,1250,2025,78,-0.582,0,0.01,0.3,0.393,mostly the year after
+TLF11,Derby,81,2014,jobs up,1250,2250,20,0.384,0,-0.317,-0.225,0.098,GVA hardly moved
+TLF12,East Derbyshire,DE,2014,jobs down,1315,805,59,-0.156,0,0.155,0.34,0.604,mostly the year after
+TLF14,Nottingham,71,2014,jobs up,1500,2500,66,-0.107,0,0.99,1.246,1.218,mostly the same year
+TLF15,North Nottinghamshire,78-80,2014,jobs up,5015,8395,120,-0.014,0,0.093,0.429,0.234,mostly the year after
+TLG13,Warwickshire CC,82,2014,jobs down,5050,3750,343,0.239,0,-0.05,-0.17,-0.03,GVA hardly moved
+TLG13,Warwickshire CC,CK-CL,2014,jobs up,8940,13505,1616,-0.203,0,0.506,0.942,1.028,mostly the same year
+TLG31,Birmingham,41,2014,jobs up,6000,12000,349,0.352,0,-0.034,0.024,0.02,GVA hardly moved
+TLG33,Coventry,72-73,2014,jobs up,500,1125,15,0.335,0,-0.116,0.33,0.662,mostly the year after
+TLG37,Sandwell,94,2014,jobs up,1750,5000,121,0.021,0,0.104,1.017,1.18,mostly the year after
+TLG39,Wolverhampton,O,2014,jobs down,8000,4500,232,0.044,0,0.705,0.836,0.816,mostly the same year
+TLH15,Norwich and East Norfolk,81,2014,jobs down,5050,2300,70,0.133,0,0.014,0.009,0.416,GVA hardly moved
+TLH23,Hertfordshire CC,CA,2014,jobs up,1645,2560,125,-0.333,0,0.234,0.494,0.849,mostly the year after
+TLH24,Bedford,96,2014,jobs up,700,1750,74,-0.222,0,0.216,0.243,0.244,GVA hardly moved
+TLH25,Central Bedfordshire,55,2014,jobs up,600,2250,23,0.004,0,-0.07,0.707,0.873,mostly the year after
+TLH37,Essex Thames Gateway,CK-CL,2014,jobs down,5600,2595,759,-0.032,0,0.493,1.151,1.093,mostly the year after
+TLI31,Camden and City of London,87,2014,jobs down,1875,1100,32,0.06,0,0.29,0.418,0.362,mostly the same year
+TLI42,Tower Hamlets,69,2014,jobs up,12000,20000,1484,0.073,0,0.035,0.41,0.681,mostly the year after
+TLI42,Tower Hamlets,CB,2014,jobs up,505,1210,33,-0.033,0,-0.311,0.56,0.423,mostly the year after
+TLI75,Hounslow and Richmond upon Thames,43,2014,jobs down,5000,2500,310,0.05,0,0.129,0.345,0.374,mostly the year after
+TLI75,Hounslow and Richmond upon Thames,CD-CG,2014,jobs up,650,1190,48,0.022,0,-0.316,-0.888,-1.201,mostly the same year
+TLJ14,Oxfordshire CC,41,2014,jobs up,4550,9900,496,-0.198,0,0.259,0.036,0.04,GVA hardly moved
+TLJ21,Brighton and Hove,90-91,2014,jobs down,1750,1225,72,-0.087,0,0.545,0.772,1.039,mostly the same year
+TLJ31,Portsmouth,65-66,2014,jobs down,1700,1000,47,0.517,0,0.403,0.637,0.842,mostly the same year
+TLJ37,North Hampshire,94,2014,jobs down,4650,1825,348,-0.063,0,0.114,0.461,0.62,mostly the year after
+TLJ37,North Hampshire,96,2014,jobs up,1850,2650,152,-0.276,0,0.149,0.09,0.205,GVA hardly moved
+TLK30,Cornwall and Isles of Scilly,65-66,2014,jobs down,1520,925,75,0.103,0,0.114,0.218,0.467,GVA hardly moved
+TLK30,Cornwall and Isles of Scilly,81,2014,jobs up,1750,3000,19,0.503,0,0.398,0.608,0.964,mostly the same year
+TLM72,Clackmannanshire and Fife,O,2014,jobs up,11250,16750,807,-0.023,0,0.408,0.091,0.298,GVA hardly moved
+TLM78,West Lothian,43,2014,jobs up,4500,7000,342,0.213,0,-0.345,-0.14,-0.18,GVA hardly moved
+TLM95,South Lanarkshire,86,2014,jobs down,12000,8000,308,-0.045,0,0.551,0.573,0.729,mostly the same year
+TLC11,Hartlepool and Stockton-on-Tees,81,2015,jobs up,1250,2000,19,-0.037,0,0.044,0.051,-0.096,GVA hardly moved
+TLD33,Manchester,58-60,2015,jobs up,1275,2375,179,0.8,0,-0.332,-0.215,-0.146,GVA hardly moved
+TLD34,Greater Manchester South West,53,2015,jobs down,3000,2000,138,0.169,0,-0.004,0.413,0.917,mostly the year after
+TLD34,Greater Manchester South West,74,2015,jobs down,1900,1200,50,0.192,0,0.451,0.641,1.407,mostly the same year
+TLD34,Greater Manchester South West,94,2015,jobs down,1900,1300,38,-0.049,0,0.261,0.338,0.077,mostly the same year
+TLD35,Greater Manchester South East,CM,2015,jobs down,1900,1075,55,-0.241,0,0.208,0.221,0.185,GVA hardly moved
+TLD36,Greater Manchester North West,DE,2015,jobs up,1665,2700,350,-0.242,0,0.334,0.625,0.254,mostly the same year
+TLD37,Greater Manchester North East,CM,2015,jobs down,2975,1840,104,-0.361,0,-0.067,-0.293,-0.36,mostly the same year
+TLD46,East Lancashire,78-80,2015,jobs up,2700,5110,67,0.161,0,0.382,0.801,0.84,mostly the year after
+TLD47,Chorley and West Lancashire,81,2015,jobs down,5000,2350,30,-0.19,0,0.029,0.242,0.524,GVA hardly moved
+TLD61,Warrington,74,2015,jobs down,1250,500,34,0.26,0,0.048,0.253,0.464,mostly the year after
+TLD62,Cheshire East,74,2015,jobs down,1750,1000,38,-0.393,0,0.02,0.148,-0.197,GVA hardly moved
+TLD63,Cheshire West and Chester,65-66,2015,jobs down,4020,1760,115,-0.174,0,-0.113,2.348,1.957,mostly the year after
+TLD63,Cheshire West and Chester,81,2015,jobs up,1750,3000,35,-0.182,0,0.326,0.83,0.624,mostly the year after
+TLD72,Liverpool,74,2015,jobs down,1500,900,39,-0.05,0,0.021,0.39,0.618,mostly the year after
+TLD72,Liverpool,94,2015,jobs down,3000,2000,67,-0.101,0,0.535,0.816,1.043,mostly the same year
+TLE12,East Riding of Yorkshire,78-80,2015,jobs up,1825,2825,49,-0.177,0,0.692,1.679,2.315,mostly the year after
+TLE21,York,49-51,2015,jobs down,6040,2040,152,-0.208,0,0.396,0.545,0.738,mostly the same year
+TLE31,"Barnsley, Doncaster and Rotherham",81,2015,jobs down,8000,4750,72,-0.05,0,0.036,0.24,-0.055,GVA hardly moved
+TLE45,Wakefield,55,2015,jobs down,1500,900,19,0.024,0,-0.086,-0.148,-0.038,GVA hardly moved
+TLF14,Nottingham,DE,2015,jobs up,840,4040,608,-0.011,0,0.007,-0.027,-0.047,GVA hardly moved
+TLG24,Staffordshire CC,65-66,2015,jobs up,1870,2805,182,0.427,0,0.941,0.778,0.779,mostly the same year
+TLG38,Walsall,65-66,2015,jobs up,1150,1850,29,0.488,0,-0.282,0.044,-0.817,GVA hardly moved
+TLH11,Peterborough,64,2015,jobs down,1750,1000,109,-0.065,0,0.287,0.034,0.11,GVA hardly moved
+TLH12,Cambridgeshire CC,41,2015,jobs up,3000,5100,264,-0.075,0,-0.23,-0.021,-0.104,GVA hardly moved
+TLH12,Cambridgeshire CC,58-60,2015,jobs up,2900,4475,147,0.033,0,0.009,0.38,0.707,mostly the year after
+TLH23,Hertfordshire CC,CC,2015,jobs down,4935,3060,165,0.045,0,0.126,-0.004,-0.111,GVA hardly moved
+TLH25,Central Bedfordshire,96,2015,jobs up,1000,1750,171,-0.231,0,0.738,0.784,0.571,mostly the same year
+TLH34,Essex Haven Gateway,CC,2015,jobs down,2195,1400,83,0.209,0,0.161,0.147,-0.079,GVA hardly moved
+TLH35,West Essex,69,2015,jobs up,1800,3500,222,-0.142,0,0.015,-0.12,0.244,GVA hardly moved
+TLH36,Heart of Essex,41,2015,jobs up,2700,4350,483,-0.279,0,0.162,0.275,0.7,mostly the same year
+TLH36,Heart of Essex,88,2015,jobs up,3800,7400,104,-0.539,0,0.231,0.445,0.58,mostly the same year
+TLI43,Haringey and Islington,53,2015,jobs down,4800,3300,148,0.582,0,0.326,0.977,1.105,mostly the year after
+TLI43,Haringey and Islington,55,2015,jobs up,1350,3150,128,-0.072,0,0.126,0.062,0.102,GVA hardly moved
+TLI51,Bexley and Greenwich,70,2015,jobs up,2200,3750,123,0.014,0,-0.047,-0.112,-0.096,GVA hardly moved
+TLI52,Barking & Dagenham and Havering,70,2015,jobs up,1100,1700,46,0.366,0,0.201,0.806,1.017,mostly the year after
+TLI53,Redbridge and Waltham Forest,81,2015,jobs down,7750,3750,65,0.022,0,-0.007,0.297,0.15,mostly the year after
+TLI62,Croydon,65-66,2015,jobs down,5300,3250,1101,0.25,0,-0.137,-0.165,0.384,GVA hardly moved
+TLI74,Harrow and Hillingdon,49-51,2015,jobs down,37570,16085,2040,0.193,0,0.049,0.608,0.552,mostly the year after
+TLI75,Hounslow and Richmond upon Thames,49-51,2015,jobs up,7315,30355,877,-0.036,0,0.295,0.814,0.88,mostly the year after
+TLJ26,East Surrey,CD-CG,2015,jobs up,545,1620,101,-0.087,0,0.716,0.924,0.971,mostly the same year
+TLJ45,Mid Kent,CM,2015,jobs up,1260,2000,121,-0.218,0,0.299,0.331,0.083,mostly the same year
+TLK25,Dorset,78-80,2015,jobs down,1950,1325,31,0.109,0,0.343,0.298,0.73,mostly the same year
+TLK25,Dorset,82,2015,jobs up,700,1250,24,0.252,0,-0.813,-0.387,-0.095,mostly the year after
+TLK30,Cornwall and Isles of Scilly,82,2015,jobs up,1005,1760,60,-0.057,0,-0.195,-0.272,-0.021,mostly the year after
+TLL14,South West Wales,41,2015,jobs down,4000,2600,82,-0.023,0,0.388,0.026,-0.038,GVA hardly moved
+TLL21,Monmouthshire and Newport,CI-CJ,2015,jobs down,2330,1500,194,0.262,0,-1.186,-1.286,-1.079,mostly the year after
+TLL23,Flintshire and Wrexham,55,2015,jobs up,1250,2000,30,-0.072,0,0.173,0.969,1.48,mostly the year after
+TLM78,West Lothian,64,2015,jobs down,1000,500,26,-0.202,0,-0.008,1.364,1.533,mostly the year after
+TLM91,Scottish Borders,88,2015,jobs down,3000,1750,54,0.825,0,-0.145,-0.481,-0.436,mostly the same year
+TLC11,Hartlepool and Stockton-on-Tees,70,2016,jobs down,1400,900,38,-0.362,0,0.471,0.457,0.453,mostly the same year
+TLC13,Darlington,92-93,2016,jobs up,550,1050,11,0.321,0,-0.537,-0.706,0.253,mostly the year after
+TLC21,Northumberland,92-93,2016,jobs up,1600,2550,34,-0.122,0,-0.586,-0.674,-0.847,mostly the year after
+TLD33,Manchester,81,2016,jobs up,6000,12000,101,-0.127,0,0.742,1.117,0.885,mostly the same year
+TLD44,Lancaster and Wyre,69,2016,jobs up,1200,3000,73,-0.015,0,0.347,0.465,0.607,mostly the same year
+TLD45,Mid Lancashire,61-63,2016,jobs down,5520,3675,368,-0.225,0,0.056,0.381,0.569,mostly the year after
+TLD61,Warrington,69,2016,jobs up,3000,11000,114,-0.219,0,0.123,0.352,0.494,mostly the year after
+TLD63,Cheshire West and Chester,69,2016,jobs up,3000,8000,135,-0.038,0,0.263,0.43,0.523,mostly the same year
+TLE13,North and North East Lincolnshire,77,2016,jobs down,1050,475,47,0.247,0,0.455,0.158,0.168,GVA hardly moved
+TLE44,Calderdale and Kirklees,65-66,2016,jobs down,5010,3060,776,0.915,0,0.459,0.378,0.197,mostly the same year
+TLF13,South and West Derbyshire,81,2016,jobs down,2550,1825,31,0.205,0,-0.358,-0.419,-0.234,mostly the year after
+TLF15,North Nottinghamshire,94,2016,jobs down,1275,775,17,-0.185,0,0.326,0.104,0.004,GVA hardly moved
+TLF21,Leicester,CB,2016,jobs up,3400,8175,268,-0.033,0,-0.245,-0.04,0.225,GVA hardly moved
+TLF22,Leicestershire CC and Rutland,CB,2016,jobs up,1265,1965,113,-0.139,0,-0.775,-0.821,-1.056,mostly the year after
+TLF24,West Northamptonshire,94,2016,jobs down,1450,900,14,-0.069,0,-0.595,-1.248,-1.723,mostly the same year
+TLG13,Warwickshire CC,94,2016,jobs up,1575,2300,95,0.1,0,0.422,0.153,0.507,GVA hardly moved
+TLG31,Birmingham,41,2016,jobs down,11000,6000,438,0.052,0,0.003,0.185,0.151,GVA hardly moved
+TLH15,Norwich and East Norfolk,81,2016,jobs up,2600,4750,60,-0.007,0,-0.653,-0.568,-0.553,mostly the year after
+TLH24,Bedford,96,2016,jobs down,2000,900,86,0.033,0,-0.002,0.223,0.421,GVA hardly moved
+TLH35,West Essex,64,2016,jobs down,1375,650,108,0.249,0,0.206,-0.637,-0.826,mostly the same year
+TLH36,Heart of Essex,64,2016,jobs down,2725,1750,450,0.279,0,0.327,0.267,0.083,mostly the same year
+TLH37,Essex Thames Gateway,70,2016,jobs up,1650,2800,60,0.516,0,-0.096,-0.024,-0.34,GVA hardly moved
+TLI41,Hackney and Newham,CB,2016,jobs down,1320,635,39,0.013,0,0.189,0.139,0.128,GVA hardly moved
+TLI42,Tower Hamlets,49-51,2016,jobs down,3575,2550,502,-0.096,0,0.676,1.19,1.467,mostly the same year
+TLI43,Haringey and Islington,96,2016,jobs up,2400,3750,195,0.039,0,0.135,0.206,-0.006,GVA hardly moved
+TLI52,Barking & Dagenham and Havering,96,2016,jobs up,1350,2300,102,0.144,0,-0.048,-0.449,-0.401,mostly the same year
+TLI53,Redbridge and Waltham Forest,41,2016,jobs up,2000,3250,311,-0.346,0,0.442,0.493,0.06,mostly the same year
+TLJ11,Berkshire,42,2016,jobs up,1500,5625,427,-0.01,0,-0.059,0.219,0.185,GVA hardly moved
+TLJ11,Berkshire,95,2016,jobs down,2725,1825,212,-0.028,0,0.715,1.332,1.138,mostly the same year
+TLJ45,Mid Kent,69,2016,jobs down,3000,2000,139,0.336,0,0.126,0.797,0.589,mostly the year after
+TLJ45,Mid Kent,95,2016,jobs up,575,1225,46,-0.592,0,0.326,0.736,0.724,mostly the year after
+TLK13,Gloucestershire CC,49-51,2016,jobs down,5105,3685,191,-0.474,0,0.245,0.454,0.701,mostly the same year
+TLK13,Gloucestershire CC,O,2016,jobs down,12950,8150,979,-0.17,0,-0.096,0.057,0.135,GVA hardly moved
+TLK15,Wiltshire,69,2016,jobs down,3500,2250,203,0.081,0,0.057,0.533,0.321,mostly the year after
+TLK15,Wiltshire,74,2016,jobs up,1000,2000,39,0.273,0,-0.312,-0.309,-0.394,mostly the year after
+TLL14,South West Wales,49-51,2016,jobs down,4080,2670,129,-0.251,0,0.215,0.332,0.273,mostly the same year
+TLL15,Central Valleys,49-51,2016,jobs down,1950,1350,48,-0.358,0,0.479,0.537,0.341,mostly the same year
+TLL22,Cardiff and Vale of Glamorgan,82,2016,jobs up,4750,7600,91,0.432,0,-0.214,-0.494,-0.434,mostly the same year
+TLL22,Cardiff and Vale of Glamorgan,CM,2016,jobs down,3460,2275,184,-0.601,0,0.101,0.478,0.568,mostly the year after
+TLL23,Flintshire and Wrexham,49-51,2016,jobs down,2500,1800,98,0.139,0,-0.116,0.418,0.064,mostly the year after
+TLL23,Flintshire and Wrexham,DE,2016,jobs down,2420,1640,189,0.164,0,-0.314,-0.975,-1.077,mostly the same year
+TLM50,Aberdeen City and Aberdeenshire,74,2016,jobs down,2600,1700,113,0.163,0,-0.151,0.004,0.368,GVA hardly moved
+TLM50,Aberdeen City and Aberdeenshire,CM,2016,jobs down,6920,4350,484,-0.056,0,0.146,-0.064,0.007,GVA hardly moved
+TLM78,West Lothian,43,2016,jobs down,7000,3500,401,0.131,0,0.026,0.499,0.435,mostly the year after
+TLC21,Northumberland,45,2017,jobs down,2500,1500,50,-0.067,0,0.038,0.18,0.413,GVA hardly moved
+TLC21,Northumberland,81,2017,jobs up,1500,3000,27,0.256,0,0.075,0.334,0.951,mostly the year after
+TLC23,Sunderland,68,2017,jobs down,1750,1000,288,-0.418,0,0.133,0.554,0.67,mostly the year after
+TLD33,Manchester,45,2017,jobs up,1500,2250,95,0.055,0,-0.583,-0.281,-0.558,mostly the year after
+TLD36,Greater Manchester North West,45,2017,jobs up,3500,5250,256,-0.434,0,0.844,1.01,0.293,mostly the same year
+TLD42,Blackpool,55,2017,jobs down,4000,2500,64,-0.223,0,-0.053,0.007,-0.073,GVA hardly moved
+TLD45,Mid Lancashire,41,2017,jobs up,1750,2850,164,-0.125,0,-0.235,-0.307,0.18,mostly the year after
+TLD62,Cheshire East,O,2017,jobs down,4000,2500,217,-0.046,0,0.352,0.51,0.279,mostly the same year
+TLD63,Cheshire West and Chester,45,2017,jobs up,3000,4500,176,0.324,0,0.259,0.468,0.787,mostly the same year
+TLD72,Liverpool,CK-CL,2017,jobs up,1200,1925,59,-0.328,0,0.922,1.048,1.003,mostly the same year
+TLD74,Wirral,52,2017,jobs down,1500,1000,31,-0.434,0,0.475,0.284,0.158,mostly the same year
+TLE44,Calderdale and Kirklees,78-80,2017,jobs down,17250,11500,155,-0.006,0,0.534,0.378,0.675,mostly the same year
+TLE45,Wakefield,81,2017,jobs up,1500,2500,28,0.421,0,0.174,0.331,0.653,mostly the same year
+TLE45,Wakefield,CH,2017,jobs up,1375,2575,170,-0.526,0,0.144,0.316,0.195,mostly the year after
+TLF14,Nottingham,92-93,2017,jobs up,2000,3400,103,0.614,0,-0.048,0.183,-0.129,GVA hardly moved
+TLF21,Leicester,DE,2017,jobs down,4510,1150,163,-0.114,0,0.044,0.123,0.047,GVA hardly moved
+TLF24,West Northamptonshire,72-73,2017,jobs up,825,1500,38,0.023,0,-0.94,1.614,1.559,mostly the year after
+TLG11,"Herefordshire, County of",70,2017,jobs up,800,1750,16,0.022,0,-0.06,-0.271,-0.574,mostly the same year
+TLG23,Stoke-on-Trent,DE,2017,jobs up,795,1320,131,1.57,0,0.203,1.199,0.978,mostly the year after
+TLG32,Solihull,82,2017,jobs up,2500,4500,333,0.204,0,1.505,1.769,1.785,mostly the same year
+TLG32,Solihull,DE,2017,jobs down,1800,665,320,-0.03,0,-0.264,-0.089,-0.217,GVA hardly moved
+TLG38,Walsall,78-80,2017,jobs up,5500,10375,132,0.096,0,0.559,0.325,0.327,mostly the same year
+TLH15,Norwich and East Norfolk,77,2017,jobs down,1850,1025,79,0.15,0,-0.078,0.034,-0.22,GVA hardly moved
+TLH23,Hertfordshire CC,77,2017,jobs down,5350,3300,360,-0.123,0,-0.021,-0.22,-0.378,GVA hardly moved
+TLH34,Essex Haven Gateway,58-60,2017,jobs down,2480,1340,81,-0.092,0,-0.167,-0.241,-0.406,GVA hardly moved
+TLI31,Camden and City of London,82,2017,jobs up,20000,32000,1774,-0.638,0,-0.236,-0.459,-0.343,mostly the year after
+TLI31,Camden and City of London,87,2017,jobs up,945,1850,28,-0.052,0,-0.292,-0.838,-1.342,mostly the same year
+TLI32,Westminster,87,2017,jobs up,2000,4000,131,-0.624,0,0.289,0.886,0.649,mostly the year after
+TLI33,Kensington & Chelsea and Hammersmith & Fulham,61-63,2017,jobs up,8650,16300,590,0.006,0,0.047,0.336,0.342,mostly the year after
+TLI44,Lewisham and Southwark,CA,2017,jobs up,345,975,38,-0.66,0,0.324,1.194,1.195,mostly the year after
+TLI45,Lambeth,87,2017,jobs up,1750,3500,36,-0.159,0,0.143,0.46,0.343,mostly the year after
+TLI74,Harrow and Hillingdon,CA,2017,jobs up,1715,3220,380,0.05,0,0.056,0.007,0.095,GVA hardly moved
+TLI75,Hounslow and Richmond upon Thames,81,2017,jobs down,8250,5400,164,-0.18,0,-0.104,0.825,1.22,mostly the year after
+TLJ32,Southampton,81,2017,jobs down,3000,1250,32,0,0,0.412,0.473,0.663,mostly the same year
+TLJ32,Southampton,96,2017,jobs up,900,1500,56,-0.268,0,0.131,0.986,1.117,mostly the year after
+TLJ43,Kent Thames Gateway,41,2017,jobs down,4750,3200,280,-0.096,0,0.405,0.825,0.932,mostly the year after
+TLJ45,Mid Kent,42,2017,jobs up,1050,1700,107,0.187,0,0.048,0.023,0.677,GVA hardly moved
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",CM,2017,jobs down,2925,1615,116,-0.227,0,1.046,1.19,1.034,mostly the same year
+TLK13,Gloucestershire CC,74,2017,jobs up,1375,2050,66,-0.006,0,0.025,-0.172,-0.188,GVA hardly moved
+TLK13,Gloucestershire CC,82,2017,jobs down,6900,4500,57,0.263,0,0.143,0.944,1.45,mostly the year after
+TLK23,Somerset CC,74,2017,jobs up,1000,1500,44,0.12,0,-0.004,0.492,0.452,mostly the year after
+TLK30,Cornwall and Isles of Scilly,CK-CL,2017,jobs down,2385,1500,117,0.023,0,-0.137,-0.052,-0.218,GVA hardly moved
+TLL15,Central Valleys,CH,2017,jobs down,2000,1330,33,-0.364,0,0.634,0.401,-0.06,mostly the same year
+TLL18,Swansea,CM,2017,jobs down,1025,400,18,0.121,0,-0.078,-0.071,-0.02,GVA hardly moved
+TLM72,Clackmannanshire and Fife,82,2017,jobs up,1200,2200,10,0.61,0,-0.057,0.035,-0.351,GVA hardly moved
+TLM78,West Lothian,88,2017,jobs down,3000,2000,26,0.483,0,-0.972,-1.963,-2.284,mostly the same year
+TLM83,"Inverclyde, East Renfrewshire, and Renfrewshire",77,2017,jobs up,470,1425,48,0.031,0,0.04,0.687,0.762,mostly the year after
+TLM95,South Lanarkshire,42,2017,jobs down,3500,2000,262,-0.144,0,0.105,0.373,0.633,mostly the year after
+TLC13,Darlington,61-63,2018,jobs down,2975,1025,432,-0.121,0,0.114,0.431,0.614,mostly the year after
+TLC22,Tyneside,CM,2018,jobs down,3715,2200,134,-0.112,0,-0.015,-0.043,0.328,GVA hardly moved
+TLD33,Manchester,81,2018,jobs down,13000,7000,122,0.407,0,0.252,0.7,0.471,mostly the year after
+TLD35,Greater Manchester South East,53,2018,jobs up,1100,3400,33,0.001,0,-0.114,0.507,0.628,mostly the year after
+TLD37,Greater Manchester North East,DE,2018,jobs down,2535,1685,273,1.009,0,-0.307,-0.407,1.063,mostly the year after
+TLD61,Warrington,94,2018,jobs down,1000,500,27,0.088,0,0.09,1.027,0.565,mostly the year after
+TLD71,East Merseyside,61-63,2018,jobs down,4325,2695,634,-0.161,0,0.287,1.729,3.399,mostly the year after
+TLD71,East Merseyside,77,2018,jobs down,2250,1700,188,0.071,0,-0.246,0.15,1.015,GVA hardly moved
+TLE12,East Riding of Yorkshire,52,2018,jobs down,4000,2250,71,-0.137,0,-0.065,-0.048,0.292,GVA hardly moved
+TLE31,"Barnsley, Doncaster and Rotherham",61-63,2018,jobs up,4420,6650,245,-0.178,0,0.274,0.439,0.84,mostly the same year
+TLE41,Bradford,CC,2018,jobs up,2950,4800,124,0.012,0,0.407,0.898,0.813,mostly the year after
+TLF11,Derby,CM,2018,jobs up,1075,3450,70,0.216,0,0.069,0.396,1.144,mostly the year after
+TLF12,East Derbyshire,92-93,2018,jobs up,1300,1900,49,0.222,0,0.114,-0.056,1.46,GVA hardly moved
+TLF16,South Nottinghamshire,49-51,2018,jobs down,1560,1050,72,-0.427,0,0.3,1.415,-0.071,mostly the year after
+TLF22,Leicestershire CC and Rutland,42,2018,jobs down,2000,1280,167,0.374,0,0.519,0.387,0.25,mostly the same year
+TLF24,West Northamptonshire,92-93,2018,jobs up,4500,6500,306,-0.349,0,-0.399,-0.729,-0.444,mostly the year after
+TLF30,Lincolnshire CC,42,2018,jobs down,3825,1925,256,0.12,0,0.328,0.163,0.169,GVA hardly moved
+TLG12,Worcestershire CC,CC,2018,jobs down,2835,1865,113,-0.042,0,0.372,0.427,-0.233,mostly the same year
+TLG24,Staffordshire CC,71,2018,jobs down,6800,4800,131,-0.535,0,-0.066,-0.215,-0.508,GVA hardly moved
+TLG32,Solihull,64,2018,jobs up,2000,3500,376,-1.087,0,-0.387,-0.235,-0.53,GVA hardly moved
+TLG32,Solihull,81,2018,jobs up,4000,27000,176,-0.052,0,0.459,0.801,0.959,mostly the same year
+TLG36,Dudley,71,2018,jobs down,1750,1250,49,0.171,0,0.325,0.457,0.36,mostly the same year
+TLG36,Dudley,81,2018,jobs down,8000,1000,86,0.073,0,0.279,0.998,1.09,mostly the year after
+TLG37,Sandwell,94,2018,jobs down,5000,3000,437,0.117,0,-0.024,1,1.101,mostly the year after
+TLG37,Sandwell,DE,2018,jobs down,5635,2430,559,0.089,0,-0.061,0.05,0.16,GVA hardly moved
+TLG38,Walsall,71,2018,jobs down,1000,500,23,0.124,0,0.017,0.152,0.099,GVA hardly moved
+TLH21,Luton,65-66,2018,jobs down,800,300,25,-1.655,0,-0.178,-0.593,0.228,mostly the same year
+TLH35,West Essex,DE,2018,jobs up,815,1620,114,-0.116,0,0.058,-0.16,0.327,GVA hardly moved
+TLI33,Kensington & Chelsea and Hammersmith & Fulham,77,2018,jobs up,475,1000,63,-0.09,0,-0.188,-0.407,-0.415,mostly the same year
+TLI41,Hackney and Newham,55,2018,jobs up,1900,3000,124,-0.1,0,0.331,0.718,-1.394,mostly the year after
+TLI54,Enfield,55,2018,jobs down,1500,1000,48,0.354,0,-0.513,0.014,1.922,GVA hardly moved
+TLI72,Brent,81,2018,jobs up,2500,4000,54,-0.426,0,-0.255,-0.201,-0.456,GVA hardly moved
+TLJ27,West Sussex (South West),69,2018,jobs up,2050,3200,73,-0.138,0,0.286,0.103,0.865,GVA hardly moved
+TLJ32,Southampton,61-63,2018,jobs down,3375,2200,206,1.042,0,0.24,0.676,1.441,mostly the year after
+TLJ37,North Hampshire,94,2018,jobs up,1925,4525,159,0.209,0,-0.359,0.354,0.947,mostly the year after
+TLK11,"Bristol, City of",53,2018,jobs down,2250,1250,112,-0.2,0,0.016,0.457,0.566,mostly the year after
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",41,2018,jobs up,5050,7750,703,0.132,0,-0.032,-0.426,-0.111,mostly the same year
+TLK13,Gloucestershire CC,41,2018,jobs up,4300,7000,403,-0.06,0,-0.022,0.049,0.106,GVA hardly moved
+TLK14,Swindon,65-66,2018,jobs up,2300,3500,561,-0.258,0,0.541,0.361,0.584,mostly the same year
+TLK24,"Bournemouth, Christchurch and Poole",41,2018,jobs up,2250,4000,194,-0.036,0,-0.342,-0.483,-0.18,mostly the year after
+TLK25,Dorset,41,2018,jobs up,2500,4000,205,0.002,0,-0.032,-0.092,0.265,GVA hardly moved
+TLK25,Dorset,65-66,2018,jobs down,1265,710,13,-0.013,0,0.374,0.321,1.352,mostly the same year
+TLK41,Plymouth,41,2018,jobs up,900,1500,81,0.344,0,0.162,-0.153,0.413,GVA hardly moved
+TLK43,Devon CC,52,2018,jobs up,1970,2980,24,0.032,0,0.358,1.285,1.94,mostly the year after
+TLL11,Isle of Anglesey,AB,2018,jobs down,2315,1320,58,-0.44,0,-0.08,0.313,-0.17,mostly the year after
+TLL11,Isle of Anglesey,P,2018,jobs up,1500,2250,71,-0.036,0,0.472,0.857,-0.137,mostly the same year
+TLL14,South West Wales,AB,2018,jobs down,19590,10850,348,0.021,0,-0.295,0.143,-0.116,GVA hardly moved
+TLL18,Swansea,69,2018,jobs up,1250,2000,73,-0.092,0,0.271,0.066,-0.176,GVA hardly moved
+TLL18,Swansea,AB,2018,jobs up,315,875,13,0.127,0,0.114,-0.04,0.188,GVA hardly moved
+TLL21,Monmouthshire and Newport,65-66,2018,jobs up,1035,1625,12,1.5,0,-0.005,0.23,0.03,GVA hardly moved
+TLL21,Monmouthshire and Newport,AB,2018,jobs down,3500,2000,49,-0.136,0,-0.388,0.293,0.025,mostly the year after
+TLL22,Cardiff and Vale of Glamorgan,42,2018,jobs up,750,1350,91,-0.461,0,0.016,0.279,-0.006,mostly the year after
+TLL23,Flintshire and Wrexham,AB,2018,jobs down,3420,2165,112,0.172,0,-0.224,0.008,-0.688,GVA hardly moved
+TLM77,"Perth and Kinross, and Stirling",61-63,2018,jobs up,1795,3010,107,-0.009,0,0.275,0.569,0.738,mostly the year after
+TLM78,West Lothian,46,2018,jobs down,5000,3500,239,-0.015,0,0.594,1.348,1.563,mostly the year after
+TLC11,Hartlepool and Stockton-on-Tees,81,2019,jobs down,2250,1250,21,-0.503,0,-0.354,-0.164,0.574,GVA hardly moved
+TLD34,Greater Manchester South West,68,2019,jobs down,9000,6000,852,-0.068,0,0.205,0.363,0.308,mostly the same year
+TLD36,Greater Manchester North West,68,2019,jobs down,4250,2750,306,-0.379,0,0.351,0.497,0.152,mostly the same year
+TLD74,Wirral,81,2019,jobs down,2000,1000,13,-0.426,0,0.396,0.544,-0.02,mostly the same year
+TLE41,Bradford,72-73,2019,jobs down,800,225,27,0.019,0,0.005,-0.055,-0.267,GVA hardly moved
+TLG12,Worcestershire CC,82,2019,jobs up,6850,11800,332,0.066,0,0.743,1.296,0.424,mostly the same year
+TLG23,Stoke-on-Trent,46,2019,jobs down,7000,4000,181,0.198,0,0.357,0.138,-0.113,GVA hardly moved
+TLG23,Stoke-on-Trent,49-51,2019,jobs up,2020,4515,79,-0.138,0,0.037,0.611,1.017,mostly the year after
+TLG23,Stoke-on-Trent,69,2019,jobs down,1500,1000,60,-0.508,0,0.002,0.412,0.835,mostly the year after
+TLG23,Stoke-on-Trent,82,2019,jobs up,900,1500,21,0.485,0,0.455,1.81,2.055,mostly the year after
+TLG37,Sandwell,77,2019,jobs down,1500,900,87,-0.207,0,0.218,0.796,0.363,mostly the year after
+TLH31,Southend-on-Sea,82,2019,jobs up,1000,1750,23,-0.554,0,0.365,-0.404,-0.354,mostly the same year
+TLH37,Essex Thames Gateway,CH,2019,jobs down,2875,1565,123,-0.288,0,0.252,0.503,0.515,mostly the same year
+TLI31,Camden and City of London,CA,2019,jobs up,910,1475,101,-0.599,0,0.345,2.133,2.049,mostly the year after
+TLI43,Haringey and Islington,52,2019,jobs up,1250,2100,112,-0.198,0,1.037,2.111,1.38,mostly the year after
+TLI52,Barking & Dagenham and Havering,55,2019,jobs down,1650,650,58,0.278,0,-0.061,1.342,1.174,mostly the year after
+TLI62,Croydon,64,2019,jobs up,900,1500,135,1.591,0,3.177,4.067,4.901,mostly the same year
+TLI72,Brent,58-60,2019,jobs down,1875,1225,201,0.501,0,0.154,0.41,1.416,mostly the year after
+TLI72,Brent,77,2019,jobs up,1000,1500,132,0.074,0,0.491,-0.587,-0.491,mostly the same year
+TLJ32,Southampton,CM,2019,jobs up,750,1250,37,-0.154,0,-0.147,0.382,0.548,mostly the year after
+TLK12,"Bath and North East Somerset, North Somerset and South Gloucestershire",69,2019,jobs up,3050,5500,163,0.003,0,0.125,0.225,0.472,GVA hardly moved
+TLK13,Gloucestershire CC,69,2019,jobs up,3625,6000,257,-0.018,0,0.175,-0.041,0.382,GVA hardly moved
+TLK14,Swindon,O,2019,jobs down,4000,2500,183,0.123,0,0.52,0.431,0.415,mostly the same year
+TLK30,Cornwall and Isles of Scilly,69,2019,jobs up,2000,3500,86,0.08,0,-0.298,-0.766,0.269,mostly the same year
+TLL17,Bridgend and Neath Port Talbot,86,2019,jobs down,9500,5750,328,0.009,0,0.25,0.292,0.446,mostly the same year
+TLL22,Cardiff and Vale of Glamorgan,CI-CJ,2019,jobs up,1160,1815,141,0.065,0,0.355,0.264,0.585,mostly the same year
+TLC11,Hartlepool and Stockton-on-Tees,42,2020,jobs down,1500,825,74,0.013,0,0.312,-0.215,,GVA hardly moved
+TLC12,South Teesside,52,2020,jobs down,1750,1000,75,0.22,0,-0.447,-0.272,,mostly the year after
+TLC13,Darlington,61-63,2020,jobs up,950,2550,278,0.342,0,-0.197,0.042,,GVA hardly moved
+TLC14,Durham,CK-CL,2020,jobs down,7500,4250,473,0.148,0,0.208,0.445,,mostly the year after
+TLC22,Tyneside,82,2020,jobs up,9050,13750,211,-0.13,0,-0.814,-0.426,,mostly the year after
+TLD33,Manchester,42,2020,jobs down,1500,1000,222,0.17,0,-0.524,-1.285,,mostly the same year
+TLD41,Blackburn with Darwen,61-63,2020,jobs up,1000,1800,103,0.121,0,-0.074,0.294,,mostly the year after
+TLE22,North Yorkshire CC,90-91,2020,jobs down,2900,1550,40,0.541,0,1.161,0.482,,mostly the same year
+TLE32,Sheffield,77,2020,jobs up,1000,1500,138,0.433,0,0.001,0.068,,GVA hardly moved
+TLE44,Calderdale and Kirklees,53,2020,jobs up,1250,1850,89,-0.239,0,-0.102,-0.599,,mostly the same year
+TLE44,Calderdale and Kirklees,71,2020,jobs down,4000,2400,53,0.076,0,0.292,-0.712,,mostly the same year
+TLE44,Calderdale and Kirklees,90-91,2020,jobs down,1325,650,9,0.36,0,0.818,0.428,,mostly the same year
+TLE44,Calderdale and Kirklees,CI-CJ,2020,jobs down,1625,1050,111,0.329,0,-0.152,-0.071,,GVA hardly moved
+TLE45,Wakefield,77,2020,jobs up,1000,1500,100,0.184,0,-0.232,-0.201,,GVA hardly moved
+TLF22,Leicestershire CC and Rutland,42,2020,jobs up,1275,2200,175,-0.121,0,0.125,-0.322,,mostly the same year
+TLF24,West Northamptonshire,CB,2020,jobs down,1440,695,32,0.398,0,0.891,0.498,,mostly the same year
+TLF25,North Northamptonshire,CB,2020,jobs down,1875,770,51,0.345,0,0.757,0.718,,mostly the same year
+TLG13,Warwickshire CC,95,2020,jobs up,1645,2275,150,-0.157,0,0.671,0.221,,GVA hardly moved
+TLG22,Shropshire,82,2020,jobs up,1000,1500,39,0.231,0,0.395,1.662,,mostly the year after
+TLG32,Solihull,52,2020,jobs down,6000,4000,152,-0.102,0,0.749,0.828,,mostly the same year
+TLG36,Dudley,82,2020,jobs down,1500,900,26,-0.521,0,-0.388,-1.318,,mostly the same year
+TLH24,Bedford,69,2020,jobs down,1500,1000,35,-0.473,0,0.155,0.329,,mostly the year after
+TLH32,Thurrock,52,2020,jobs up,6000,11000,434,-0.041,0,0.614,0.767,,mostly the same year
+TLI44,Lewisham and Southwark,41,2020,jobs down,3750,2200,302,-0.38,0,0.79,0.942,,mostly the same year
+TLI45,Lambeth,78-80,2020,jobs down,8900,5550,167,0.043,0,0.358,-0.223,,GVA hardly moved
+TLI51,Bexley and Greenwich,82,2020,jobs down,2650,1400,63,-0.049,0,0.482,0.814,,mostly the same year
+TLI52,Barking & Dagenham and Havering,61-63,2020,jobs down,3400,2225,206,-0.118,0,0.666,1.503,,mostly the year after
+TLI52,Barking & Dagenham and Havering,CD-CG,2020,jobs down,1400,845,138,-0.481,0,-0.127,-0.163,,GVA hardly moved
+TLI61,Bromley,41,2020,jobs down,3000,1500,355,-0.111,0,-0.052,0.841,,mostly the year after
+TLI71,Barnet,45,2020,jobs down,2500,1500,50,0.478,0,0.793,-0.02,,GVA hardly moved
+TLI73,Ealing,72-73,2020,jobs down,3075,1300,73,-0.511,0,0.544,0.463,,mostly the same year
+TLJ28,West Sussex (North East),82,2020,jobs up,3600,5250,173,-0.42,0,-0.008,0.195,,GVA hardly moved
+TLJ45,Mid Kent,42,2020,jobs up,1700,3000,174,-0.689,0,0.358,0.628,,mostly the same year
+TLK13,Gloucestershire CC,41,2020,jobs down,7850,4400,369,0.071,0,-0.056,-0.248,,GVA hardly moved
+TLK14,Swindon,65-66,2020,jobs down,3500,2000,609,-0.137,0,-0.17,0.132,,GVA hardly moved
+TLK15,Wiltshire,CM,2020,jobs down,3950,2400,178,-0.043,0,0.093,-0.372,,mostly the same year
+TLK43,Devon CC,65-66,2020,jobs down,2735,1825,229,0.14,0,0.414,0.648,,mostly the same year
+TLL11,Isle of Anglesey,P,2020,jobs down,2500,1500,60,0.304,0,0.787,0.77,,mostly the same year
+TLL22,Cardiff and Vale of Glamorgan,81,2020,jobs down,5600,3500,42,0.136,0,2.519,2.768,,mostly the same year
+TLM75,City of Edinburgh,81,2020,jobs up,7000,20000,187,-0.043,0,0.341,0.447,,mostly the same year
+TLM77,"Perth and Kinross, and Stirling",82,2020,jobs down,2600,1250,145,-0.373,0,0.464,0.349,,mostly the same year
+TLM78,West Lothian,78-80,2020,jobs down,4100,2005,54,-0.158,0,-0.415,0.013,,GVA hardly moved
+TLM84,North Lanarkshire,CH,2020,jobs up,1300,2250,98,0.039,0,-0.151,0.165,,GVA hardly moved
