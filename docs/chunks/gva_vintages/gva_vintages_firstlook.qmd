@@ -1,0 +1,380 @@
+---
+title: "One number, eight values"
+subtitle: "First look: how ONS's regional GVA changes between editions, and what company accounts say about it"
+author: "Drafted by Claude Code (Claude Opus 5.5) for Dan Olner"
+date: 2026-11-23
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    output-file: gva_vintages_firstlook.html
+    embed-resources: true
+    fig-width: 8
+    fig-height: 5
+    fig-dpi: 150
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+
+suppressPackageStartupMessages({
+  library(tidyverse)
+  library(knitr)
+  library(arrow)
+})
+options(scipen = 999)
+
+# The scripts use paths relative to the project root; this file lives in docs/chunks/gva_vintages/.
+# Run code/gva_vintages/00_run_all.R (or scripts 01 to 16 in order) before rendering. The case results come from
+# companieshouseopen's case dig, read by 15_cases.R; its outputs are committed, so this renders without that repo
+knitr::opts_knit$set(root.dir = normalizePath('../../..'))
+```
+
+```{r}
+#| label: palette-and-data
+
+# Reference palette from the dataviz guidance, light mode, as in the lag illusion note. ONS takes the first categorical
+# slot (blue) and firms the second (orange); an earlier edition is the same blue, lighter and dashed
+ons_col <- '#2a78d6'; ons_old_col <- '#86b6ef'; firm_col <- '#eb6834'
+ink <- '#0b0b0b'; ink_2 <- '#52514e'; muted <- '#898781'; grid_col <- '#e1e0d9'; surface <- '#fcfcfb'
+
+theme_note <- function() {
+  theme_minimal(base_size = 11) +
+    theme(
+      plot.background = element_rect(fill = surface, colour = NA),
+      panel.grid.major = element_line(colour = grid_col, linewidth = 0.3),
+      panel.grid.minor = element_blank(),
+      axis.text = element_text(colour = ink_2),
+      axis.title = element_text(colour = ink_2),
+      plot.title = element_text(colour = ink, face = 'bold', size = 12),
+      plot.subtitle = element_text(colour = ink_2, size = 10),
+      plot.caption = element_text(colour = muted, size = 8, hjust = 0),
+      strip.text = element_text(colour = ink, face = 'bold', hjust = 0, size = 9.5),
+      legend.position = 'top',
+      legend.justification = 'left',
+      legend.text = element_text(colour = ink_2),
+      legend.title = element_blank()
+    )
+}
+
+out <- 'docs/chunks/gva_vintages/outputs'
+rd <- function(f) read_csv(file.path(out, f), show_col_types = FALSE)
+gbp <- function(x) paste0('£', format(round(x), big.mark = ','), 'm')
+pct <- function(x) paste0(round(100 * x), '%')
+
+editions <- c('Dec 2018', 'Dec 2019', 'May 2021', 'May 2022', 'Apr 2023', 'Apr 2024', 'Apr 2025', 'Sep 2026')
+ev <- rd('case_firm_vs_editions.csv')
+spread <- rd('spread_summary.csv')
+kinds <- read_csv('code/gva_vintages/inputs/candidate_kinds.csv', show_col_types = FALSE)
+rev <- read_parquet('local/gva_vintages/area_revisions.parquet')
+```
+
+## In short
+
+- **ONS has published nine editions of its balanced regional GVA since December 2017, and each rewrites the past.** The same year's figure for an area and industry can change by more than the size of a large firm from one edition to the next.
+- **For a local industry figure, the typical range across editions is a fifth of its value.** Take the figures for an ITL3 area (a county or city) and one of 46 industries, of £50 million or more, seen in five or more editions. Their range has a median of 19% of the latest value, and 37% have moved by more than a quarter. Most of that is local: each area's share of its industry moves by a median 15%. At region level, figures move mostly with national revisions, and a region's share of its industry moves only 3%.
+- **One edition stands out.** December 2019 made most of the largest local changes, and some of them were slips the next edition undid. It also raised UK water and sewerage GVA by about half, and moved about £25 billion of imputed rent from Wandsworth to central London.
+- **Company accounts can test some of these figures, and sometimes they say which edition is right.** The accounts of 52 companies were read, about 440 sets, for the ten cases, three new leads from the search, and firms found by searching the register.
+  - **Honda's closure** in Swindon shows in ONS's figures in the right year, at the right size.
+  - **Central London's pharmaceuticals:** September 2026 added £7.5 billion, mostly from 2020. About half of it, or 70% with research, is one firm, Vertex Pharmaceuticals (Europe): a research-coded company holding its group's intellectual property in London.
+  - **The Humber's latest 2022 is too low,** below what the firms registered there made.
+  - **Luton's airlines fit the older editions** for 2020, not the newer ones.
+- **But the biggest local figures are often not the firms they seem to be.** In Lambeth, Milton Keynes and the leasing area near Bristol, the obvious large firms make a minority of ONS's figure for their industry. And Thames Water's GVA grew by half while London's water and sewerage GVA stayed flat.
+- **What it means:** treat a single area-industry figure as uncertain by about a fifth, more in the latest year, and much more where one firm dominates. Check which edition a figure comes from.
+
+## 1. One number, eight values
+
+Each panel is one area, one industry and one year, as published in each edition. The orange line is what the firms there made, from their own accounts.
+
+```{r}
+#| label: fig-one-number
+#| fig-height: 6
+#| fig-cap: "The same year's figure, edition by edition. £ million, current prices. Orange: the firms' GVA from their accounts (Vertex's with research spending added back, as national accounts count it)."
+
+picks <- tribble(
+  ~firm_group,         ~year, ~title,                                                                ~firm_line,
+  'VW and Mercedes',   2017,  'Milton Keynes, motor trades, 2017',                                    'firm_gva',
+  'Npower and RWE',    2015,  'Swindon, energy and water, 2015',                                       'firm_gva',
+  'Shell trading',     2014,  'Lambeth, wholesale, 2014',                                              'firm_gva',
+  'Vertex',            2020,  'Camden, City and Westminster, chemicals and pharmaceuticals, 2020',    'firm_gva_research'
+)
+d1 <- picks %>% inner_join(ev, by = c('firm_group', 'year')) %>% filter(edition %in% editions) %>%
+  mutate(edition = factor(edition, editions), title = factor(title, picks$title),
+         firm = if_else(firm_line == 'firm_gva', firm_gva, firm_gva_research))
+firm_lines <- d1 %>% distinct(title, firm)
+ggplot(d1, aes(edition, ons, group = 1)) +
+  geom_hline(data = firm_lines, aes(yintercept = firm), colour = firm_col, linewidth = 0.8) +
+  geom_line(colour = ons_col, linewidth = 0.9) +
+  geom_point(colour = ons_col, size = 2.4) +
+  geom_text(aes(label = format(round(ons), big.mark = ',')), vjust = -0.9, size = 2.9, colour = ink_2) +
+  facet_wrap(~ title, ncol = 2, scales = 'free_y', labeller = label_wrap_gen(48)) +
+  scale_y_continuous(labels = scales::comma, limits = c(0, NA), expand = expansion(mult = c(0, 0.18))) +
+  labs(x = NULL, y = '£ million') +
+  theme_note() + theme(axis.text.x = element_text(angle = 45, hjust = 1, size = 8))
+```
+
+```{r}
+#| label: one-number-facts
+mk <- d1 %>% filter(firm_group == 'VW and Mercedes')
+```
+
+Milton Keynes' motor trades in 2017 have been `r gbp(max(mk$ons))` (December 2018) and `r gbp(min(mk$ons))` (April 2023), and `r gbp(mk$ons[mk$edition == 'Sep 2026'])` in the latest edition. Volkswagen Group UK and Mercedes-Benz UK, the two importers with head offices there, made `r gbp(mk$firm[1])` between them.
+
+- **Swindon:** December 2019 nearly tripled its energy and water block.
+- **Lambeth:** the same edition raised its wholesale by two-fifths, and by April 2023 about half of that had been taken back.
+- **Central London:** September 2026 multiplied its chemicals and pharmaceuticals eightfold for 2020.
+
+None of these moves came with a change in the firms.
+
+## 2. How ONS re-measures
+
+ONS publishes balanced regional GVA once a year, for every year back to 1998. Each edition is constrained to that year's national accounts (the Blue Book), so national revisions reach every area. Each can also change how value is shared between areas, re-code firms, or adopt new boundaries.
+
+| Edition | Data to | What it changed, as ONS documented it |
+|---|---|---|
+| Dec 2017 | 2016 | The first balanced GVA (NUTS1 and NUTS2 only) |
+| Dec 2018 | 2017 | Industry detail for NUTS3 areas, split using VAT turnover. Corrected twice in its first week |
+| Dec 2019 | 2018 | Blue Book 2019. The first regional GDP. No change to the balanced GVA method was documented |
+| May 2021 | 2019 | ITL codes, and quality assurance for lower-level geographies. Corrected twice |
+| May 2022 | 2020 | Pandemic subsidies |
+| Apr 2023 | 2021 | Non-market education; armed forces |
+| Apr 2024 | 2022 | A new research and development survey sample; education at ITL3 |
+| Apr 2025 | 2023 | New ITL 2025 boundaries and industry groupings. Real-terms figures corrected in October 2025 |
+| Sep 2026 | 2024 | Blue Book 2025, which reclassified pharmaceutical firms from research. First published with eight subregions suppressed; completed 13 November 2026 |
+
+: The nine editions. Sources: each edition's bulletin and data files ([the documents step](gva_vintages_documents.md)).
+
+ONS doesn't put a margin of error on these figures. Its quality guide says "it is not currently possible to define the accuracy of the estimates in terms of detailed statistical properties, for example, through their standard errors. Therefore, the reliability of the estimates is measured by the extent of revisions." It adds: "A value can be reliable (as in not revised) without being accurate." This report takes ONS at its word and measures the revisions, for areas within regions and industries within areas, where ONS's own revisions analysis stopped at regional totals.
+
+The files themselves say one more thing that matters for the cases below: "Workplace-based estimates are allocated to the region in which the economic activity takes place."
+
+::: {.callout-note collapse="true"}
+## How the editions were matched
+
+Areas changed between editions: NUTS 2013, NUTS 2016, ITL 2021 and ITL 2025. Every boundary change was checked four ways: borders compared directly, codes and names, ONS's lookups, and data totals. An area whose border changed gets no series of its own across the break, but can count inside a merged group whose outer border didn't change. That gives 167 matched ITL3 units (155 unchanged areas and 12 merged groups) and 46 industry blocks, lined up across the eight editions from December 2018 ([the search write-up](gva_vintages_search.md), sections 2 and 4).
+
+The six corrected files were compared cell by cell with the files they replaced. They did what their notices said, plus two changes nobody announced: 23 current-price cells at ITL2 in October 2025, and a sign flip in real-terms land transport in Inner London West in the completed September 2026 file.
+:::
+
+## 3. How big the revisions are
+
+### Edition by edition
+
+```{r}
+#| label: fig-by-edition
+#| fig-height: 3.6
+#| fig-cap: "Revisions to an ITL3 area's industry worth more than 5% of the area's whole GVA, by edition (balanced years only)."
+
+big <- rev %>% filter(!old_provisional, abs(rev_share) > 0.05) %>% count(edition) %>%
+  right_join(tibble(edition = editions[-1]), by = 'edition') %>% mutate(n = coalesce(n, 0L), edition = factor(edition, editions[-1]))
+ggplot(big, aes(edition, n)) +
+  geom_col(fill = ons_col, width = 0.6) +
+  geom_text(aes(label = n), vjust = -0.4, size = 3.2, colour = ink_2) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.12))) +
+  labs(x = NULL, y = 'Revisions') + theme_note()
+```
+
+An edition revises every area's figures, but most revisions are small against the area's economy. The large ones, worth more than 5% of an area's whole GVA, cluster in December 2019 and the edition after it.
+
+- **December 2019 made `r big$n[big$edition == 'Dec 2019']` of them.** It has 296 of the 415 area-industries the search picked out. 123 of those look like slips, revised one way and then back by May 2021.
+- **It moved value between places on a scale no other edition did.**
+  - About £25 billion of imputed rent (summed over the years affected) moved from Wandsworth to Camden, Westminster and the City. That cut Wandsworth's whole GVA for 2014 by 43%, with the same boundaries in both editions.
+  - About £17 billion of finance moved from Kensington and Chelsea to Tower Hamlets.
+  - It raised UK water and sewerage GVA by about half in every year.
+  - The edition's bulletin explains none of it. Blue Book 2019's change articles, which might cover the water revision, haven't been read yet.
+- **Apart from May 2021, which mostly undid December 2019, September 2026 made the most.** The largest is the pharmaceuticals reclassification (section 5). Another is a move of about £6 billion of machinery between two Essex areas, which no document mentions.
+
+### How far a typical figure moves
+
+```{r}
+#| label: tbl-spread
+sp <- spread %>% filter(!(what == 'whole area' & measure == 'share')) %>%
+  mutate(lvl = c(`1` = 'Region (ITL1)', `2` = 'Subregion (ITL2)', `3` = 'Local area (ITL3)')[as.character(level)],
+         row = case_when(what == 'whole area' ~ paste(lvl, '— whole area'),
+                         measure == 'value' ~ paste(lvl, '— one industry'),
+                         TRUE ~ paste(lvl, '— one industry, its share of the UK industry'))) %>%
+  arrange(level, desc(what == 'one industry'), desc(measure == 'value'))
+kable(sp %>% transmute(Figure = row, Figures = format(figures, big.mark = ','), Median = pct(median), `90th percentile` = pct(p90),
+                       `Moved more than 10%` = pct(over_10), `More than 25%` = pct(over_25), `More than 50%` = pct(over_50)),
+      align = 'lrrrrrr',
+      caption = 'The range of each figure across the editions that publish it as a balanced year, as a share of its latest value. Figures of £50 million or more seen in at least five of the eight editions from December 2018.')
+l3 <- spread %>% filter(level == 3, what == 'one industry')
+```
+
+This is the nearest thing to a margin of error the data allow. It isn't sampling error: it's how much ONS itself has changed its mind.
+
+- **Local industry figures move by about a fifth.** The median range is `r pct(l3$median[l3$measure == 'value'])`, and `r pct(l3$over_25[l3$measure == 'value'])` have moved by more than a quarter.
+- **At local level, most of the movement is local.** An area's share of its industry, which national revisions don't touch, moves by a median `r pct(l3$median[l3$measure == 'share'])`. At region level the share moves only 3%: a region's industry figures move mostly because the national figure did.
+- **Whole areas are steadier,** at a median 7% for local areas and 2% for regions. Revisions within an area partly cancel out.
+- **Some industries move much more than others.** At ITL3, metals, membership organisations and finance have median ranges of 39–69%. Imputed rent, health and retail move least, at 7–10% ([`spread_by_block.csv`](outputs/spread_by_block.csv)).
+
+### The provisional year
+
+Each edition's latest year is provisional, as the files say. ONS's documents describe how it's estimated: the year before is rolled forward with national growth. The search scored it separately. Its sharpest failure was the April 2023 edition's air transport for 2021, which was negative in every region. That was a national figure shared out to the regions, and a year later it was positive everywhere ([the documents step](gva_vintages_documents.md)).
+
+## 4. The kinds of change
+
+The 74 largest candidates from the search were sorted by hand, using the editions' documents, BRES jobs and GVA per job.
+
+```{r}
+#| label: tbl-kinds
+kind_label <- c('booking rule' = 'Booking rule', 'allocation rule' = 'Allocation rule', 'ONS error' = 'ONS slip, later undone',
+                'method change' = 'Method change', 'real event' = 'Real event', 'real (capital-heavy)' = 'Real, capital-heavy')
+what_it_is <- c('booking rule' = "Who counts as the producer, or which industry: value booked where a firm's head office or intellectual property is",
+                'allocation rule' = "Which area gets a firm's value: shared between its sites, often by register employment",
+                'ONS error' = 'A revision one way, reversed in the next edition. All from December 2019',
+                'method change' = "An edition-wide change: December 2019's London reallocation, agriculture, the public sector",
+                'real event' = 'Something happened: a plant opened or closed',
+                'real (capital-heavy)' = 'High value per worker that is real: a paper mill, a port')
+example <- c('booking rule' = 'Vertex in central London; Shell in Lambeth',
+             'allocation rule' = 'The Humber refineries; Heathrow, where 23,000 jobs moved between boroughs on the register',
+             'ONS error' = 'Lancashire machinery, moved from Mid to East Lancashire and back',
+             'method change' = "Wandsworth's imputed rent, December 2019",
+             'real event' = "Honda's Swindon plant",
+             'real (capital-heavy)' = 'Isle of Anglesey transport')
+kt <- kinds %>% count(kind) %>% arrange(desc(n))
+kable(kt %>% transmute(Kind = kind_label[kind], Sorted = n, `What it is` = what_it_is[kind], Example = example[kind]),
+      caption = 'The kinds of change among the 74 largest candidates, sorted by hand.')
+```
+
+- **Most of the biggest changes can't be tested with company accounts.** They're ONS's slips and method changes, and they belong in any account of how reliable these figures are.
+- **Booking is the commonest kind that accounts can test.** These are areas with a firm's head office or trading arm, where GVA per job is several times Great Britain's for the industry.
+- **Real events are few.**
+
+## 5. The cases, against company accounts
+
+For ten cases and four leads from the search, the firms' own accounts were read: every year where they mattered, 2009–2025. Most file on paper, so the PDFs were read by OCR, and the figures by Claude Haiku, then checked:
+
+- every figure against the text it came from;
+- each year against the next year's comparative column;
+- each lead firm's key years against the page images by hand.
+
+GVA from accounts is operating profit, less gains on disposals and revaluations of hedges, plus staff costs, depreciation, amortisation and impairment.
+
+```{r}
+#| label: fig-cases
+#| fig-height: 8.5
+#| fig-cap: "Firms' GVA from their accounts (orange) against ONS's figure for their area and industry in the latest edition (blue) and an earlier one (light blue, dashed). £ million, current prices."
+
+panels <- tribble(
+  ~firm_group,                                    ~old,       ~from, ~to,  ~title,
+  'Honda',                                        'Apr 2025', 2011,  2024, "Honda: Swindon machinery (earlier: Apr 2025)",
+  'Vertex',                                       'Apr 2025', 2012,  2024, "Vertex: central London chemicals and pharmaceuticals (earlier: Apr 2025)",
+  'Airlines',                                     'Apr 2023', 2018,  2022, "easyJet, TUI Airways, Wizz Air UK: Luton transport (earlier: Apr 2023)",
+  'Refiners and chemicals firms',                 'Apr 2025', 2018,  2024, "Refiners and chemicals firms: North and NE Lincolnshire (earlier: Apr 2025)",
+  'VW and Mercedes',                              'Apr 2024', 2014,  2024, "VW and Mercedes-Benz UK: Milton Keynes motor trades (earlier: Apr 2024)",
+  "Thames Water (London's water and sewerage)",   'Dec 2018', 2012,  2024, "Thames Water: London water and sewerage (earlier: Dec 2018)"
+)
+lv <- c('ONS, latest (Sep 2026)', 'ONS, earlier edition', "Firms' accounts", "Firms' accounts, with research")
+dp <- panels %>% inner_join(ev, by = 'firm_group', relationship = 'many-to-many') %>% filter(year >= from, year <= to)
+ons_lines <- dp %>% filter(edition == 'Sep 2026' | edition == old) %>%
+  transmute(title, year, value = ons, series = if_else(edition == 'Sep 2026', lv[1], lv[2]))
+firm_l <- dp %>% distinct(title, firm_group, year, firm_gva, firm_gva_research, complete) %>% filter(!is.na(firm_gva), coalesce(complete, FALSE))
+firm_lines <- bind_rows(firm_l %>% transmute(title, year, value = firm_gva, series = lv[3]),
+                        firm_l %>% filter(firm_group == 'Vertex') %>% transmute(title, year, value = firm_gva_research, series = lv[4]))
+dd <- bind_rows(ons_lines, firm_lines) %>% mutate(series = factor(series, lv), title = factor(title, panels$title))
+ggplot(dd, aes(year, value, colour = series, linetype = series)) +
+  geom_hline(yintercept = 0, colour = muted, linewidth = 0.3) +
+  geom_line(linewidth = 0.85) +
+  facet_wrap(~ title, ncol = 2, scales = 'free', labeller = label_wrap_gen(46)) +
+  scale_colour_manual(values = setNames(c(ons_col, ons_old_col, firm_col, firm_col), lv), drop = FALSE) +
+  scale_linetype_manual(values = setNames(c('solid', '22', 'solid', '22'), lv), drop = FALSE) +
+  scale_x_continuous(breaks = scales::breaks_pretty(4)) +
+  scale_y_continuous(labels = scales::comma) +
+  labs(x = NULL, y = '£ million') + theme_note() +
+  guides(colour = guide_legend(nrow = 2), linetype = guide_legend(nrow = 2))
+```
+
+| Case | Firms read | What the accounts say |
+|---|---|---|
+| Swindon, machinery | Honda; BMW (UK) Manufacturing | Honda's closure shows in 2021, at its size (£273 million). Afterwards BMW is flat, which backs September 2026's flat block, not April 2025's rebound of £340 million |
+| Central London, pharmaceuticals | Vertex Pharmaceuticals (Europe) | Half of September 2026's £7.5 billion addition, 70% with research, and the timing fits (correlation 0.73). A research-coded firm moved into pharmaceuticals, with its value booked in London, not at its Oxford research centre |
+| Cambridgeshire, Cheshire East and GSK's areas, pharmaceuticals | AstraZeneca, GSK | The places fit. The size fits only if research counts as output. The timing fits neither firm: ONS's addition is roughly steady while AstraZeneca's GVA nearly triples and GSK's is flat |
+| Luton, air transport | easyJet, TUI Airways, Wizz Air UK | The airlines' GVA fell by two-thirds in 2020. The older editions had Luton falling 59–65%; from April 2024 it rises by a fifth |
+| North and North East Lincolnshire, petroleum and chemicals | Phillips 66, Prax Lindsey; 17 chemicals firms | In 2022 the firms registered there made £1,645 million. The latest edition has the whole block at £1,459 million, so its cut went too far; April 2025's £1,900 million fits |
+| Milton Keynes, motor trades | Volkswagen Group UK, Mercedes-Benz UK | Flat through 2020–2022. Neither April 2024's halving of 2021 nor April 2025's doubling of 2022 is in their accounts |
+| Lambeth, wholesale | Shell's three trading companies | A tenth to two-fifths of the block, with about half its jobs. In 2020 and 2022 ONS moves the other way, or by more than Shell's whole GVA |
+| Near Bristol, rental and leasing | ALD Automotive, Ford Fleet; Motability | ALD grows with the block but is 12–30% of it; the 2011–2012 step isn't in its accounts |
+| Cheshire West, research | Shell Research | The £520 million fall in 2015 isn't in its accounts |
+| Swindon, energy and water | Npower, RWE Generation UK | Near December 2018's level, not December 2019's. The firm behind the block isn't found |
+| London, water and sewerage | Thames Water | The company's GVA grew by half (£1.2 billion to £1.8 billion); London's measured industry stayed flat, sliding from 117% of the company's GVA to 69% |
+| Southampton, cruise lines | Carnival | Can't be tested: the filings are Carnival plc's worldwide accounts |
+
+: What each case found. Detail: [pharmaceuticals](gva_vintages_case_pharma.md) and [the other cases](gva_vintages_case_others.md).
+
+**What the cases show.**
+
+1. **When a large firm stops, ONS's area series drops by about its GVA, in the right year.** Honda is the clearest case.
+2. **Accounts can sometimes say which edition is right.** This applies to Luton's 2020, the Humber's 2022, Swindon's machinery after Honda, and Milton Keynes, where no edition's swing fits. Each answer is a specific question for ONS.
+3. **Booked value goes where the booking is.** Vertex's value landed in Westminster, where it's registered and holds its intellectual property, not in Oxfordshire, where most of its staff work. That fits ONS's rule of placing value where activity takes place only if holding intellectual property counts as the activity.
+4. **The obvious firm is often a minority of the figure.** In Lambeth, Milton Keynes and the leasing area, the firms that seemed to explain the high GVA per job make a minority of it.
+5. **A big firm and its measured industry can part ways.** Thames Water grew while London's measured water industry stayed flat, and one edition raised the whole UK industry by half.
+6. **Year to year, the fit is usually poor.** Only Vertex (0.73) and Honda (0.61) have same-year correlations above 0.6 over eight or more years. There's no sign that a lag improves the fit.
+
+::: {.callout-note collapse="true"}
+## How the accounts were read and checked
+
+The case dig is in the companieshouseopen repo (`analysis/gva_vintage_cases/`). For each case, companies were chosen from the case checks, the register (companies registered in the area with a SIC code in the industry) and large paper filers whose accounts name a place in the area. Their accounts came from Companies House as PDFs. Pages with no usable text layer were read by OCR (tesseract). Claude Haiku pulled out the figures from the statements and notes.
+
+- **Every figure was looked for in the text it was sent.** About 96% were found as printed. The misses are mostly OCR misreading a digit, or Thames Water's very long scans.
+- **Each year's figures were compared with the next year's comparative column.** Differences of more than 5% were listed and checked.
+- **Each lead firm's key years were checked against the page images by hand.** Corrections are entered in `overrides.csv`, each with its reason, and the checks are listed in `hand_checks.csv`.
+
+**GVA from accounts** is operating profit, less gains on disposals, plus staff costs, depreciation, amortisation and impairment, at the ECB's annual average exchange rates. Years ending January to June count in the calendar year before. Adjustments, each found by checking a case:
+
+- dividends or investment income printed above operating profit are taken out;
+- depreciation of assets leased out to customers is added where it's shown apart;
+- staff costs that are a recharge from another case company count once, at the employer;
+- revaluations of hedges (fair-value movements on derivatives) inside operating profit are taken out.
+
+Two points of definition are noted rather than adjusted:
+
+- **furlough income,** which national accounts count as a subsidy;
+- **depreciation on leased assets under IFRS 16** from 2019, where national accounts count a lessee's lease payments as purchases.
+
+**With research** adds research spending back, as national accounts do. It's an upper bound, because research one company buys from another is counted at the seller.
+:::
+
+## 6. A year late
+
+In two of the cases, Cheshire West and Heathrow, ONS's GVA moved about a year after the jobs did. Tested across every area and industry, that holds in market industries, partly:
+
+- Where GVA follows a step in BRES jobs, about 43% of the move shows in the step year, against about 72% if value tracked the work.
+- In public services, which ONS places by BRES employees directly, it's on time.
+
+The likely route is the business register: survey value is shared between a firm's sites by register employment, and if the register used for a year holds the year before's employment, value follows jobs a year late. No document says so.
+
+The lag creates an illusion. In the year jobs move, GVA per job spikes in the area they left and dips in the one they went to. Averaging over three years removes most of it ([the lag illusion note](gva_vintages_lag_illusion.html), [the jobs lag write-up](gva_vintages_jobs_lag.md)).
+
+## 7. What it means for using regional GVA
+
+- **Treat a single local industry figure as uncertain by about a fifth.** That's the median range across editions; for more than a third of figures it's over a quarter. Whole local areas are steadier, at about 7%, and regions' industries mostly move with national revisions.
+- **Don't read the latest year as settled.** It's provisional, rolled forward from national growth, and has been badly wrong.
+- **Check the edition.** December 2019 rewrote much of London and moved large amounts between neighbouring areas. A study using that edition alone would have reached conclusions a later edition undoes.
+- **Where one firm dominates an area's industry, the figure is about the firm's books.** GVA per job there measures where value is booked (intellectual property, a head office, a trading arm), not local productivity. Vertex's value landed in Westminster at about £2 million per employee, while most of its staff work in Oxford.
+- **Average GVA per job over two or three years** where jobs have moved, because of the one-year lag.
+- **Company accounts can check some figures.** They're public, and with OCR and careful reading they can test real events and booking rules, and sometimes choose between editions. They can't test method changes or ONS's slips.
+
+## 8. Limits
+
+- **Accounts GVA isn't national accounts GVA.** It leaves out research spending unless added back. It includes some things national accounts don't, such as lease depreciation from 2019 and furlough income where it's shown as income. And it treats fines as costs. Each is noted where it matters.
+- **A company's accounts don't say where its value is.** Firms with several sites (BMW, Thames Water, AstraZeneca) don't split their value by site, so only the whole company can be compared, and the area's share is a judgement.
+- **The register searches only see companies registered in an area since 2018,** or large paper filers whose accounts name it. Firms dissolved earlier, and firms registered elsewhere with staff in the area, can be missed. Cheshire West's 2014 closure is one.
+- **Figures were read by OCR and a language model.** They were checked against their text, against the next year's accounts, and by hand for each lead firm's key years, but not every figure was checked by hand.
+- **Current prices only at ITL3.** Real-terms series couldn't be rebuilt for merged groups, so this report uses current prices throughout.
+- **No contact with ONS yet.** The questions this raises are listed in the case write-ups. Firm names come from the companies' own accounts; anything else about the firms is marked unchecked in the write-ups.
+
+::: {.callout-note collapse="true"}
+## Sources and code
+
+- ONS, Regional gross value added (balanced) by industry: all ITL regions, every edition from December 2017 to September 2026, and the bulletins, QMIs and method papers ([the documents step](gva_vintages_documents.md)).
+- Business Register and Employment Survey (BRES), from Nomis.
+- Companies House accounts, filing histories and register, through the companieshouseopen repo.
+- Code: `code/gva_vintages/` (scripts 01 to 16, run by `00_run_all.R`), and companieshouseopen's `analysis/gva_vintage_cases/`.
+- The work, step by step: [the plan](gva_vintages_plan.md), [the search](gva_vintages_search.md), [the case checks](gva_vintages_case_checks.md), [pharmaceuticals](gva_vintages_case_pharma.md), [the other cases](gva_vintages_case_others.md) and [the work log](gva_vintages_worklog.md).
+:::

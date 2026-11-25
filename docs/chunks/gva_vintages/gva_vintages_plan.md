@@ -313,7 +313,7 @@ Following the repo's pattern (code in `code/`, downloads and caches in gitignore
 | `functions_geography.R` | The border comparison (the new `intersect_makelookup`), the grouping, and its tests. **Built** |
 | `functions_documents.R` | Wayback listing and download, page and PDF text, version comparison, the quotation check. **Built** (no LLM reading form yet: the documents were read directly, with every quotation checked by code) |
 | `01_download.R` | All 15 files, with retries (ONS rate-limits), plus the geography lookups. **Built** |
-| `02_read_all.R` | Every table of every file into one long Parquet table; a table of what each file holds. **Built**; the notes sheets still to add |
+| `02_read_all.R` | Every table of every file into one long Parquet table; a table of what each file holds. **Built**, with the notes sheets (`ons_notes.csv`, read 23 November 2026) |
 | `03_bres.R` | BRES jobs from Nomis by local authority, ITL3 and Great Britain. **Built** (added for the case checks) |
 | `04_case_checks.R` | The ten cases: jobs, GVA per job, the finer industry split. **Built** |
 | `05_corrections.R` | Each corrected file against the one it replaced. **Built** |
@@ -327,13 +327,14 @@ Following the repo's pattern (code in `code/`, downloads and caches in gitignore
 | `13_within_edition.R` | Through-time scores, including GVA per job against Great Britain (from `03_bres.R`), using three-year averages for GVA per job. **Built** |
 | `14_candidates.R` | The ranked list with rule-made descriptions, suggested kinds, mirror partners, and kinds sorted by hand (`inputs/candidate_kinds.csv`, 74 candidates, 19 November 2026). **Built** |
 | `15_cases.R` | Reads the firms' GVA from companieshouseopen's case dig (`analysis/gva_vintage_cases/` there, read-only), and compares it with ONS's series for the areas in `inputs/case_areas.csv`, in every edition, with research spending added back as national accounts do, and a same-year and next-year shape test. **Built** 19 November 2026; pharmaceuticals first, then the other nine cases |
-| `00_run_all.R` | Runs everything in order and renders the report. **Built** (renders the lag illusion report so far; `REFRESH <- TRUE` reruns cached steps) |
+| `16_spread.R` | How far each figure moves across editions, for the report's margin of error. **Built** 23 November 2026 |
+| `00_run_all.R` | Runs everything in order and renders the reports. **Built** (renders the main report and the lag illusion note; `REFRESH <- TRUE` reruns cached steps) |
 | `README.md` | Scripts, data and how to run |
 
 - Report: `docs/chunks/gva_vintages/gva_vintages_firstlook.qmd`, rendered to HTML beside it. Written for a lay reader, methods in folded notes, like the Southampton report.
 - Committed outputs in `docs/chunks/gva_vintages/outputs/`: the area lookup with each area's overlap shares and whether it was rejected, the revision summary by edition, the candidate list, the corrections comparison, the methods timeline and the table of cautions.
 - The downloaded documents stay in `local/`. The committed tables hold short quotations with their addresses and capture dates.
-- A work log beside the plan, as the IMD chunk has.
+- A work log beside the plan, as the IMD chunk has: [gva_vintages_worklog.md](gva_vintages_worklog.md) (from 23 November 2026).
 
 **In companieshouseopen:** the case digging (`analysis/gva_vintage_cases/`), because it needs that project's database, API key and OCR set-up. It writes small tables of firm GVA by year to its `local/reports/`, which this repo reads, as the tradeable jobs chunk already does. Without those files the report still renders, with the case sections left out.
 
@@ -351,7 +352,7 @@ Following the repo's pattern (code in `code/`, downloads and caches in gitignore
 
 Earlier versions of this list gave each step in working days. Those figures weren't measured, and didn't say whose time they were, so they've gone. Time is now given as measured machine time, a rough figure for Claude's session time, and what needs Dan's checking.
 
-1. Download and read everything; corrections comparison. **Done**, apart from the notes sheets.
+1. Download and read everything; corrections comparison. **Done** (the notes sheets on 23 November 2026).
 2. Geography: the lookup, the border check with its tests, data checks, the real-terms test. **Done.**
 3. The documents: fetch, compare, read, check. **Done** ([gva_vintages_documents.md](gva_vintages_documents.md)).
 4. Scores and the ranked list. **Done** ([gva_vintages_search.md](gva_vintages_search.md)).
@@ -359,8 +360,8 @@ Earlier versions of this list gave each step in working days. Those figures were
 6. Case plans for Dan to pick from. **Done** ([gva_vintages_case_plans.md](gva_vintages_case_plans.md)).
 7. Case digging in companieshouseopen (`analysis/gva_vintage_cases/`). **Done** 19 November 2026 for the ten cases and three new leads: [gva_vintages_case_pharma.md](gva_vintages_case_pharma.md) and [gva_vintages_case_others.md](gva_vintages_case_others.md).
    - **Next:** register searches for the firms not yet found, which need companieshouseopen's database, then a second dig.
-8. Report.
-   - **Machine time:** minutes to render.
+8. Report. **Drafted** 23 November 2026: [gva_vintages_firstlook.qmd](gva_vintages_firstlook.qmd), rendered beside it.
+   - **Machine time:** under a minute to render (7 seconds).
    - **Claude's session time:** roughly one or two sessions.
    - **What needs Dan:** reading it, deciding what goes public (firm names included), and which questions go to ONS.
 

@@ -1,0 +1,93 @@
+level,what,block,measure,figures,median,p75,p90,over_10,over_25,over_50,name
+3,one industry,B3-06,share,2322,0.698,0.968,1.804,0.881,0.791,0.634,Manufacture of basic and fabricated metal products
+3,one industry,B3-24,share,2885,0.352,0.684,1.317,0.889,0.64,0.347,Financial and insurance activities
+3,one industry,B3-09,share,2240,0.307,0.529,0.806,0.844,0.6,0.276,31-32+33
+3,one industry,B3-01,share,1468,0.28,0.464,0.737,0.888,0.567,0.221,"Agriculture, forestry and fishing; mining and quarrying"
+3,one industry,B3-05,share,2876,0.265,0.455,0.693,0.866,0.525,0.204,"Manufacture of petroleum, chemicals and other minerals"
+3,one industry,B3-10,share,3107,0.251,0.454,0.766,0.782,0.502,0.214,"Electricity, gas, water; sewerage and waste management"
+3,one industry,B3-08,share,2364,0.222,0.438,0.767,0.783,0.451,0.209,Manufacture of machinery and transport equipment
+3,one industry,B3-34,share,1647,0.212,0.348,0.584,0.781,0.412,0.145,Office administration and business support activities
+3,one industry,B3-12,share,2388,0.202,0.366,0.511,0.75,0.413,0.111,Civil engineering
+3,one industry,B3-41,share,1903,0.201,0.349,0.487,0.761,0.405,0.095,Gambling and betting; sports and recreation activities
+3,one industry,B3-11,share,2910,0.198,0.323,0.502,0.709,0.384,0.101,Construction of buildings
+3,one industry,B3-29,share,1585,0.193,0.312,0.506,0.832,0.36,0.104,Research and development; advertising and market research
+3,one industry,B3-13,share,3423,0.184,0.321,0.47,0.689,0.361,0.083,Specialised construction activities
+3,one industry,B3-45,share,74,0.184,0.328,0.512,0.824,0.392,0.108,Activities of households
+3,one industry,B3-07,share,2062,0.182,0.303,0.465,0.716,0.325,0.076,"Manufacture of electronic, optical and electrical products"
+3,one industry,B3-42,share,584,0.172,0.283,0.403,0.724,0.322,0.048,Activities of membership organisations
+3,one industry,B3-40,share,718,0.171,0.309,0.429,0.723,0.354,0.053,"Creative, arts, entertainment and cultural activities"
+3,one industry,B3-31,share,1802,0.171,0.299,0.436,0.719,0.325,0.071,Rental and leasing activities
+3,one industry,B3-22,share,1427,0.169,0.295,0.514,0.726,0.317,0.104,Publishing; film and TV production and broadcasting
+3,one industry,B3-28,share,2005,0.168,0.289,0.48,0.732,0.328,0.091,Architectural and engineering activities
+3,one industry,B3-27,share,1504,0.164,0.291,0.452,0.701,0.305,0.084,Head offices and management consultancy
+3,one industry,B3-32,share,2569,0.163,0.267,0.434,0.663,0.279,0.076,Employment activities; tourism and security services
+3,one industry,B3-35,share,3661,0.16,0.261,0.4,0.754,0.268,0.048,Public administration and defence
+3,one industry,B3-33,share,1071,0.16,0.276,0.384,0.681,0.299,0.057,Services to buildings and landscape activities
+3,one industry,B3-26,share,2278,0.159,0.281,0.445,0.658,0.303,0.076,Legal and accounting activities
+3,one industry,B3-23,share,2933,0.151,0.308,0.528,0.639,0.325,0.113,Telecommunications; information technology
+3,one industry,B3-25,share,3290,0.15,0.255,0.351,0.674,0.258,0.027,"Real estate activities, excluding imputed rental"
+3,one industry,B3-02,share,2679,0.149,0.259,0.376,0.683,0.266,0.042,"Manufacture of food, beverages and tobacco"
+3,one industry,B3-44,share,2353,0.147,0.249,0.378,0.667,0.247,0.042,Other personal service activities
+3,one industry,B3-17,share,3145,0.145,0.249,0.393,0.653,0.248,0.047,"Land, water and air transport"
+3,one industry,B3-36,share,3661,0.145,0.236,0.35,0.74,0.225,0.03,Education
+3,one industry,B3-18,share,2015,0.131,0.222,0.361,0.603,0.197,0.038,Warehousing and transport support activities
+3,one industry,B3-19,share,1589,0.124,0.229,0.373,0.596,0.219,0.033,Postal and courier activities
+3,one industry,B3-03,share,745,0.123,0.19,0.303,0.597,0.158,0.008,"Manufacture of textiles, wearing apparel and leather"
+3,one industry,B3-38,share,2408,0.123,0.233,0.403,0.588,0.224,0.074,Residential care activities
+3,one industry,B3-30,share,1262,0.12,0.218,0.357,0.584,0.209,0.042,"Other professional, scientific and technical activities"
+3,one industry,B3-15,share,3405,0.115,0.22,0.368,0.552,0.197,0.056,Wholesale trade
+3,one industry,B3-39,share,2370,0.115,0.213,0.42,0.549,0.2,0.072,Social work activities
+3,one industry,B3-04,share,1939,0.109,0.207,0.313,0.538,0.182,0.014,Manufacture of wood and paper products and printing
+3,one industry,B3-21,share,3229,0.106,0.194,0.358,0.524,0.17,0.059,Food and beverage service activities
+3,one industry,B3-14,share,2820,0.1,0.186,0.344,0.5,0.165,0.033,Motor trades
+3,one industry,B3-16,share,3659,0.095,0.182,0.294,0.483,0.141,0.019,Retail trade
+3,one industry,B3-20,share,1263,0.088,0.149,0.239,0.432,0.096,0.019,Accommodation
+3,one industry,B3-43,share,151,0.076,0.125,0.214,0.371,0.06,0.013,"Repair of computers, personal and household goods"
+3,one industry,B3-37,share,3620,0.072,0.135,0.248,0.381,0.099,0.018,Human health activities
+3,one industry,B3-46,share,3674,0.051,0.105,0.219,0.263,0.077,0.007,Owner-occupiers' imputed rental
+3,one industry,B3-45,value,74,0.795,1.334,1.735,0.946,0.865,0.703,Activities of households
+3,one industry,B3-06,value,2322,0.689,0.941,1.781,0.897,0.799,0.632,Manufacture of basic and fabricated metal products
+3,one industry,B3-42,value,584,0.667,0.888,1.265,0.945,0.834,0.68,Activities of membership organisations
+3,one industry,B3-24,value,2885,0.385,0.6,1.121,0.955,0.748,0.338,Financial and insurance activities
+3,one industry,B3-09,value,2240,0.322,0.524,0.775,0.886,0.623,0.278,31-32+33
+3,one industry,B3-01,value,1468,0.302,0.492,0.81,0.922,0.603,0.24,"Agriculture, forestry and fishing; mining and quarrying"
+3,one industry,B3-29,value,1585,0.292,0.409,0.519,0.932,0.619,0.116,Research and development; advertising and market research
+3,one industry,B3-11,value,2910,0.29,0.516,0.804,0.88,0.57,0.265,Construction of buildings
+3,one industry,B3-10,value,3107,0.287,0.472,0.667,0.825,0.56,0.22,"Electricity, gas, water; sewerage and waste management"
+3,one industry,B3-05,value,2876,0.264,0.459,0.702,0.833,0.524,0.209,"Manufacture of petroleum, chemicals and other minerals"
+3,one industry,B3-33,value,1071,0.254,0.349,0.5,0.995,0.506,0.096,Services to buildings and landscape activities
+3,one industry,B3-08,value,2364,0.25,0.449,0.793,0.848,0.5,0.22,Manufacture of machinery and transport equipment
+3,one industry,B3-28,value,2005,0.25,0.431,0.692,0.897,0.498,0.19,Architectural and engineering activities
+3,one industry,B3-34,value,1647,0.249,0.418,0.64,0.818,0.494,0.179,Office administration and business support activities
+3,one industry,B3-07,value,2062,0.245,0.359,0.484,0.855,0.479,0.089,"Manufacture of electronic, optical and electrical products"
+3,one industry,B3-41,value,1903,0.242,0.381,0.548,0.87,0.481,0.128,Gambling and betting; sports and recreation activities
+3,one industry,B3-31,value,1802,0.226,0.352,0.46,0.82,0.436,0.061,Rental and leasing activities
+3,one industry,B3-13,value,3423,0.222,0.339,0.465,0.76,0.429,0.07,Specialised construction activities
+3,one industry,B3-12,value,2388,0.218,0.376,0.523,0.778,0.43,0.113,Civil engineering
+3,one industry,B3-38,value,2408,0.212,0.302,0.465,0.805,0.379,0.085,Residential care activities
+3,one industry,B3-40,value,718,0.211,0.372,0.491,0.756,0.432,0.096,"Creative, arts, entertainment and cultural activities"
+3,one industry,B3-18,value,2015,0.206,0.301,0.42,0.857,0.367,0.052,Warehousing and transport support activities
+3,one industry,B3-27,value,1504,0.198,0.311,0.493,0.818,0.36,0.097,Head offices and management consultancy
+3,one industry,B3-03,value,745,0.197,0.279,0.38,0.82,0.311,0.042,"Manufacture of textiles, wearing apparel and leather"
+3,one industry,B3-17,value,3145,0.196,0.315,0.468,0.751,0.371,0.079,"Land, water and air transport"
+3,one industry,B3-14,value,2820,0.192,0.299,0.424,0.809,0.344,0.066,Motor trades
+3,one industry,B3-39,value,2370,0.186,0.287,0.451,0.745,0.315,0.078,Social work activities
+3,one industry,B3-22,value,1427,0.175,0.307,0.495,0.742,0.341,0.095,Publishing; film and TV production and broadcasting
+3,one industry,B3-32,value,2569,0.17,0.281,0.436,0.687,0.299,0.072,Employment activities; tourism and security services
+3,one industry,B3-26,value,2278,0.166,0.29,0.446,0.708,0.326,0.073,Legal and accounting activities
+3,one industry,B3-23,value,2933,0.164,0.318,0.532,0.692,0.337,0.11,Telecommunications; information technology
+3,one industry,B3-02,value,2679,0.163,0.266,0.385,0.734,0.277,0.037,"Manufacture of food, beverages and tobacco"
+3,one industry,B3-44,value,2353,0.162,0.264,0.367,0.726,0.267,0.04,Other personal service activities
+3,one industry,B3-25,value,3290,0.158,0.267,0.366,0.71,0.281,0.026,"Real estate activities, excluding imputed rental"
+3,one industry,B3-35,value,3661,0.157,0.257,0.409,0.775,0.263,0.051,Public administration and defence
+3,one industry,B3-36,value,3661,0.155,0.25,0.38,0.774,0.249,0.036,Education
+3,one industry,B3-30,value,1262,0.154,0.264,0.456,0.699,0.272,0.077,"Other professional, scientific and technical activities"
+3,one industry,B3-19,value,1589,0.143,0.25,0.375,0.665,0.245,0.031,Postal and courier activities
+3,one industry,B3-04,value,1939,0.14,0.243,0.358,0.648,0.234,0.029,Manufacture of wood and paper products and printing
+3,one industry,B3-43,value,151,0.135,0.206,0.294,0.649,0.139,0.02,"Repair of computers, personal and household goods"
+3,one industry,B3-15,value,3405,0.128,0.227,0.373,0.616,0.213,0.043,Wholesale trade
+3,one industry,B3-21,value,3229,0.121,0.216,0.362,0.579,0.194,0.053,Food and beverage service activities
+3,one industry,B3-20,value,1263,0.119,0.197,0.295,0.568,0.144,0.031,Accommodation
+3,one industry,B3-16,value,3659,0.095,0.185,0.293,0.483,0.149,0.019,Retail trade
+3,one industry,B3-37,value,3620,0.087,0.162,0.272,0.441,0.115,0.015,Human health activities
+3,one industry,B3-46,value,3674,0.071,0.125,0.245,0.335,0.097,0.007,Owner-occupiers' imputed rental

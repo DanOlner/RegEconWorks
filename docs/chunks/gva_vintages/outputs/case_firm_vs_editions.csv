@@ -1121,9 +1121,9 @@ c23_lambeth,Shell trading,Apr 2023,2021,1672,644.9,644.9,TRUE
 c23_lambeth,Shell trading,Apr 2024,2021,1379,644.9,644.9,TRUE
 c23_lambeth,Shell trading,Apr 2025,2021,1449,644.9,644.9,TRUE
 c23_lambeth,Shell trading,Sep 2026,2021,1490,644.9,644.9,TRUE
-c23_lambeth,Shell trading,Apr 2024,2022,1855,982.4,982.4,TRUE
-c23_lambeth,Shell trading,Apr 2025,2022,2366,982.4,982.4,TRUE
-c23_lambeth,Shell trading,Sep 2026,2022,3396,982.4,982.4,TRUE
+c23_lambeth,Shell trading,Apr 2024,2022,1855,984.1,984.1,TRUE
+c23_lambeth,Shell trading,Apr 2025,2022,2366,984.1,984.1,TRUE
+c23_lambeth,Shell trading,Sep 2026,2022,3396,984.1,984.1,TRUE
 c23_lambeth,Shell trading,Apr 2025,2023,2317,1116.3,1116.3,TRUE
 c23_lambeth,Shell trading,Sep 2026,2023,2625,1116.3,1116.3,TRUE
 c23_lambeth,Shell trading,Sep 2026,2024,2229,736.1,736.1,TRUE
@@ -1315,6 +1315,382 @@ c24_milton_keynes,VW and Mercedes,Sep 2026,2022,2456,370.2,370.2,TRUE
 c24_milton_keynes,VW and Mercedes,Apr 2025,2023,2211,481.1,481.1,TRUE
 c24_milton_keynes,VW and Mercedes,Sep 2026,2023,2298,481.1,481.1,TRUE
 c24_milton_keynes,VW and Mercedes,Sep 2026,2024,2300,494.3,494.3,TRUE
+c26_humber,All firms with Wren,Apr 2023,1998,425,,,
+c26_humber,All firms with Wren,Apr 2024,1998,425,,,
+c26_humber,All firms with Wren,Apr 2025,1998,425,,,
+c26_humber,All firms with Wren,Dec 2018,1998,535,,,
+c26_humber,All firms with Wren,Dec 2019,1998,373,,,
+c26_humber,All firms with Wren,May 2021,1998,443,,,
+c26_humber,All firms with Wren,May 2022,1998,423,,,
+c26_humber,All firms with Wren,Sep 2026,1998,422,,,
+c26_humber,All firms with Wren,Apr 2023,1999,482,,,
+c26_humber,All firms with Wren,Apr 2024,1999,480,,,
+c26_humber,All firms with Wren,Apr 2025,1999,480,,,
+c26_humber,All firms with Wren,Dec 2018,1999,640,,,
+c26_humber,All firms with Wren,Dec 2019,1999,477,,,
+c26_humber,All firms with Wren,May 2021,1999,513,,,
+c26_humber,All firms with Wren,May 2022,1999,480,,,
+c26_humber,All firms with Wren,Sep 2026,1999,486,,,
+c26_humber,All firms with Wren,Apr 2023,2000,461,,,
+c26_humber,All firms with Wren,Apr 2024,2000,462,,,
+c26_humber,All firms with Wren,Apr 2025,2000,462,,,
+c26_humber,All firms with Wren,Dec 2018,2000,560,,,
+c26_humber,All firms with Wren,Dec 2019,2000,527,,,
+c26_humber,All firms with Wren,May 2021,2000,521,,,
+c26_humber,All firms with Wren,May 2022,2000,458,,,
+c26_humber,All firms with Wren,Sep 2026,2000,461,,,
+c26_humber,All firms with Wren,Apr 2023,2001,443,,,
+c26_humber,All firms with Wren,Apr 2024,2001,442,,,
+c26_humber,All firms with Wren,Apr 2025,2001,442,,,
+c26_humber,All firms with Wren,Dec 2018,2001,548,,,
+c26_humber,All firms with Wren,Dec 2019,2001,445,,,
+c26_humber,All firms with Wren,May 2021,2001,470,,,
+c26_humber,All firms with Wren,May 2022,2001,436,,,
+c26_humber,All firms with Wren,Sep 2026,2001,443,,,
+c26_humber,All firms with Wren,Apr 2023,2002,401,,,
+c26_humber,All firms with Wren,Apr 2024,2002,402,,,
+c26_humber,All firms with Wren,Apr 2025,2002,402,,,
+c26_humber,All firms with Wren,Dec 2018,2002,605,,,
+c26_humber,All firms with Wren,Dec 2019,2002,520,,,
+c26_humber,All firms with Wren,May 2021,2002,460,,,
+c26_humber,All firms with Wren,May 2022,2002,408,,,
+c26_humber,All firms with Wren,Sep 2026,2002,410,,,
+c26_humber,All firms with Wren,Apr 2023,2003,549,,,
+c26_humber,All firms with Wren,Apr 2024,2003,548,,,
+c26_humber,All firms with Wren,Apr 2025,2003,548,,,
+c26_humber,All firms with Wren,Dec 2018,2003,568,,,
+c26_humber,All firms with Wren,Dec 2019,2003,581,,,
+c26_humber,All firms with Wren,May 2021,2003,638,,,
+c26_humber,All firms with Wren,May 2022,2003,568,,,
+c26_humber,All firms with Wren,Sep 2026,2003,546,,,
+c26_humber,All firms with Wren,Apr 2023,2004,635,,,
+c26_humber,All firms with Wren,Apr 2024,2004,632,,,
+c26_humber,All firms with Wren,Apr 2025,2004,632,,,
+c26_humber,All firms with Wren,Dec 2018,2004,759,,,
+c26_humber,All firms with Wren,Dec 2019,2004,648,,,
+c26_humber,All firms with Wren,May 2021,2004,667,,,
+c26_humber,All firms with Wren,May 2022,2004,650,,,
+c26_humber,All firms with Wren,Sep 2026,2004,644,,,
+c26_humber,All firms with Wren,Apr 2023,2005,611,,,
+c26_humber,All firms with Wren,Apr 2024,2005,610,,,
+c26_humber,All firms with Wren,Apr 2025,2005,610,,,
+c26_humber,All firms with Wren,Dec 2018,2005,800,,,
+c26_humber,All firms with Wren,Dec 2019,2005,636,,,
+c26_humber,All firms with Wren,May 2021,2005,630,,,
+c26_humber,All firms with Wren,May 2022,2005,618,,,
+c26_humber,All firms with Wren,Sep 2026,2005,614,,,
+c26_humber,All firms with Wren,Apr 2023,2006,413,,,
+c26_humber,All firms with Wren,Apr 2024,2006,405,,,
+c26_humber,All firms with Wren,Apr 2025,2006,405,,,
+c26_humber,All firms with Wren,Dec 2018,2006,819,,,
+c26_humber,All firms with Wren,Dec 2019,2006,624,,,
+c26_humber,All firms with Wren,May 2021,2006,475,,,
+c26_humber,All firms with Wren,May 2022,2006,464,,,
+c26_humber,All firms with Wren,Sep 2026,2006,405,,,
+c26_humber,All firms with Wren,Apr 2023,2007,663,,,
+c26_humber,All firms with Wren,Apr 2024,2007,661,,,
+c26_humber,All firms with Wren,Apr 2025,2007,661,,,
+c26_humber,All firms with Wren,Dec 2018,2007,1094,,,
+c26_humber,All firms with Wren,Dec 2019,2007,829,,,
+c26_humber,All firms with Wren,May 2021,2007,689,,,
+c26_humber,All firms with Wren,May 2022,2007,684,,,
+c26_humber,All firms with Wren,Sep 2026,2007,668,,,
+c26_humber,All firms with Wren,Apr 2023,2008,920,,,
+c26_humber,All firms with Wren,Apr 2024,2008,910,,,
+c26_humber,All firms with Wren,Apr 2025,2008,910,,,
+c26_humber,All firms with Wren,Dec 2018,2008,863,,,
+c26_humber,All firms with Wren,Dec 2019,2008,944,,,
+c26_humber,All firms with Wren,May 2021,2008,942,,,
+c26_humber,All firms with Wren,May 2022,2008,934,,,
+c26_humber,All firms with Wren,Sep 2026,2008,912,,,
+c26_humber,All firms with Wren,Apr 2023,2009,800,,,
+c26_humber,All firms with Wren,Apr 2024,2009,800,,,
+c26_humber,All firms with Wren,Apr 2025,2009,800,,,
+c26_humber,All firms with Wren,Dec 2018,2009,1922,,,
+c26_humber,All firms with Wren,Dec 2019,2009,562,,,
+c26_humber,All firms with Wren,May 2021,2009,776,,,
+c26_humber,All firms with Wren,May 2022,2009,885,,,
+c26_humber,All firms with Wren,Sep 2026,2009,808,,,
+c26_humber,All firms with Wren,Apr 2023,2010,927,,,
+c26_humber,All firms with Wren,Apr 2024,2010,903,,,
+c26_humber,All firms with Wren,Apr 2025,2010,903,,,
+c26_humber,All firms with Wren,Dec 2018,2010,1396,,,
+c26_humber,All firms with Wren,Dec 2019,2010,761,,,
+c26_humber,All firms with Wren,May 2021,2010,858,,,
+c26_humber,All firms with Wren,May 2022,2010,968,,,
+c26_humber,All firms with Wren,Sep 2026,2010,889,,,
+c26_humber,All firms with Wren,Apr 2023,2011,638,,,
+c26_humber,All firms with Wren,Apr 2024,2011,639,,,
+c26_humber,All firms with Wren,Apr 2025,2011,639,,,
+c26_humber,All firms with Wren,Dec 2018,2011,1438,,,
+c26_humber,All firms with Wren,Dec 2019,2011,677,,,
+c26_humber,All firms with Wren,May 2021,2011,572,,,
+c26_humber,All firms with Wren,May 2022,2011,715,,,
+c26_humber,All firms with Wren,Sep 2026,2011,597,,,
+c26_humber,All firms with Wren,Apr 2023,2012,554,,,
+c26_humber,All firms with Wren,Apr 2024,2012,549,,,
+c26_humber,All firms with Wren,Apr 2025,2012,549,,,
+c26_humber,All firms with Wren,Dec 2018,2012,1120,,,
+c26_humber,All firms with Wren,Dec 2019,2012,661,,,
+c26_humber,All firms with Wren,May 2021,2012,519,,,
+c26_humber,All firms with Wren,May 2022,2012,643,,,
+c26_humber,All firms with Wren,Sep 2026,2012,545,,,
+c26_humber,All firms with Wren,Apr 2023,2013,703,,,
+c26_humber,All firms with Wren,Apr 2024,2013,701,,,
+c26_humber,All firms with Wren,Apr 2025,2013,701,,,
+c26_humber,All firms with Wren,Dec 2018,2013,809,,,
+c26_humber,All firms with Wren,Dec 2019,2013,678,,,
+c26_humber,All firms with Wren,May 2021,2013,671,,,
+c26_humber,All firms with Wren,May 2022,2013,752,,,
+c26_humber,All firms with Wren,Sep 2026,2013,685,,,
+c26_humber,All firms with Wren,Apr 2023,2014,646,,,
+c26_humber,All firms with Wren,Apr 2024,2014,646,,,
+c26_humber,All firms with Wren,Apr 2025,2014,646,,,
+c26_humber,All firms with Wren,Dec 2018,2014,783,,,
+c26_humber,All firms with Wren,Dec 2019,2014,618,,,
+c26_humber,All firms with Wren,May 2021,2014,586,,,
+c26_humber,All firms with Wren,May 2022,2014,683,,,
+c26_humber,All firms with Wren,Sep 2026,2014,634,,,
+c26_humber,All firms with Wren,Apr 2023,2015,945,,,
+c26_humber,All firms with Wren,Apr 2024,2015,946,,,
+c26_humber,All firms with Wren,Apr 2025,2015,946,,,
+c26_humber,All firms with Wren,Dec 2018,2015,924,,,
+c26_humber,All firms with Wren,Dec 2019,2015,615,,,
+c26_humber,All firms with Wren,May 2021,2015,1020,,,
+c26_humber,All firms with Wren,May 2022,2015,973,,,
+c26_humber,All firms with Wren,Sep 2026,2015,956,,,
+c26_humber,All firms with Wren,Apr 2023,2016,977,177.9,182.3,FALSE
+c26_humber,All firms with Wren,Apr 2024,2016,979,177.9,182.3,FALSE
+c26_humber,All firms with Wren,Apr 2025,2016,979,177.9,182.3,FALSE
+c26_humber,All firms with Wren,Dec 2018,2016,954,177.9,182.3,FALSE
+c26_humber,All firms with Wren,Dec 2019,2016,690,177.9,182.3,FALSE
+c26_humber,All firms with Wren,May 2021,2016,1105,177.9,182.3,FALSE
+c26_humber,All firms with Wren,May 2022,2016,1014,177.9,182.3,FALSE
+c26_humber,All firms with Wren,Sep 2026,2016,976,177.9,182.3,FALSE
+c26_humber,All firms with Wren,Apr 2023,2017,1149,772.1,773.9,TRUE
+c26_humber,All firms with Wren,Apr 2024,2017,1154,772.1,773.9,TRUE
+c26_humber,All firms with Wren,Apr 2025,2017,1154,772.1,773.9,TRUE
+c26_humber,All firms with Wren,Dec 2018,2017,995,772.1,773.9,TRUE
+c26_humber,All firms with Wren,Dec 2019,2017,715,772.1,773.9,TRUE
+c26_humber,All firms with Wren,May 2021,2017,1193,772.1,773.9,TRUE
+c26_humber,All firms with Wren,May 2022,2017,1150,772.1,773.9,TRUE
+c26_humber,All firms with Wren,Sep 2026,2017,1148,772.1,773.9,TRUE
+c26_humber,All firms with Wren,Apr 2023,2018,1018,1206.3,1215,TRUE
+c26_humber,All firms with Wren,Apr 2024,2018,1026,1206.3,1215,TRUE
+c26_humber,All firms with Wren,Apr 2025,2018,1026,1206.3,1215,TRUE
+c26_humber,All firms with Wren,Dec 2019,2018,804,1206.3,1215,TRUE
+c26_humber,All firms with Wren,May 2021,2018,1137,1206.3,1215,TRUE
+c26_humber,All firms with Wren,May 2022,2018,1322,1206.3,1215,TRUE
+c26_humber,All firms with Wren,Sep 2026,2018,1038,1206.3,1215,TRUE
+c26_humber,All firms with Wren,Apr 2023,2019,1655,1101.5,1108.7,TRUE
+c26_humber,All firms with Wren,Apr 2024,2019,1660,1101.5,1108.7,TRUE
+c26_humber,All firms with Wren,Apr 2025,2019,1660,1101.5,1108.7,TRUE
+c26_humber,All firms with Wren,May 2021,2019,1106,1101.5,1108.7,TRUE
+c26_humber,All firms with Wren,May 2022,2019,1590,1101.5,1108.7,TRUE
+c26_humber,All firms with Wren,Sep 2026,2019,1600,1101.5,1108.7,TRUE
+c26_humber,All firms with Wren,Apr 2023,2020,1541,118,126,TRUE
+c26_humber,All firms with Wren,Apr 2024,2020,1188,118,126,TRUE
+c26_humber,All firms with Wren,Apr 2025,2020,1179,118,126,TRUE
+c26_humber,All firms with Wren,May 2022,2020,1057,118,126,TRUE
+c26_humber,All firms with Wren,Sep 2026,2020,1192,118,126,TRUE
+c26_humber,All firms with Wren,Apr 2023,2021,2028,988.8,995.7,TRUE
+c26_humber,All firms with Wren,Apr 2024,2021,1979,988.8,995.7,TRUE
+c26_humber,All firms with Wren,Apr 2025,2021,1958,988.8,995.7,TRUE
+c26_humber,All firms with Wren,Sep 2026,2021,1892,988.8,995.7,TRUE
+c26_humber,All firms with Wren,Apr 2024,2022,2665,2080.8,2087.9,TRUE
+c26_humber,All firms with Wren,Apr 2025,2022,1900,2080.8,2087.9,TRUE
+c26_humber,All firms with Wren,Sep 2026,2022,1459,2080.8,2087.9,TRUE
+c26_humber,All firms with Wren,Apr 2025,2023,1364,1338.2,1347.7,TRUE
+c26_humber,All firms with Wren,Sep 2026,2023,1493,1338.2,1347.7,TRUE
+c26_humber,All firms with Wren,Sep 2026,2024,1623,974.8,983.8,TRUE
+c26_humber,Chemicals firms,Apr 2023,1998,425,,,
+c26_humber,Chemicals firms,Apr 2024,1998,425,,,
+c26_humber,Chemicals firms,Apr 2025,1998,425,,,
+c26_humber,Chemicals firms,Dec 2018,1998,535,,,
+c26_humber,Chemicals firms,Dec 2019,1998,373,,,
+c26_humber,Chemicals firms,May 2021,1998,443,,,
+c26_humber,Chemicals firms,May 2022,1998,423,,,
+c26_humber,Chemicals firms,Sep 2026,1998,422,,,
+c26_humber,Chemicals firms,Apr 2023,1999,482,,,
+c26_humber,Chemicals firms,Apr 2024,1999,480,,,
+c26_humber,Chemicals firms,Apr 2025,1999,480,,,
+c26_humber,Chemicals firms,Dec 2018,1999,640,,,
+c26_humber,Chemicals firms,Dec 2019,1999,477,,,
+c26_humber,Chemicals firms,May 2021,1999,513,,,
+c26_humber,Chemicals firms,May 2022,1999,480,,,
+c26_humber,Chemicals firms,Sep 2026,1999,486,,,
+c26_humber,Chemicals firms,Apr 2023,2000,461,,,
+c26_humber,Chemicals firms,Apr 2024,2000,462,,,
+c26_humber,Chemicals firms,Apr 2025,2000,462,,,
+c26_humber,Chemicals firms,Dec 2018,2000,560,,,
+c26_humber,Chemicals firms,Dec 2019,2000,527,,,
+c26_humber,Chemicals firms,May 2021,2000,521,,,
+c26_humber,Chemicals firms,May 2022,2000,458,,,
+c26_humber,Chemicals firms,Sep 2026,2000,461,,,
+c26_humber,Chemicals firms,Apr 2023,2001,443,,,
+c26_humber,Chemicals firms,Apr 2024,2001,442,,,
+c26_humber,Chemicals firms,Apr 2025,2001,442,,,
+c26_humber,Chemicals firms,Dec 2018,2001,548,,,
+c26_humber,Chemicals firms,Dec 2019,2001,445,,,
+c26_humber,Chemicals firms,May 2021,2001,470,,,
+c26_humber,Chemicals firms,May 2022,2001,436,,,
+c26_humber,Chemicals firms,Sep 2026,2001,443,,,
+c26_humber,Chemicals firms,Apr 2023,2002,401,,,
+c26_humber,Chemicals firms,Apr 2024,2002,402,,,
+c26_humber,Chemicals firms,Apr 2025,2002,402,,,
+c26_humber,Chemicals firms,Dec 2018,2002,605,,,
+c26_humber,Chemicals firms,Dec 2019,2002,520,,,
+c26_humber,Chemicals firms,May 2021,2002,460,,,
+c26_humber,Chemicals firms,May 2022,2002,408,,,
+c26_humber,Chemicals firms,Sep 2026,2002,410,,,
+c26_humber,Chemicals firms,Apr 2023,2003,549,,,
+c26_humber,Chemicals firms,Apr 2024,2003,548,,,
+c26_humber,Chemicals firms,Apr 2025,2003,548,,,
+c26_humber,Chemicals firms,Dec 2018,2003,568,,,
+c26_humber,Chemicals firms,Dec 2019,2003,581,,,
+c26_humber,Chemicals firms,May 2021,2003,638,,,
+c26_humber,Chemicals firms,May 2022,2003,568,,,
+c26_humber,Chemicals firms,Sep 2026,2003,546,,,
+c26_humber,Chemicals firms,Apr 2023,2004,635,,,
+c26_humber,Chemicals firms,Apr 2024,2004,632,,,
+c26_humber,Chemicals firms,Apr 2025,2004,632,,,
+c26_humber,Chemicals firms,Dec 2018,2004,759,,,
+c26_humber,Chemicals firms,Dec 2019,2004,648,,,
+c26_humber,Chemicals firms,May 2021,2004,667,,,
+c26_humber,Chemicals firms,May 2022,2004,650,,,
+c26_humber,Chemicals firms,Sep 2026,2004,644,,,
+c26_humber,Chemicals firms,Apr 2023,2005,611,,,
+c26_humber,Chemicals firms,Apr 2024,2005,610,,,
+c26_humber,Chemicals firms,Apr 2025,2005,610,,,
+c26_humber,Chemicals firms,Dec 2018,2005,800,,,
+c26_humber,Chemicals firms,Dec 2019,2005,636,,,
+c26_humber,Chemicals firms,May 2021,2005,630,,,
+c26_humber,Chemicals firms,May 2022,2005,618,,,
+c26_humber,Chemicals firms,Sep 2026,2005,614,,,
+c26_humber,Chemicals firms,Apr 2023,2006,413,,,
+c26_humber,Chemicals firms,Apr 2024,2006,405,,,
+c26_humber,Chemicals firms,Apr 2025,2006,405,,,
+c26_humber,Chemicals firms,Dec 2018,2006,819,,,
+c26_humber,Chemicals firms,Dec 2019,2006,624,,,
+c26_humber,Chemicals firms,May 2021,2006,475,,,
+c26_humber,Chemicals firms,May 2022,2006,464,,,
+c26_humber,Chemicals firms,Sep 2026,2006,405,,,
+c26_humber,Chemicals firms,Apr 2023,2007,663,,,
+c26_humber,Chemicals firms,Apr 2024,2007,661,,,
+c26_humber,Chemicals firms,Apr 2025,2007,661,,,
+c26_humber,Chemicals firms,Dec 2018,2007,1094,,,
+c26_humber,Chemicals firms,Dec 2019,2007,829,,,
+c26_humber,Chemicals firms,May 2021,2007,689,,,
+c26_humber,Chemicals firms,May 2022,2007,684,,,
+c26_humber,Chemicals firms,Sep 2026,2007,668,,,
+c26_humber,Chemicals firms,Apr 2023,2008,920,,,
+c26_humber,Chemicals firms,Apr 2024,2008,910,,,
+c26_humber,Chemicals firms,Apr 2025,2008,910,,,
+c26_humber,Chemicals firms,Dec 2018,2008,863,,,
+c26_humber,Chemicals firms,Dec 2019,2008,944,,,
+c26_humber,Chemicals firms,May 2021,2008,942,,,
+c26_humber,Chemicals firms,May 2022,2008,934,,,
+c26_humber,Chemicals firms,Sep 2026,2008,912,,,
+c26_humber,Chemicals firms,Apr 2023,2009,800,,,
+c26_humber,Chemicals firms,Apr 2024,2009,800,,,
+c26_humber,Chemicals firms,Apr 2025,2009,800,,,
+c26_humber,Chemicals firms,Dec 2018,2009,1922,,,
+c26_humber,Chemicals firms,Dec 2019,2009,562,,,
+c26_humber,Chemicals firms,May 2021,2009,776,,,
+c26_humber,Chemicals firms,May 2022,2009,885,,,
+c26_humber,Chemicals firms,Sep 2026,2009,808,,,
+c26_humber,Chemicals firms,Apr 2023,2010,927,,,
+c26_humber,Chemicals firms,Apr 2024,2010,903,,,
+c26_humber,Chemicals firms,Apr 2025,2010,903,,,
+c26_humber,Chemicals firms,Dec 2018,2010,1396,,,
+c26_humber,Chemicals firms,Dec 2019,2010,761,,,
+c26_humber,Chemicals firms,May 2021,2010,858,,,
+c26_humber,Chemicals firms,May 2022,2010,968,,,
+c26_humber,Chemicals firms,Sep 2026,2010,889,,,
+c26_humber,Chemicals firms,Apr 2023,2011,638,,,
+c26_humber,Chemicals firms,Apr 2024,2011,639,,,
+c26_humber,Chemicals firms,Apr 2025,2011,639,,,
+c26_humber,Chemicals firms,Dec 2018,2011,1438,,,
+c26_humber,Chemicals firms,Dec 2019,2011,677,,,
+c26_humber,Chemicals firms,May 2021,2011,572,,,
+c26_humber,Chemicals firms,May 2022,2011,715,,,
+c26_humber,Chemicals firms,Sep 2026,2011,597,,,
+c26_humber,Chemicals firms,Apr 2023,2012,554,,,
+c26_humber,Chemicals firms,Apr 2024,2012,549,,,
+c26_humber,Chemicals firms,Apr 2025,2012,549,,,
+c26_humber,Chemicals firms,Dec 2018,2012,1120,,,
+c26_humber,Chemicals firms,Dec 2019,2012,661,,,
+c26_humber,Chemicals firms,May 2021,2012,519,,,
+c26_humber,Chemicals firms,May 2022,2012,643,,,
+c26_humber,Chemicals firms,Sep 2026,2012,545,,,
+c26_humber,Chemicals firms,Apr 2023,2013,703,,,
+c26_humber,Chemicals firms,Apr 2024,2013,701,,,
+c26_humber,Chemicals firms,Apr 2025,2013,701,,,
+c26_humber,Chemicals firms,Dec 2018,2013,809,,,
+c26_humber,Chemicals firms,Dec 2019,2013,678,,,
+c26_humber,Chemicals firms,May 2021,2013,671,,,
+c26_humber,Chemicals firms,May 2022,2013,752,,,
+c26_humber,Chemicals firms,Sep 2026,2013,685,,,
+c26_humber,Chemicals firms,Apr 2023,2014,646,,,
+c26_humber,Chemicals firms,Apr 2024,2014,646,,,
+c26_humber,Chemicals firms,Apr 2025,2014,646,,,
+c26_humber,Chemicals firms,Dec 2018,2014,783,,,
+c26_humber,Chemicals firms,Dec 2019,2014,618,,,
+c26_humber,Chemicals firms,May 2021,2014,586,,,
+c26_humber,Chemicals firms,May 2022,2014,683,,,
+c26_humber,Chemicals firms,Sep 2026,2014,634,,,
+c26_humber,Chemicals firms,Apr 2023,2015,945,,,
+c26_humber,Chemicals firms,Apr 2024,2015,946,,,
+c26_humber,Chemicals firms,Apr 2025,2015,946,,,
+c26_humber,Chemicals firms,Dec 2018,2015,924,,,
+c26_humber,Chemicals firms,Dec 2019,2015,615,,,
+c26_humber,Chemicals firms,May 2021,2015,1020,,,
+c26_humber,Chemicals firms,May 2022,2015,973,,,
+c26_humber,Chemicals firms,Sep 2026,2015,956,,,
+c26_humber,Chemicals firms,Apr 2023,2016,977,,,
+c26_humber,Chemicals firms,Apr 2024,2016,979,,,
+c26_humber,Chemicals firms,Apr 2025,2016,979,,,
+c26_humber,Chemicals firms,Dec 2018,2016,954,,,
+c26_humber,Chemicals firms,Dec 2019,2016,690,,,
+c26_humber,Chemicals firms,May 2021,2016,1105,,,
+c26_humber,Chemicals firms,May 2022,2016,1014,,,
+c26_humber,Chemicals firms,Sep 2026,2016,976,,,
+c26_humber,Chemicals firms,Apr 2023,2017,1149,32.6,33.2,TRUE
+c26_humber,Chemicals firms,Apr 2024,2017,1154,32.6,33.2,TRUE
+c26_humber,Chemicals firms,Apr 2025,2017,1154,32.6,33.2,TRUE
+c26_humber,Chemicals firms,Dec 2018,2017,995,32.6,33.2,TRUE
+c26_humber,Chemicals firms,Dec 2019,2017,715,32.6,33.2,TRUE
+c26_humber,Chemicals firms,May 2021,2017,1193,32.6,33.2,TRUE
+c26_humber,Chemicals firms,May 2022,2017,1150,32.6,33.2,TRUE
+c26_humber,Chemicals firms,Sep 2026,2017,1148,32.6,33.2,TRUE
+c26_humber,Chemicals firms,Apr 2023,2018,1018,156.2,163.7,TRUE
+c26_humber,Chemicals firms,Apr 2024,2018,1026,156.2,163.7,TRUE
+c26_humber,Chemicals firms,Apr 2025,2018,1026,156.2,163.7,TRUE
+c26_humber,Chemicals firms,Dec 2019,2018,804,156.2,163.7,TRUE
+c26_humber,Chemicals firms,May 2021,2018,1137,156.2,163.7,TRUE
+c26_humber,Chemicals firms,May 2022,2018,1322,156.2,163.7,TRUE
+c26_humber,Chemicals firms,Sep 2026,2018,1038,156.2,163.7,TRUE
+c26_humber,Chemicals firms,Apr 2023,2019,1655,185.3,191.5,TRUE
+c26_humber,Chemicals firms,Apr 2024,2019,1660,185.3,191.5,TRUE
+c26_humber,Chemicals firms,Apr 2025,2019,1660,185.3,191.5,TRUE
+c26_humber,Chemicals firms,May 2021,2019,1106,185.3,191.5,TRUE
+c26_humber,Chemicals firms,May 2022,2019,1590,185.3,191.5,TRUE
+c26_humber,Chemicals firms,Sep 2026,2019,1600,185.3,191.5,TRUE
+c26_humber,Chemicals firms,Apr 2023,2020,1541,210.9,218.1,TRUE
+c26_humber,Chemicals firms,Apr 2024,2020,1188,210.9,218.1,TRUE
+c26_humber,Chemicals firms,Apr 2025,2020,1179,210.9,218.1,TRUE
+c26_humber,Chemicals firms,May 2022,2020,1057,210.9,218.1,TRUE
+c26_humber,Chemicals firms,Sep 2026,2020,1192,210.9,218.1,TRUE
+c26_humber,Chemicals firms,Apr 2023,2021,2028,212.3,219.2,TRUE
+c26_humber,Chemicals firms,Apr 2024,2021,1979,212.3,219.2,TRUE
+c26_humber,Chemicals firms,Apr 2025,2021,1958,212.3,219.2,TRUE
+c26_humber,Chemicals firms,Sep 2026,2021,1892,212.3,219.2,TRUE
+c26_humber,Chemicals firms,Apr 2024,2022,2665,190.2,196.8,TRUE
+c26_humber,Chemicals firms,Apr 2025,2022,1900,190.2,196.8,TRUE
+c26_humber,Chemicals firms,Sep 2026,2022,1459,190.2,196.8,TRUE
+c26_humber,Chemicals firms,Apr 2025,2023,1364,216.9,226.4,TRUE
+c26_humber,Chemicals firms,Sep 2026,2023,1493,216.9,226.4,TRUE
+c26_humber,Chemicals firms,Sep 2026,2024,1623,265.8,274.9,TRUE
 c26_humber,Refiners,Apr 2023,1998,425,,,
 c26_humber,Refiners,Apr 2024,1998,425,,,
 c26_humber,Refiners,Apr 2025,1998,425,,,
@@ -1488,21 +1864,397 @@ c26_humber,Refiners,Apr 2025,2019,1660,673.4,674.3,TRUE
 c26_humber,Refiners,May 2021,2019,1106,673.4,674.3,TRUE
 c26_humber,Refiners,May 2022,2019,1590,673.4,674.3,TRUE
 c26_humber,Refiners,Sep 2026,2019,1600,673.4,674.3,TRUE
-c26_humber,Refiners,Apr 2023,2020,1541,-377.3,-376.5,TRUE
-c26_humber,Refiners,Apr 2024,2020,1188,-377.3,-376.5,TRUE
-c26_humber,Refiners,Apr 2025,2020,1179,-377.3,-376.5,TRUE
-c26_humber,Refiners,May 2022,2020,1057,-377.3,-376.5,TRUE
-c26_humber,Refiners,Sep 2026,2020,1192,-377.3,-376.5,TRUE
-c26_humber,Refiners,Apr 2023,2021,2028,373.6,373.6,TRUE
-c26_humber,Refiners,Apr 2024,2021,1979,373.6,373.6,TRUE
-c26_humber,Refiners,Apr 2025,2021,1958,373.6,373.6,TRUE
-c26_humber,Refiners,Sep 2026,2021,1892,373.6,373.6,TRUE
-c26_humber,Refiners,Apr 2024,2022,2665,1436.6,1437.2,TRUE
-c26_humber,Refiners,Apr 2025,2022,1900,1436.6,1437.2,TRUE
-c26_humber,Refiners,Sep 2026,2022,1459,1436.6,1437.2,TRUE
-c26_humber,Refiners,Apr 2025,2023,1364,716.1,716.1,TRUE
-c26_humber,Refiners,Sep 2026,2023,1493,716.1,716.1,TRUE
+c26_humber,Refiners,Apr 2023,2020,1541,-359.4,-358.6,TRUE
+c26_humber,Refiners,Apr 2024,2020,1188,-359.4,-358.6,TRUE
+c26_humber,Refiners,Apr 2025,2020,1179,-359.4,-358.6,TRUE
+c26_humber,Refiners,May 2022,2020,1057,-359.4,-358.6,TRUE
+c26_humber,Refiners,Sep 2026,2020,1192,-359.4,-358.6,TRUE
+c26_humber,Refiners,Apr 2023,2021,2028,391.8,391.8,TRUE
+c26_humber,Refiners,Apr 2024,2021,1979,391.8,391.8,TRUE
+c26_humber,Refiners,Apr 2025,2021,1958,391.8,391.8,TRUE
+c26_humber,Refiners,Sep 2026,2021,1892,391.8,391.8,TRUE
+c26_humber,Refiners,Apr 2024,2022,2665,1454.4,1455,TRUE
+c26_humber,Refiners,Apr 2025,2022,1900,1454.4,1455,TRUE
+c26_humber,Refiners,Sep 2026,2022,1459,1454.4,1455,TRUE
+c26_humber,Refiners,Apr 2025,2023,1364,736.3,736.3,TRUE
+c26_humber,Refiners,Sep 2026,2023,1493,736.3,736.3,TRUE
 c26_humber,Refiners,Sep 2026,2024,1623,383.3,383.3,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2023,1998,425,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,1998,425,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,1998,425,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,1998,535,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,1998,373,,,
+c26_humber,Refiners and chemicals firms,May 2021,1998,443,,,
+c26_humber,Refiners and chemicals firms,May 2022,1998,423,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,1998,422,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,1999,482,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,1999,480,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,1999,480,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,1999,640,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,1999,477,,,
+c26_humber,Refiners and chemicals firms,May 2021,1999,513,,,
+c26_humber,Refiners and chemicals firms,May 2022,1999,480,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,1999,486,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2000,461,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2000,462,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2000,462,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2000,560,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2000,527,,,
+c26_humber,Refiners and chemicals firms,May 2021,2000,521,,,
+c26_humber,Refiners and chemicals firms,May 2022,2000,458,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2000,461,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2001,443,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2001,442,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2001,442,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2001,548,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2001,445,,,
+c26_humber,Refiners and chemicals firms,May 2021,2001,470,,,
+c26_humber,Refiners and chemicals firms,May 2022,2001,436,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2001,443,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2002,401,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2002,402,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2002,402,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2002,605,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2002,520,,,
+c26_humber,Refiners and chemicals firms,May 2021,2002,460,,,
+c26_humber,Refiners and chemicals firms,May 2022,2002,408,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2002,410,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2003,549,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2003,548,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2003,548,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2003,568,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2003,581,,,
+c26_humber,Refiners and chemicals firms,May 2021,2003,638,,,
+c26_humber,Refiners and chemicals firms,May 2022,2003,568,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2003,546,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2004,635,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2004,632,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2004,632,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2004,759,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2004,648,,,
+c26_humber,Refiners and chemicals firms,May 2021,2004,667,,,
+c26_humber,Refiners and chemicals firms,May 2022,2004,650,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2004,644,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2005,611,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2005,610,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2005,610,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2005,800,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2005,636,,,
+c26_humber,Refiners and chemicals firms,May 2021,2005,630,,,
+c26_humber,Refiners and chemicals firms,May 2022,2005,618,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2005,614,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2006,413,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2006,405,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2006,405,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2006,819,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2006,624,,,
+c26_humber,Refiners and chemicals firms,May 2021,2006,475,,,
+c26_humber,Refiners and chemicals firms,May 2022,2006,464,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2006,405,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2007,663,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2007,661,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2007,661,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2007,1094,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2007,829,,,
+c26_humber,Refiners and chemicals firms,May 2021,2007,689,,,
+c26_humber,Refiners and chemicals firms,May 2022,2007,684,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2007,668,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2008,920,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2008,910,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2008,910,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2008,863,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2008,944,,,
+c26_humber,Refiners and chemicals firms,May 2021,2008,942,,,
+c26_humber,Refiners and chemicals firms,May 2022,2008,934,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2008,912,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2009,800,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2009,800,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2009,800,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2009,1922,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2009,562,,,
+c26_humber,Refiners and chemicals firms,May 2021,2009,776,,,
+c26_humber,Refiners and chemicals firms,May 2022,2009,885,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2009,808,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2010,927,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2010,903,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2010,903,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2010,1396,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2010,761,,,
+c26_humber,Refiners and chemicals firms,May 2021,2010,858,,,
+c26_humber,Refiners and chemicals firms,May 2022,2010,968,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2010,889,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2011,638,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2011,639,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2011,639,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2011,1438,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2011,677,,,
+c26_humber,Refiners and chemicals firms,May 2021,2011,572,,,
+c26_humber,Refiners and chemicals firms,May 2022,2011,715,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2011,597,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2012,554,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2012,549,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2012,549,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2012,1120,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2012,661,,,
+c26_humber,Refiners and chemicals firms,May 2021,2012,519,,,
+c26_humber,Refiners and chemicals firms,May 2022,2012,643,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2012,545,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2013,703,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2013,701,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2013,701,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2013,809,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2013,678,,,
+c26_humber,Refiners and chemicals firms,May 2021,2013,671,,,
+c26_humber,Refiners and chemicals firms,May 2022,2013,752,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2013,685,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2014,646,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2014,646,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2014,646,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2014,783,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2014,618,,,
+c26_humber,Refiners and chemicals firms,May 2021,2014,586,,,
+c26_humber,Refiners and chemicals firms,May 2022,2014,683,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2014,634,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2015,945,,,
+c26_humber,Refiners and chemicals firms,Apr 2024,2015,946,,,
+c26_humber,Refiners and chemicals firms,Apr 2025,2015,946,,,
+c26_humber,Refiners and chemicals firms,Dec 2018,2015,924,,,
+c26_humber,Refiners and chemicals firms,Dec 2019,2015,615,,,
+c26_humber,Refiners and chemicals firms,May 2021,2015,1020,,,
+c26_humber,Refiners and chemicals firms,May 2022,2015,973,,,
+c26_humber,Refiners and chemicals firms,Sep 2026,2015,956,,,
+c26_humber,Refiners and chemicals firms,Apr 2023,2016,977,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,Apr 2024,2016,979,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,Apr 2025,2016,979,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,Dec 2018,2016,954,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,Dec 2019,2016,690,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,May 2021,2016,1105,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,May 2022,2016,1014,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,Sep 2026,2016,976,177.9,182.3,FALSE
+c26_humber,Refiners and chemicals firms,Apr 2023,2017,1149,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2024,2017,1154,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2017,1154,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,Dec 2018,2017,995,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,Dec 2019,2017,715,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,May 2021,2017,1193,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,May 2022,2017,1150,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2017,1148,772.1,773.9,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2023,2018,1018,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2024,2018,1026,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2018,1026,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,Dec 2019,2018,804,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,May 2021,2018,1137,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,May 2022,2018,1322,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2018,1038,1043.7,1052.4,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2023,2019,1655,858.7,865.9,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2024,2019,1660,858.7,865.9,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2019,1660,858.7,865.9,TRUE
+c26_humber,Refiners and chemicals firms,May 2021,2019,1106,858.7,865.9,TRUE
+c26_humber,Refiners and chemicals firms,May 2022,2019,1590,858.7,865.9,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2019,1600,858.7,865.9,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2023,2020,1541,-148.5,-140.5,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2024,2020,1188,-148.5,-140.5,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2020,1179,-148.5,-140.5,TRUE
+c26_humber,Refiners and chemicals firms,May 2022,2020,1057,-148.5,-140.5,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2020,1192,-148.5,-140.5,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2023,2021,2028,604.1,611,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2024,2021,1979,604.1,611,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2021,1958,604.1,611,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2021,1892,604.1,611,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2024,2022,2665,1644.7,1651.8,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2022,1900,1644.7,1651.8,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2022,1459,1644.7,1651.8,TRUE
+c26_humber,Refiners and chemicals firms,Apr 2025,2023,1364,953.1,962.7,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2023,1493,953.1,962.7,TRUE
+c26_humber,Refiners and chemicals firms,Sep 2026,2024,1623,649,658.1,TRUE
+c26_humber,Wren Kitchens,Apr 2023,1998,425,,,
+c26_humber,Wren Kitchens,Apr 2024,1998,425,,,
+c26_humber,Wren Kitchens,Apr 2025,1998,425,,,
+c26_humber,Wren Kitchens,Dec 2018,1998,535,,,
+c26_humber,Wren Kitchens,Dec 2019,1998,373,,,
+c26_humber,Wren Kitchens,May 2021,1998,443,,,
+c26_humber,Wren Kitchens,May 2022,1998,423,,,
+c26_humber,Wren Kitchens,Sep 2026,1998,422,,,
+c26_humber,Wren Kitchens,Apr 2023,1999,482,,,
+c26_humber,Wren Kitchens,Apr 2024,1999,480,,,
+c26_humber,Wren Kitchens,Apr 2025,1999,480,,,
+c26_humber,Wren Kitchens,Dec 2018,1999,640,,,
+c26_humber,Wren Kitchens,Dec 2019,1999,477,,,
+c26_humber,Wren Kitchens,May 2021,1999,513,,,
+c26_humber,Wren Kitchens,May 2022,1999,480,,,
+c26_humber,Wren Kitchens,Sep 2026,1999,486,,,
+c26_humber,Wren Kitchens,Apr 2023,2000,461,,,
+c26_humber,Wren Kitchens,Apr 2024,2000,462,,,
+c26_humber,Wren Kitchens,Apr 2025,2000,462,,,
+c26_humber,Wren Kitchens,Dec 2018,2000,560,,,
+c26_humber,Wren Kitchens,Dec 2019,2000,527,,,
+c26_humber,Wren Kitchens,May 2021,2000,521,,,
+c26_humber,Wren Kitchens,May 2022,2000,458,,,
+c26_humber,Wren Kitchens,Sep 2026,2000,461,,,
+c26_humber,Wren Kitchens,Apr 2023,2001,443,,,
+c26_humber,Wren Kitchens,Apr 2024,2001,442,,,
+c26_humber,Wren Kitchens,Apr 2025,2001,442,,,
+c26_humber,Wren Kitchens,Dec 2018,2001,548,,,
+c26_humber,Wren Kitchens,Dec 2019,2001,445,,,
+c26_humber,Wren Kitchens,May 2021,2001,470,,,
+c26_humber,Wren Kitchens,May 2022,2001,436,,,
+c26_humber,Wren Kitchens,Sep 2026,2001,443,,,
+c26_humber,Wren Kitchens,Apr 2023,2002,401,,,
+c26_humber,Wren Kitchens,Apr 2024,2002,402,,,
+c26_humber,Wren Kitchens,Apr 2025,2002,402,,,
+c26_humber,Wren Kitchens,Dec 2018,2002,605,,,
+c26_humber,Wren Kitchens,Dec 2019,2002,520,,,
+c26_humber,Wren Kitchens,May 2021,2002,460,,,
+c26_humber,Wren Kitchens,May 2022,2002,408,,,
+c26_humber,Wren Kitchens,Sep 2026,2002,410,,,
+c26_humber,Wren Kitchens,Apr 2023,2003,549,,,
+c26_humber,Wren Kitchens,Apr 2024,2003,548,,,
+c26_humber,Wren Kitchens,Apr 2025,2003,548,,,
+c26_humber,Wren Kitchens,Dec 2018,2003,568,,,
+c26_humber,Wren Kitchens,Dec 2019,2003,581,,,
+c26_humber,Wren Kitchens,May 2021,2003,638,,,
+c26_humber,Wren Kitchens,May 2022,2003,568,,,
+c26_humber,Wren Kitchens,Sep 2026,2003,546,,,
+c26_humber,Wren Kitchens,Apr 2023,2004,635,,,
+c26_humber,Wren Kitchens,Apr 2024,2004,632,,,
+c26_humber,Wren Kitchens,Apr 2025,2004,632,,,
+c26_humber,Wren Kitchens,Dec 2018,2004,759,,,
+c26_humber,Wren Kitchens,Dec 2019,2004,648,,,
+c26_humber,Wren Kitchens,May 2021,2004,667,,,
+c26_humber,Wren Kitchens,May 2022,2004,650,,,
+c26_humber,Wren Kitchens,Sep 2026,2004,644,,,
+c26_humber,Wren Kitchens,Apr 2023,2005,611,,,
+c26_humber,Wren Kitchens,Apr 2024,2005,610,,,
+c26_humber,Wren Kitchens,Apr 2025,2005,610,,,
+c26_humber,Wren Kitchens,Dec 2018,2005,800,,,
+c26_humber,Wren Kitchens,Dec 2019,2005,636,,,
+c26_humber,Wren Kitchens,May 2021,2005,630,,,
+c26_humber,Wren Kitchens,May 2022,2005,618,,,
+c26_humber,Wren Kitchens,Sep 2026,2005,614,,,
+c26_humber,Wren Kitchens,Apr 2023,2006,413,,,
+c26_humber,Wren Kitchens,Apr 2024,2006,405,,,
+c26_humber,Wren Kitchens,Apr 2025,2006,405,,,
+c26_humber,Wren Kitchens,Dec 2018,2006,819,,,
+c26_humber,Wren Kitchens,Dec 2019,2006,624,,,
+c26_humber,Wren Kitchens,May 2021,2006,475,,,
+c26_humber,Wren Kitchens,May 2022,2006,464,,,
+c26_humber,Wren Kitchens,Sep 2026,2006,405,,,
+c26_humber,Wren Kitchens,Apr 2023,2007,663,,,
+c26_humber,Wren Kitchens,Apr 2024,2007,661,,,
+c26_humber,Wren Kitchens,Apr 2025,2007,661,,,
+c26_humber,Wren Kitchens,Dec 2018,2007,1094,,,
+c26_humber,Wren Kitchens,Dec 2019,2007,829,,,
+c26_humber,Wren Kitchens,May 2021,2007,689,,,
+c26_humber,Wren Kitchens,May 2022,2007,684,,,
+c26_humber,Wren Kitchens,Sep 2026,2007,668,,,
+c26_humber,Wren Kitchens,Apr 2023,2008,920,,,
+c26_humber,Wren Kitchens,Apr 2024,2008,910,,,
+c26_humber,Wren Kitchens,Apr 2025,2008,910,,,
+c26_humber,Wren Kitchens,Dec 2018,2008,863,,,
+c26_humber,Wren Kitchens,Dec 2019,2008,944,,,
+c26_humber,Wren Kitchens,May 2021,2008,942,,,
+c26_humber,Wren Kitchens,May 2022,2008,934,,,
+c26_humber,Wren Kitchens,Sep 2026,2008,912,,,
+c26_humber,Wren Kitchens,Apr 2023,2009,800,,,
+c26_humber,Wren Kitchens,Apr 2024,2009,800,,,
+c26_humber,Wren Kitchens,Apr 2025,2009,800,,,
+c26_humber,Wren Kitchens,Dec 2018,2009,1922,,,
+c26_humber,Wren Kitchens,Dec 2019,2009,562,,,
+c26_humber,Wren Kitchens,May 2021,2009,776,,,
+c26_humber,Wren Kitchens,May 2022,2009,885,,,
+c26_humber,Wren Kitchens,Sep 2026,2009,808,,,
+c26_humber,Wren Kitchens,Apr 2023,2010,927,,,
+c26_humber,Wren Kitchens,Apr 2024,2010,903,,,
+c26_humber,Wren Kitchens,Apr 2025,2010,903,,,
+c26_humber,Wren Kitchens,Dec 2018,2010,1396,,,
+c26_humber,Wren Kitchens,Dec 2019,2010,761,,,
+c26_humber,Wren Kitchens,May 2021,2010,858,,,
+c26_humber,Wren Kitchens,May 2022,2010,968,,,
+c26_humber,Wren Kitchens,Sep 2026,2010,889,,,
+c26_humber,Wren Kitchens,Apr 2023,2011,638,,,
+c26_humber,Wren Kitchens,Apr 2024,2011,639,,,
+c26_humber,Wren Kitchens,Apr 2025,2011,639,,,
+c26_humber,Wren Kitchens,Dec 2018,2011,1438,,,
+c26_humber,Wren Kitchens,Dec 2019,2011,677,,,
+c26_humber,Wren Kitchens,May 2021,2011,572,,,
+c26_humber,Wren Kitchens,May 2022,2011,715,,,
+c26_humber,Wren Kitchens,Sep 2026,2011,597,,,
+c26_humber,Wren Kitchens,Apr 2023,2012,554,,,
+c26_humber,Wren Kitchens,Apr 2024,2012,549,,,
+c26_humber,Wren Kitchens,Apr 2025,2012,549,,,
+c26_humber,Wren Kitchens,Dec 2018,2012,1120,,,
+c26_humber,Wren Kitchens,Dec 2019,2012,661,,,
+c26_humber,Wren Kitchens,May 2021,2012,519,,,
+c26_humber,Wren Kitchens,May 2022,2012,643,,,
+c26_humber,Wren Kitchens,Sep 2026,2012,545,,,
+c26_humber,Wren Kitchens,Apr 2023,2013,703,,,
+c26_humber,Wren Kitchens,Apr 2024,2013,701,,,
+c26_humber,Wren Kitchens,Apr 2025,2013,701,,,
+c26_humber,Wren Kitchens,Dec 2018,2013,809,,,
+c26_humber,Wren Kitchens,Dec 2019,2013,678,,,
+c26_humber,Wren Kitchens,May 2021,2013,671,,,
+c26_humber,Wren Kitchens,May 2022,2013,752,,,
+c26_humber,Wren Kitchens,Sep 2026,2013,685,,,
+c26_humber,Wren Kitchens,Apr 2023,2014,646,,,
+c26_humber,Wren Kitchens,Apr 2024,2014,646,,,
+c26_humber,Wren Kitchens,Apr 2025,2014,646,,,
+c26_humber,Wren Kitchens,Dec 2018,2014,783,,,
+c26_humber,Wren Kitchens,Dec 2019,2014,618,,,
+c26_humber,Wren Kitchens,May 2021,2014,586,,,
+c26_humber,Wren Kitchens,May 2022,2014,683,,,
+c26_humber,Wren Kitchens,Sep 2026,2014,634,,,
+c26_humber,Wren Kitchens,Apr 2023,2015,945,,,
+c26_humber,Wren Kitchens,Apr 2024,2015,946,,,
+c26_humber,Wren Kitchens,Apr 2025,2015,946,,,
+c26_humber,Wren Kitchens,Dec 2018,2015,924,,,
+c26_humber,Wren Kitchens,Dec 2019,2015,615,,,
+c26_humber,Wren Kitchens,May 2021,2015,1020,,,
+c26_humber,Wren Kitchens,May 2022,2015,973,,,
+c26_humber,Wren Kitchens,Sep 2026,2015,956,,,
+c26_humber,Wren Kitchens,Apr 2023,2016,977,,,
+c26_humber,Wren Kitchens,Apr 2024,2016,979,,,
+c26_humber,Wren Kitchens,Apr 2025,2016,979,,,
+c26_humber,Wren Kitchens,Dec 2018,2016,954,,,
+c26_humber,Wren Kitchens,Dec 2019,2016,690,,,
+c26_humber,Wren Kitchens,May 2021,2016,1105,,,
+c26_humber,Wren Kitchens,May 2022,2016,1014,,,
+c26_humber,Wren Kitchens,Sep 2026,2016,976,,,
+c26_humber,Wren Kitchens,Apr 2023,2017,1149,,,
+c26_humber,Wren Kitchens,Apr 2024,2017,1154,,,
+c26_humber,Wren Kitchens,Apr 2025,2017,1154,,,
+c26_humber,Wren Kitchens,Dec 2018,2017,995,,,
+c26_humber,Wren Kitchens,Dec 2019,2017,715,,,
+c26_humber,Wren Kitchens,May 2021,2017,1193,,,
+c26_humber,Wren Kitchens,May 2022,2017,1150,,,
+c26_humber,Wren Kitchens,Sep 2026,2017,1148,,,
+c26_humber,Wren Kitchens,Apr 2023,2018,1018,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,Apr 2024,2018,1026,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,Apr 2025,2018,1026,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,Dec 2019,2018,804,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,May 2021,2018,1137,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,May 2022,2018,1322,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2018,1038,162.6,162.6,TRUE
+c26_humber,Wren Kitchens,Apr 2023,2019,1655,242.8,242.8,TRUE
+c26_humber,Wren Kitchens,Apr 2024,2019,1660,242.8,242.8,TRUE
+c26_humber,Wren Kitchens,Apr 2025,2019,1660,242.8,242.8,TRUE
+c26_humber,Wren Kitchens,May 2021,2019,1106,242.8,242.8,TRUE
+c26_humber,Wren Kitchens,May 2022,2019,1590,242.8,242.8,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2019,1600,242.8,242.8,TRUE
+c26_humber,Wren Kitchens,Apr 2023,2020,1541,266.5,266.5,TRUE
+c26_humber,Wren Kitchens,Apr 2024,2020,1188,266.5,266.5,TRUE
+c26_humber,Wren Kitchens,Apr 2025,2020,1179,266.5,266.5,TRUE
+c26_humber,Wren Kitchens,May 2022,2020,1057,266.5,266.5,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2020,1192,266.5,266.5,TRUE
+c26_humber,Wren Kitchens,Apr 2023,2021,2028,384.7,384.7,TRUE
+c26_humber,Wren Kitchens,Apr 2024,2021,1979,384.7,384.7,TRUE
+c26_humber,Wren Kitchens,Apr 2025,2021,1958,384.7,384.7,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2021,1892,384.7,384.7,TRUE
+c26_humber,Wren Kitchens,Apr 2024,2022,2665,436.1,436.1,TRUE
+c26_humber,Wren Kitchens,Apr 2025,2022,1900,436.1,436.1,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2022,1459,436.1,436.1,TRUE
+c26_humber,Wren Kitchens,Apr 2025,2023,1364,385.1,385.1,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2023,1493,385.1,385.1,TRUE
+c26_humber,Wren Kitchens,Sep 2026,2024,1623,325.7,325.7,TRUE
 new_southampton_cruise,Carnival plc (group only),Apr 2023,1998,173,,,
 new_southampton_cruise,Carnival plc (group only),Apr 2024,1998,173,,,
 new_southampton_cruise,Carnival plc (group only),Apr 2025,1998,173,,,
@@ -1879,6 +2631,777 @@ new_swindon_energy,Npower,Sep 2026,2022,826,7,7,TRUE
 new_swindon_energy,Npower,Apr 2025,2023,1685,-3,-3,TRUE
 new_swindon_energy,Npower,Sep 2026,2023,1437,-3,-3,TRUE
 new_swindon_energy,Npower,Sep 2026,2024,1581,,,
+new_swindon_energy,Npower and RWE,Apr 2023,1998,602,,,
+new_swindon_energy,Npower and RWE,Apr 2024,1998,603,,,
+new_swindon_energy,Npower and RWE,Apr 2025,1998,603,,,
+new_swindon_energy,Npower and RWE,Dec 2018,1998,370,,,
+new_swindon_energy,Npower and RWE,Dec 2019,1998,617,,,
+new_swindon_energy,Npower and RWE,May 2021,1998,624,,,
+new_swindon_energy,Npower and RWE,May 2022,1998,616,,,
+new_swindon_energy,Npower and RWE,Sep 2026,1998,566,,,
+new_swindon_energy,Npower and RWE,Apr 2023,1999,604,,,
+new_swindon_energy,Npower and RWE,Apr 2024,1999,606,,,
+new_swindon_energy,Npower and RWE,Apr 2025,1999,606,,,
+new_swindon_energy,Npower and RWE,Dec 2018,1999,369,,,
+new_swindon_energy,Npower and RWE,Dec 2019,1999,618,,,
+new_swindon_energy,Npower and RWE,May 2021,1999,626,,,
+new_swindon_energy,Npower and RWE,May 2022,1999,619,,,
+new_swindon_energy,Npower and RWE,Sep 2026,1999,564,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2000,530,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2000,533,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2000,533,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2000,367,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2000,553,,,
+new_swindon_energy,Npower and RWE,May 2021,2000,549,,,
+new_swindon_energy,Npower and RWE,May 2022,2000,543,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2000,517,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2001,470,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2001,470,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2001,470,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2001,305,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2001,476,,,
+new_swindon_energy,Npower and RWE,May 2021,2001,485,,,
+new_swindon_energy,Npower and RWE,May 2022,2001,479,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2001,441,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2002,533,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2002,535,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2002,535,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2002,405,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2002,548,,,
+new_swindon_energy,Npower and RWE,May 2021,2002,552,,,
+new_swindon_energy,Npower and RWE,May 2022,2002,546,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2002,514,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2003,714,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2003,713,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2003,713,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2003,470,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2003,733,,,
+new_swindon_energy,Npower and RWE,May 2021,2003,737,,,
+new_swindon_energy,Npower and RWE,May 2022,2003,730,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2003,687,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2004,792,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2004,792,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2004,792,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2004,435,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2004,814,,,
+new_swindon_energy,Npower and RWE,May 2021,2004,816,,,
+new_swindon_energy,Npower and RWE,May 2022,2004,808,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2004,735,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2005,957,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2005,960,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2005,960,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2005,616,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2005,970,,,
+new_swindon_energy,Npower and RWE,May 2021,2005,983,,,
+new_swindon_energy,Npower and RWE,May 2022,2005,976,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2005,871,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2006,1256,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2006,1257,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2006,1257,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2006,741,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2006,1284,,,
+new_swindon_energy,Npower and RWE,May 2021,2006,1299,,,
+new_swindon_energy,Npower and RWE,May 2022,2006,1293,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2006,1142,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2007,1569,,,
+new_swindon_energy,Npower and RWE,Apr 2024,2007,1568,,,
+new_swindon_energy,Npower and RWE,Apr 2025,2007,1568,,,
+new_swindon_energy,Npower and RWE,Dec 2018,2007,863,,,
+new_swindon_energy,Npower and RWE,Dec 2019,2007,1607,,,
+new_swindon_energy,Npower and RWE,May 2021,2007,1607,,,
+new_swindon_energy,Npower and RWE,May 2022,2007,1603,,,
+new_swindon_energy,Npower and RWE,Sep 2026,2007,1430,,,
+new_swindon_energy,Npower and RWE,Apr 2023,2008,1740,546,555,FALSE
+new_swindon_energy,Npower and RWE,Apr 2024,2008,1738,546,555,FALSE
+new_swindon_energy,Npower and RWE,Apr 2025,2008,1738,546,555,FALSE
+new_swindon_energy,Npower and RWE,Dec 2018,2008,803,546,555,FALSE
+new_swindon_energy,Npower and RWE,Dec 2019,2008,1773,546,555,FALSE
+new_swindon_energy,Npower and RWE,May 2021,2008,1773,546,555,FALSE
+new_swindon_energy,Npower and RWE,May 2022,2008,1771,546,555,FALSE
+new_swindon_energy,Npower and RWE,Sep 2026,2008,1652,546,555,FALSE
+new_swindon_energy,Npower and RWE,Apr 2023,2009,1796,375,384,FALSE
+new_swindon_energy,Npower and RWE,Apr 2024,2009,1796,375,384,FALSE
+new_swindon_energy,Npower and RWE,Apr 2025,2009,1796,375,384,FALSE
+new_swindon_energy,Npower and RWE,Dec 2018,2009,818,375,384,FALSE
+new_swindon_energy,Npower and RWE,Dec 2019,2009,1792,375,384,FALSE
+new_swindon_energy,Npower and RWE,May 2021,2009,1838,375,384,FALSE
+new_swindon_energy,Npower and RWE,May 2022,2009,1835,375,384,FALSE
+new_swindon_energy,Npower and RWE,Sep 2026,2009,1651,375,384,FALSE
+new_swindon_energy,Npower and RWE,Apr 2023,2010,1455,528,534,FALSE
+new_swindon_energy,Npower and RWE,Apr 2024,2010,1448,528,534,FALSE
+new_swindon_energy,Npower and RWE,Apr 2025,2010,1448,528,534,FALSE
+new_swindon_energy,Npower and RWE,Dec 2018,2010,591,528,534,FALSE
+new_swindon_energy,Npower and RWE,Dec 2019,2010,1479,528,534,FALSE
+new_swindon_energy,Npower and RWE,May 2021,2010,1498,528,534,FALSE
+new_swindon_energy,Npower and RWE,May 2022,2010,1478,528,534,FALSE
+new_swindon_energy,Npower and RWE,Sep 2026,2010,1353,528,534,FALSE
+new_swindon_energy,Npower and RWE,Apr 2023,2011,1206,426,434,FALSE
+new_swindon_energy,Npower and RWE,Apr 2024,2011,1202,426,434,FALSE
+new_swindon_energy,Npower and RWE,Apr 2025,2011,1202,426,434,FALSE
+new_swindon_energy,Npower and RWE,Dec 2018,2011,503,426,434,FALSE
+new_swindon_energy,Npower and RWE,Dec 2019,2011,1236,426,434,FALSE
+new_swindon_energy,Npower and RWE,May 2021,2011,1241,426,434,FALSE
+new_swindon_energy,Npower and RWE,May 2022,2011,1222,426,434,FALSE
+new_swindon_energy,Npower and RWE,Sep 2026,2011,1152,426,434,FALSE
+new_swindon_energy,Npower and RWE,Apr 2023,2012,1176,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2012,1178,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2012,1178,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,Dec 2018,2012,476,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2012,1157,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2012,1195,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2012,1174,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2012,1156,661.1,662.1,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2013,1228,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2013,1229,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2013,1229,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,Dec 2018,2013,487,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2013,1220,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2013,1233,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2013,1222,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2013,1230,204.3,205.3,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2014,1342,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2014,1342,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2014,1342,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,Dec 2018,2014,566,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2014,1345,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2014,1350,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2014,1333,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2014,1373,284.8,284.8,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2015,1418,434,434,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2015,1415,434,434,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2015,1415,434,434,TRUE
+new_swindon_energy,Npower and RWE,Dec 2018,2015,477,434,434,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2015,1374,434,434,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2015,1419,434,434,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2015,1407,434,434,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2015,1424,434,434,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2016,1053,438,438,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2016,1057,438,438,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2016,1057,438,438,TRUE
+new_swindon_energy,Npower and RWE,Dec 2018,2016,499,438,438,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2016,1057,438,438,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2016,1050,438,438,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2016,1045,438,438,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2016,1065,438,438,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2017,718,320,320,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2017,721,320,320,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2017,721,320,320,TRUE
+new_swindon_energy,Npower and RWE,Dec 2018,2017,492,320,320,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2017,729,320,320,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2017,721,320,320,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2017,712,320,320,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2017,715,320,320,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2018,959,342,342,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2018,965,342,342,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2018,965,342,342,TRUE
+new_swindon_energy,Npower and RWE,Dec 2019,2018,805,342,342,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2018,909,342,342,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2018,969,342,342,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2018,967,342,342,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2019,1190,692,692,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2019,1208,692,692,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2019,1208,692,692,TRUE
+new_swindon_energy,Npower and RWE,May 2021,2019,1116,692,692,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2019,1150,692,692,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2019,1181,692,692,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2020,815,239,239,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2020,886,239,239,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2020,883,239,239,TRUE
+new_swindon_energy,Npower and RWE,May 2022,2020,872,239,239,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2020,715,239,239,TRUE
+new_swindon_energy,Npower and RWE,Apr 2023,2021,645,231,231,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2021,566,231,231,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2021,516,231,231,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2021,372,231,231,TRUE
+new_swindon_energy,Npower and RWE,Apr 2024,2022,980,899,899,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2022,1162,899,899,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2022,826,899,899,TRUE
+new_swindon_energy,Npower and RWE,Apr 2025,2023,1685,-96,-96,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2023,1437,-96,-96,TRUE
+new_swindon_energy,Npower and RWE,Sep 2026,2024,1581,-40.3,-40.3,FALSE
+new_swindon_energy,RWE Generation,Apr 2023,1998,602,,,
+new_swindon_energy,RWE Generation,Apr 2024,1998,603,,,
+new_swindon_energy,RWE Generation,Apr 2025,1998,603,,,
+new_swindon_energy,RWE Generation,Dec 2018,1998,370,,,
+new_swindon_energy,RWE Generation,Dec 2019,1998,617,,,
+new_swindon_energy,RWE Generation,May 2021,1998,624,,,
+new_swindon_energy,RWE Generation,May 2022,1998,616,,,
+new_swindon_energy,RWE Generation,Sep 2026,1998,566,,,
+new_swindon_energy,RWE Generation,Apr 2023,1999,604,,,
+new_swindon_energy,RWE Generation,Apr 2024,1999,606,,,
+new_swindon_energy,RWE Generation,Apr 2025,1999,606,,,
+new_swindon_energy,RWE Generation,Dec 2018,1999,369,,,
+new_swindon_energy,RWE Generation,Dec 2019,1999,618,,,
+new_swindon_energy,RWE Generation,May 2021,1999,626,,,
+new_swindon_energy,RWE Generation,May 2022,1999,619,,,
+new_swindon_energy,RWE Generation,Sep 2026,1999,564,,,
+new_swindon_energy,RWE Generation,Apr 2023,2000,530,,,
+new_swindon_energy,RWE Generation,Apr 2024,2000,533,,,
+new_swindon_energy,RWE Generation,Apr 2025,2000,533,,,
+new_swindon_energy,RWE Generation,Dec 2018,2000,367,,,
+new_swindon_energy,RWE Generation,Dec 2019,2000,553,,,
+new_swindon_energy,RWE Generation,May 2021,2000,549,,,
+new_swindon_energy,RWE Generation,May 2022,2000,543,,,
+new_swindon_energy,RWE Generation,Sep 2026,2000,517,,,
+new_swindon_energy,RWE Generation,Apr 2023,2001,470,,,
+new_swindon_energy,RWE Generation,Apr 2024,2001,470,,,
+new_swindon_energy,RWE Generation,Apr 2025,2001,470,,,
+new_swindon_energy,RWE Generation,Dec 2018,2001,305,,,
+new_swindon_energy,RWE Generation,Dec 2019,2001,476,,,
+new_swindon_energy,RWE Generation,May 2021,2001,485,,,
+new_swindon_energy,RWE Generation,May 2022,2001,479,,,
+new_swindon_energy,RWE Generation,Sep 2026,2001,441,,,
+new_swindon_energy,RWE Generation,Apr 2023,2002,533,,,
+new_swindon_energy,RWE Generation,Apr 2024,2002,535,,,
+new_swindon_energy,RWE Generation,Apr 2025,2002,535,,,
+new_swindon_energy,RWE Generation,Dec 2018,2002,405,,,
+new_swindon_energy,RWE Generation,Dec 2019,2002,548,,,
+new_swindon_energy,RWE Generation,May 2021,2002,552,,,
+new_swindon_energy,RWE Generation,May 2022,2002,546,,,
+new_swindon_energy,RWE Generation,Sep 2026,2002,514,,,
+new_swindon_energy,RWE Generation,Apr 2023,2003,714,,,
+new_swindon_energy,RWE Generation,Apr 2024,2003,713,,,
+new_swindon_energy,RWE Generation,Apr 2025,2003,713,,,
+new_swindon_energy,RWE Generation,Dec 2018,2003,470,,,
+new_swindon_energy,RWE Generation,Dec 2019,2003,733,,,
+new_swindon_energy,RWE Generation,May 2021,2003,737,,,
+new_swindon_energy,RWE Generation,May 2022,2003,730,,,
+new_swindon_energy,RWE Generation,Sep 2026,2003,687,,,
+new_swindon_energy,RWE Generation,Apr 2023,2004,792,,,
+new_swindon_energy,RWE Generation,Apr 2024,2004,792,,,
+new_swindon_energy,RWE Generation,Apr 2025,2004,792,,,
+new_swindon_energy,RWE Generation,Dec 2018,2004,435,,,
+new_swindon_energy,RWE Generation,Dec 2019,2004,814,,,
+new_swindon_energy,RWE Generation,May 2021,2004,816,,,
+new_swindon_energy,RWE Generation,May 2022,2004,808,,,
+new_swindon_energy,RWE Generation,Sep 2026,2004,735,,,
+new_swindon_energy,RWE Generation,Apr 2023,2005,957,,,
+new_swindon_energy,RWE Generation,Apr 2024,2005,960,,,
+new_swindon_energy,RWE Generation,Apr 2025,2005,960,,,
+new_swindon_energy,RWE Generation,Dec 2018,2005,616,,,
+new_swindon_energy,RWE Generation,Dec 2019,2005,970,,,
+new_swindon_energy,RWE Generation,May 2021,2005,983,,,
+new_swindon_energy,RWE Generation,May 2022,2005,976,,,
+new_swindon_energy,RWE Generation,Sep 2026,2005,871,,,
+new_swindon_energy,RWE Generation,Apr 2023,2006,1256,,,
+new_swindon_energy,RWE Generation,Apr 2024,2006,1257,,,
+new_swindon_energy,RWE Generation,Apr 2025,2006,1257,,,
+new_swindon_energy,RWE Generation,Dec 2018,2006,741,,,
+new_swindon_energy,RWE Generation,Dec 2019,2006,1284,,,
+new_swindon_energy,RWE Generation,May 2021,2006,1299,,,
+new_swindon_energy,RWE Generation,May 2022,2006,1293,,,
+new_swindon_energy,RWE Generation,Sep 2026,2006,1142,,,
+new_swindon_energy,RWE Generation,Apr 2023,2007,1569,,,
+new_swindon_energy,RWE Generation,Apr 2024,2007,1568,,,
+new_swindon_energy,RWE Generation,Apr 2025,2007,1568,,,
+new_swindon_energy,RWE Generation,Dec 2018,2007,863,,,
+new_swindon_energy,RWE Generation,Dec 2019,2007,1607,,,
+new_swindon_energy,RWE Generation,May 2021,2007,1607,,,
+new_swindon_energy,RWE Generation,May 2022,2007,1603,,,
+new_swindon_energy,RWE Generation,Sep 2026,2007,1430,,,
+new_swindon_energy,RWE Generation,Apr 2023,2008,1740,546,555,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2008,1738,546,555,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2008,1738,546,555,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2008,803,546,555,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2008,1773,546,555,TRUE
+new_swindon_energy,RWE Generation,May 2021,2008,1773,546,555,TRUE
+new_swindon_energy,RWE Generation,May 2022,2008,1771,546,555,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2008,1652,546,555,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2009,1796,375,384,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2009,1796,375,384,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2009,1796,375,384,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2009,818,375,384,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2009,1792,375,384,TRUE
+new_swindon_energy,RWE Generation,May 2021,2009,1838,375,384,TRUE
+new_swindon_energy,RWE Generation,May 2022,2009,1835,375,384,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2009,1651,375,384,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2010,1455,528,534,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2010,1448,528,534,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2010,1448,528,534,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2010,591,528,534,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2010,1479,528,534,TRUE
+new_swindon_energy,RWE Generation,May 2021,2010,1498,528,534,TRUE
+new_swindon_energy,RWE Generation,May 2022,2010,1478,528,534,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2010,1353,528,534,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2011,1206,426,434,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2011,1202,426,434,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2011,1202,426,434,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2011,503,426,434,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2011,1236,426,434,TRUE
+new_swindon_energy,RWE Generation,May 2021,2011,1241,426,434,TRUE
+new_swindon_energy,RWE Generation,May 2022,2011,1222,426,434,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2011,1152,426,434,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2012,1176,423,424,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2012,1178,423,424,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2012,1178,423,424,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2012,476,423,424,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2012,1157,423,424,TRUE
+new_swindon_energy,RWE Generation,May 2021,2012,1195,423,424,TRUE
+new_swindon_energy,RWE Generation,May 2022,2012,1174,423,424,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2012,1156,423,424,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2013,1228,210,211,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2013,1229,210,211,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2013,1229,210,211,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2013,487,210,211,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2013,1220,210,211,TRUE
+new_swindon_energy,RWE Generation,May 2021,2013,1233,210,211,TRUE
+new_swindon_energy,RWE Generation,May 2022,2013,1222,210,211,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2013,1230,210,211,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2014,1342,115,115,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2014,1342,115,115,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2014,1342,115,115,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2014,566,115,115,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2014,1345,115,115,TRUE
+new_swindon_energy,RWE Generation,May 2021,2014,1350,115,115,TRUE
+new_swindon_energy,RWE Generation,May 2022,2014,1333,115,115,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2014,1373,115,115,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2015,1418,199,199,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2015,1415,199,199,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2015,1415,199,199,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2015,477,199,199,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2015,1374,199,199,TRUE
+new_swindon_energy,RWE Generation,May 2021,2015,1419,199,199,TRUE
+new_swindon_energy,RWE Generation,May 2022,2015,1407,199,199,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2015,1424,199,199,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2016,1053,245,245,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2016,1057,245,245,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2016,1057,245,245,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2016,499,245,245,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2016,1057,245,245,TRUE
+new_swindon_energy,RWE Generation,May 2021,2016,1050,245,245,TRUE
+new_swindon_energy,RWE Generation,May 2022,2016,1045,245,245,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2016,1065,245,245,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2017,718,149,149,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2017,721,149,149,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2017,721,149,149,TRUE
+new_swindon_energy,RWE Generation,Dec 2018,2017,492,149,149,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2017,729,149,149,TRUE
+new_swindon_energy,RWE Generation,May 2021,2017,721,149,149,TRUE
+new_swindon_energy,RWE Generation,May 2022,2017,712,149,149,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2017,715,149,149,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2018,959,141,141,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2018,965,141,141,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2018,965,141,141,TRUE
+new_swindon_energy,RWE Generation,Dec 2019,2018,805,141,141,TRUE
+new_swindon_energy,RWE Generation,May 2021,2018,909,141,141,TRUE
+new_swindon_energy,RWE Generation,May 2022,2018,969,141,141,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2018,967,141,141,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2019,1190,175,175,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2019,1208,175,175,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2019,1208,175,175,TRUE
+new_swindon_energy,RWE Generation,May 2021,2019,1116,175,175,TRUE
+new_swindon_energy,RWE Generation,May 2022,2019,1150,175,175,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2019,1181,175,175,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2020,815,19,19,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2020,886,19,19,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2020,883,19,19,TRUE
+new_swindon_energy,RWE Generation,May 2022,2020,872,19,19,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2020,715,19,19,TRUE
+new_swindon_energy,RWE Generation,Apr 2023,2021,645,312,312,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2021,566,312,312,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2021,516,312,312,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2021,372,312,312,TRUE
+new_swindon_energy,RWE Generation,Apr 2024,2022,980,892,892,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2022,1162,892,892,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2022,826,892,892,TRUE
+new_swindon_energy,RWE Generation,Apr 2025,2023,1685,-93,-93,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2023,1437,-93,-93,TRUE
+new_swindon_energy,RWE Generation,Sep 2026,2024,1581,-40.3,-40.3,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,1998,527,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,1998,528,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,1998,528,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,1998,350,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,1998,349,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,1998,522,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,1998,526,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,1998,526,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,1998,527,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,1999,491,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,1999,492,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,1999,492,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,1999,296,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,1999,306,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,1999,486,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,1999,492,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,1999,492,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,1999,491,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2000,615,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2000,616,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2000,616,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2000,371,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2000,371,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2000,609,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2000,616,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2000,616,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2000,615,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2001,636,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2001,637,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2001,636,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2001,402,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2001,404,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2001,633,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2001,635,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2001,635,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2001,637,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2002,732,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2002,733,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2002,733,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2002,348,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2002,455,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2002,731,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2002,730,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2002,730,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2002,733,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2003,742,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2003,743,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2003,743,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2003,461,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2003,467,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2003,740,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2003,740,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2003,740,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2003,743,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2004,768,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2004,769,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2004,769,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2004,476,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2004,465,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2004,767,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2004,765,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2004,766,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2004,770,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2005,896,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2005,897,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2005,898,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2005,504,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2005,508,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2005,881,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2005,893,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2005,894,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2005,898,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2006,912,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2006,914,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2006,914,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2006,531,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2006,529,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2006,897,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2006,912,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2006,912,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2006,915,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2007,1040,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2007,1042,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2007,1041,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2007,641,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2007,657,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2007,1037,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2007,1036,,,
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2007,1037,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2007,1043,,,
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2008,1317,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2008,1318,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2008,1318,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2008,877,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2008,855,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2008,1298,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2008,1314,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2008,1315,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2008,1317,1150.5,1154,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2009,1508,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2009,1509,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2009,1509,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2009,955,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2009,949,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2009,1478,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2009,1505,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2009,1506,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2009,1507,1177.5,1181,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2010,1519,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2010,1519,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2010,1518,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2010,978,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2010,964,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2010,1504,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2010,1515,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2010,1516,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2010,1493,1201,1204.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2011,1526,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2011,1527,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2011,1526,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2011,1003,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2011,999,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2011,1504,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2011,1521,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2011,1521,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2011,1491,1255,1258.9,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2012,1419,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2012,1420,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2012,1419,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2012,853,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2012,910,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2012,1385,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2012,1409,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2012,1409,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2012,1410,1205.3,1209.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2013,1464,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2013,1466,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2013,1466,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2013,850,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2013,901,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2013,1444,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2013,1454,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2013,1454,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2013,1461,1357.2,1361.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2014,1402,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2014,1403,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2014,1403,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2014,901,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2014,889,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2014,1353,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2014,1390,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2014,1391,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2014,1388,1459.2,1463.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2015,1332,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2015,1333,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2015,1333,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2015,884,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2015,756,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2015,1276,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2015,1316,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2015,1317,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2015,1316,1411.1,1414.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2016,1259,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2016,1261,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2016,1262,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2017,2016,889,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2016,739,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2016,1225,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2016,1247,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2016,1248,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2016,1249,1417.2,1421.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2017,1195,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2017,1197,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2017,1197,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2018,2017,727,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2017,1118,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2017,1193,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2017,1182,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2017,1187,1349.5,1353,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2018,1139,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2018,1141,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2018,1141,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Dec 2019,2018,923,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2018,1170,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2018,1125,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2018,1131,1382.6,1386.5,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2019,1205,1511.3,1515.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2019,1213,1511.3,1515.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2019,1213,1511.3,1515.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2021,2019,1203,1511.3,1515.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2019,1200,1511.3,1515.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2019,1204,1511.3,1515.1,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2020,1266,1469,1480.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2020,1419,1469,1480.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2020,1425,1469,1480.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),May 2022,2020,1219,1469,1480.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2020,1417,1469,1480.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2023,2021,1235,1526,1526,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2021,1097,1526,1526,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2021,1217,1526,1526,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2021,1166,1526,1526,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2024,2022,988,1539.5,1552.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2022,818,1539.5,1552.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2022,1152,1539.5,1552.4,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Apr 2025,2023,817,1785.2,1798.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2023,1226,1785.2,1798.2,TRUE
+new_swindon_energy,Thames Water (London's water and sewerage),Sep 2026,2024,1217,1756,1756,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,1998,359,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,1998,361,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,1998,361,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,1998,408,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,1998,365,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,1998,364,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,1998,362,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,1998,330,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,1999,304,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,1999,303,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,1999,303,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,1999,338,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,1999,310,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,1999,311,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,1999,308,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,1999,265,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2000,337,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2000,337,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2000,337,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2000,391,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2000,342,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2000,343,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2000,340,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2000,302,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2001,430,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2001,430,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2001,430,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2001,441,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2001,428,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2001,440,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2001,431,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2001,370,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2002,517,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2002,516,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2002,516,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2002,504,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2002,536,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2002,534,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2002,525,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2002,456,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2003,552,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2003,553,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2003,553,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2003,503,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2003,570,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2003,575,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2003,564,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2003,478,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2004,522,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2004,521,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2004,521,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2004,490,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2004,534,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2004,543,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2004,533,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2004,453,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2005,539,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2005,539,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2005,539,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2005,558,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2005,560,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2005,556,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2005,546,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2005,488,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2006,537,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2006,535,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2006,535,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2006,546,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2006,565,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2006,572,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2006,564,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2006,461,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2007,549,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2007,548,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2007,548,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2007,531,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2007,578,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2007,570,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2007,561,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2007,467,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2008,558,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2008,546,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2008,546,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2008,527,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2008,561,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2008,568,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2008,562,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2008,452,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2009,433,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2009,428,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2009,428,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2009,352,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2009,446,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2009,459,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2009,452,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2009,392,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2010,592,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2010,591,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2010,591,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2010,490,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2010,595,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2010,605,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2010,599,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2010,540,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2011,496,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2011,499,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2011,499,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2011,417,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2011,503,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2011,512,,,
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2011,505,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2011,445,,,
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2012,634,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2012,622,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2012,622,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2012,522,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2012,637,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2012,653,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2012,647,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2012,562,377.1,377.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2013,737,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2013,714,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2013,714,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2013,565,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2013,762,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2013,753,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2013,748,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2013,638,356.8,356.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2014,786,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2014,762,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2014,762,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2014,648,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2014,807,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2014,802,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2014,795,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2014,664,440.8,440.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2015,728,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2015,694,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2015,694,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2015,546,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2015,702,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2015,740,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2015,734,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2015,596,455.8,455.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2016,872,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2016,858,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2016,858,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2016,728,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2016,861,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2016,884,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2016,879,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2016,758,434.4,434.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2017,878,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2017,913,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2017,913,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2018,2017,754,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2017,816,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2017,836,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2017,879,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2017,784,457.1,457.1,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2018,812,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2018,808,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2018,808,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Dec 2019,2018,848,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2018,843,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2018,857,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2018,682,412.6,412.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2019,881,417.8,417.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2019,854,417.8,417.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2019,854,417.8,417.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2021,2019,778,417.8,417.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2019,865,417.8,417.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2019,742,417.8,417.8,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2020,640,348.6,348.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2020,739,348.6,348.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2020,732,348.6,348.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,May 2022,2020,656,348.6,348.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2020,595,348.6,348.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2023,2021,626,424.6,424.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2021,418,424.6,424.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2021,420,424.6,424.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2021,277,424.6,424.6,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2024,2022,561,408.4,408.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2022,657,408.4,408.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2022,262,408.4,408.4,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Apr 2025,2023,761,419.3,419.3,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2023,285,419.3,419.3,TRUE
+new_swindon_machinery,BMW (UK) Manufacturing,Sep 2026,2024,239,327.2,327.2,TRUE
 new_swindon_machinery,Honda,Apr 2023,1998,359,,,
 new_swindon_machinery,Honda,Apr 2024,1998,361,,,
 new_swindon_machinery,Honda,Apr 2025,1998,361,,,
@@ -2631,3 +4154,191 @@ pharma,Unexplained,Sep 2026,2022,3486,,,
 pharma,Unexplained,Apr 2025,2023,226,,,
 pharma,Unexplained,Sep 2026,2023,1899,,,
 pharma,Unexplained,Sep 2026,2024,2612,,,
+pharma,Vertex,Apr 2023,1998,108,,,
+pharma,Vertex,Apr 2024,1998,107,,,
+pharma,Vertex,Apr 2025,1998,107,,,
+pharma,Vertex,Dec 2018,1998,84,,,
+pharma,Vertex,Dec 2019,1998,84,,,
+pharma,Vertex,May 2021,1998,109,,,
+pharma,Vertex,May 2022,1998,110,,,
+pharma,Vertex,Sep 2026,1998,73,,,
+pharma,Vertex,Apr 2023,1999,101,,,
+pharma,Vertex,Apr 2024,1999,100,,,
+pharma,Vertex,Apr 2025,1999,100,,,
+pharma,Vertex,Dec 2018,1999,78,,,
+pharma,Vertex,Dec 2019,1999,90,,,
+pharma,Vertex,May 2021,1999,102,,,
+pharma,Vertex,May 2022,1999,103,,,
+pharma,Vertex,Sep 2026,1999,75,,,
+pharma,Vertex,Apr 2023,2000,95,,,
+pharma,Vertex,Apr 2024,2000,95,,,
+pharma,Vertex,Apr 2025,2000,95,,,
+pharma,Vertex,Dec 2018,2000,71,,,
+pharma,Vertex,Dec 2019,2000,95,,,
+pharma,Vertex,May 2021,2000,97,,,
+pharma,Vertex,May 2022,2000,96,,,
+pharma,Vertex,Sep 2026,2000,75,,,
+pharma,Vertex,Apr 2023,2001,72,,,
+pharma,Vertex,Apr 2024,2001,72,,,
+pharma,Vertex,Apr 2025,2001,72,,,
+pharma,Vertex,Dec 2018,2001,61,,,
+pharma,Vertex,Dec 2019,2001,95,,,
+pharma,Vertex,May 2021,2001,73,,,
+pharma,Vertex,May 2022,2001,73,,,
+pharma,Vertex,Sep 2026,2001,75,,,
+pharma,Vertex,Apr 2023,2002,70,,,
+pharma,Vertex,Apr 2024,2002,70,,,
+pharma,Vertex,Apr 2025,2002,70,,,
+pharma,Vertex,Dec 2018,2002,61,,,
+pharma,Vertex,Dec 2019,2002,98,,,
+pharma,Vertex,May 2021,2002,70,,,
+pharma,Vertex,May 2022,2002,70,,,
+pharma,Vertex,Sep 2026,2002,71,,,
+pharma,Vertex,Apr 2023,2003,66,,,
+pharma,Vertex,Apr 2024,2003,66,,,
+pharma,Vertex,Apr 2025,2003,66,,,
+pharma,Vertex,Dec 2018,2003,61,,,
+pharma,Vertex,Dec 2019,2003,95,,,
+pharma,Vertex,May 2021,2003,67,,,
+pharma,Vertex,May 2022,2003,67,,,
+pharma,Vertex,Sep 2026,2003,66,,,
+pharma,Vertex,Apr 2023,2004,61,,,
+pharma,Vertex,Apr 2024,2004,61,,,
+pharma,Vertex,Apr 2025,2004,61,,,
+pharma,Vertex,Dec 2018,2004,49,,,
+pharma,Vertex,Dec 2019,2004,81,,,
+pharma,Vertex,May 2021,2004,61,,,
+pharma,Vertex,May 2022,2004,61,,,
+pharma,Vertex,Sep 2026,2004,63,,,
+pharma,Vertex,Apr 2023,2005,59,,,
+pharma,Vertex,Apr 2024,2005,59,,,
+pharma,Vertex,Apr 2025,2005,59,,,
+pharma,Vertex,Dec 2018,2005,45,,,
+pharma,Vertex,Dec 2019,2005,78,,,
+pharma,Vertex,May 2021,2005,59,,,
+pharma,Vertex,May 2022,2005,60,,,
+pharma,Vertex,Sep 2026,2005,61,,,
+pharma,Vertex,Apr 2023,2006,64,,,
+pharma,Vertex,Apr 2024,2006,64,,,
+pharma,Vertex,Apr 2025,2006,65,,,
+pharma,Vertex,Dec 2018,2006,47,,,
+pharma,Vertex,Dec 2019,2006,85,,,
+pharma,Vertex,May 2021,2006,66,,,
+pharma,Vertex,May 2022,2006,66,,,
+pharma,Vertex,Sep 2026,2006,66,,,
+pharma,Vertex,Apr 2023,2007,66,,,
+pharma,Vertex,Apr 2024,2007,66,,,
+pharma,Vertex,Apr 2025,2007,66,,,
+pharma,Vertex,Dec 2018,2007,52,,,
+pharma,Vertex,Dec 2019,2007,75,,,
+pharma,Vertex,May 2021,2007,67,,,
+pharma,Vertex,May 2022,2007,67,,,
+pharma,Vertex,Sep 2026,2007,64,,,
+pharma,Vertex,Apr 2023,2008,59,,,
+pharma,Vertex,Apr 2024,2008,59,,,
+pharma,Vertex,Apr 2025,2008,59,,,
+pharma,Vertex,Dec 2018,2008,65,,,
+pharma,Vertex,Dec 2019,2008,65,,,
+pharma,Vertex,May 2021,2008,59,,,
+pharma,Vertex,May 2022,2008,59,,,
+pharma,Vertex,Sep 2026,2008,58,,,
+pharma,Vertex,Apr 2023,2009,63,,,
+pharma,Vertex,Apr 2024,2009,63,,,
+pharma,Vertex,Apr 2025,2009,62,,,
+pharma,Vertex,Dec 2018,2009,64,,,
+pharma,Vertex,Dec 2019,2009,67,,,
+pharma,Vertex,May 2021,2009,64,,,
+pharma,Vertex,May 2022,2009,64,,,
+pharma,Vertex,Sep 2026,2009,59,,,
+pharma,Vertex,Apr 2023,2010,58,,,
+pharma,Vertex,Apr 2024,2010,58,,,
+pharma,Vertex,Apr 2025,2010,57,,,
+pharma,Vertex,Dec 2018,2010,60,,,
+pharma,Vertex,Dec 2019,2010,59,,,
+pharma,Vertex,May 2021,2010,58,,,
+pharma,Vertex,May 2022,2010,58,,,
+pharma,Vertex,Sep 2026,2010,54,,,
+pharma,Vertex,Apr 2023,2011,42,,,
+pharma,Vertex,Apr 2024,2011,42,,,
+pharma,Vertex,Apr 2025,2011,43,,,
+pharma,Vertex,Dec 2018,2011,51,,,
+pharma,Vertex,Dec 2019,2011,55,,,
+pharma,Vertex,May 2021,2011,44,,,
+pharma,Vertex,May 2022,2011,44,,,
+pharma,Vertex,Sep 2026,2011,39,,,
+pharma,Vertex,Apr 2023,2012,35,13.9,32,TRUE
+pharma,Vertex,Apr 2024,2012,36,13.9,32,TRUE
+pharma,Vertex,Apr 2025,2012,35,13.9,32,TRUE
+pharma,Vertex,Dec 2018,2012,48,13.9,32,TRUE
+pharma,Vertex,Dec 2019,2012,52,13.9,32,TRUE
+pharma,Vertex,May 2021,2012,36,13.9,32,TRUE
+pharma,Vertex,May 2022,2012,36,13.9,32,TRUE
+pharma,Vertex,Sep 2026,2012,34,13.9,32,TRUE
+pharma,Vertex,Apr 2023,2013,57,20.3,45,TRUE
+pharma,Vertex,Apr 2024,2013,56,20.3,45,TRUE
+pharma,Vertex,Apr 2025,2013,55,20.3,45,TRUE
+pharma,Vertex,Dec 2018,2013,57,20.3,45,TRUE
+pharma,Vertex,Dec 2019,2013,69,20.3,45,TRUE
+pharma,Vertex,May 2021,2013,57,20.3,45,TRUE
+pharma,Vertex,May 2022,2013,55,20.3,45,TRUE
+pharma,Vertex,Sep 2026,2013,59,20.3,45,TRUE
+pharma,Vertex,Apr 2023,2014,64,20.1,58.5,TRUE
+pharma,Vertex,Apr 2024,2014,64,20.1,58.5,TRUE
+pharma,Vertex,Apr 2025,2014,64,20.1,58.5,TRUE
+pharma,Vertex,Dec 2018,2014,65,20.1,58.5,TRUE
+pharma,Vertex,Dec 2019,2014,80,20.1,58.5,TRUE
+pharma,Vertex,May 2021,2014,66,20.1,58.5,TRUE
+pharma,Vertex,May 2022,2014,58,20.1,58.5,TRUE
+pharma,Vertex,Sep 2026,2014,59,20.1,58.5,TRUE
+pharma,Vertex,Apr 2023,2015,82,-66.1,76.4,TRUE
+pharma,Vertex,Apr 2024,2015,81,-66.1,76.4,TRUE
+pharma,Vertex,Apr 2025,2015,82,-66.1,76.4,TRUE
+pharma,Vertex,Dec 2018,2015,114,-66.1,76.4,TRUE
+pharma,Vertex,Dec 2019,2015,91,-66.1,76.4,TRUE
+pharma,Vertex,May 2021,2015,84,-66.1,76.4,TRUE
+pharma,Vertex,May 2022,2015,81,-66.1,76.4,TRUE
+pharma,Vertex,Sep 2026,2015,202,-66.1,76.4,TRUE
+pharma,Vertex,Apr 2023,2016,140,-6.8,144.2,TRUE
+pharma,Vertex,Apr 2024,2016,139,-6.8,144.2,TRUE
+pharma,Vertex,Apr 2025,2016,139,-6.8,144.2,TRUE
+pharma,Vertex,Dec 2018,2016,149,-6.8,144.2,TRUE
+pharma,Vertex,Dec 2019,2016,124,-6.8,144.2,TRUE
+pharma,Vertex,May 2021,2016,153,-6.8,144.2,TRUE
+pharma,Vertex,May 2022,2016,142,-6.8,144.2,TRUE
+pharma,Vertex,Sep 2026,2016,440,-6.8,144.2,TRUE
+pharma,Vertex,Apr 2023,2017,144,9.4,237.2,TRUE
+pharma,Vertex,Apr 2024,2017,143,9.4,237.2,TRUE
+pharma,Vertex,Apr 2025,2017,143,9.4,237.2,TRUE
+pharma,Vertex,Dec 2018,2017,98,9.4,237.2,TRUE
+pharma,Vertex,Dec 2019,2017,127,9.4,237.2,TRUE
+pharma,Vertex,May 2021,2017,147,9.4,237.2,TRUE
+pharma,Vertex,May 2022,2017,142,9.4,237.2,TRUE
+pharma,Vertex,Sep 2026,2017,249,9.4,237.2,TRUE
+pharma,Vertex,Apr 2023,2018,139,-11.7,159.7,TRUE
+pharma,Vertex,Apr 2024,2018,139,-11.7,159.7,TRUE
+pharma,Vertex,Apr 2025,2018,139,-11.7,159.7,TRUE
+pharma,Vertex,Dec 2019,2018,129,-11.7,159.7,TRUE
+pharma,Vertex,May 2021,2018,152,-11.7,159.7,TRUE
+pharma,Vertex,May 2022,2018,164,-11.7,159.7,TRUE
+pharma,Vertex,Sep 2026,2018,386,-11.7,159.7,TRUE
+pharma,Vertex,Apr 2023,2019,179,167.1,311,TRUE
+pharma,Vertex,Apr 2024,2019,178,167.1,311,TRUE
+pharma,Vertex,Apr 2025,2019,179,167.1,311,TRUE
+pharma,Vertex,May 2021,2019,144,167.1,311,TRUE
+pharma,Vertex,May 2022,2019,180,167.1,311,TRUE
+pharma,Vertex,Sep 2026,2019,365,167.1,311,TRUE
+pharma,Vertex,Apr 2023,2020,191,664.3,841.6,TRUE
+pharma,Vertex,Apr 2024,2020,213,664.3,841.6,TRUE
+pharma,Vertex,Apr 2025,2020,213,664.3,841.6,TRUE
+pharma,Vertex,May 2022,2020,157,664.3,841.6,TRUE
+pharma,Vertex,Sep 2026,2020,1761,664.3,841.6,TRUE
+pharma,Vertex,Apr 2023,2021,197,492.5,719.4,TRUE
+pharma,Vertex,Apr 2024,2021,223,492.5,719.4,TRUE
+pharma,Vertex,Apr 2025,2021,238,492.5,719.4,TRUE
+pharma,Vertex,Sep 2026,2021,1697,492.5,719.4,TRUE
+pharma,Vertex,Apr 2024,2022,280,1109.9,1380.9,TRUE
+pharma,Vertex,Apr 2025,2022,290,1109.9,1380.9,TRUE
+pharma,Vertex,Sep 2026,2022,2549,1109.9,1380.9,TRUE
+pharma,Vertex,Apr 2025,2023,183,1107.8,1306.4,TRUE
+pharma,Vertex,Sep 2026,2023,1498,1107.8,1306.4,TRUE
+pharma,Vertex,Sep 2026,2024,2041,1468,1675.7,TRUE

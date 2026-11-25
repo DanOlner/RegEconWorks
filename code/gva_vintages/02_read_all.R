@@ -8,6 +8,7 @@
 #   local/gva_vintages/ons_long/<version>.parquet   version, sheet, level, measure, area, industry, year, value, flag
 #   local/gva_vintages/industry_sic.csv             the SIC divisions each industry key covers
 #   docs/chunks/gva_vintages/outputs/ons_files.csv  every file: edition, role, tables, areas, industries, years, flags
+#   docs/chunks/gva_vintages/outputs/ons_notes.csv  every line of every file's Information, Notes, Notice and Correction sheets
 # Run from the project root:  Rscript code/gva_vintages/02_read_all.R
 source('code/gva_vintages/functions.R')
 dir.create(ons_long, recursive = TRUE, showWarnings = FALSE)
@@ -69,3 +70,23 @@ print(inv %>% group_by(level, measure) %>% summarise(files = n(), cells = sum(ce
 cat('\nFlags (non-numeric cells) by text:\n')
 print(ons %>% filter(!is.na(flag)) %>% count(version, flag) %>% collect() %>% arrange(version), n = 50)
 cat(sprintf('\nIndustry keys with SIC divisions: %d\n', n_distinct(isic$industry)))
+
+# THE NOTES SHEETS----
+# Every sheet that isn't a table or a map layout (Information, Notes, Notice, Correction), line by line, so the report
+# can quote what ONS printed inside the files themselves: caveats, revisions policy, and the notices that came with
+# a correction. Each line's cells are joined with " | ".
+TEXT_SHEETS <- c('information', 'notes', 'notice', 'correction')
+read_text_sheet <- function(path, sheet) {
+  x <- suppressMessages(read_excel(path, sheet = sheet, col_names = FALSE, col_types = 'text', .name_repair = 'minimal'))
+  if (!nrow(x)) return(tibble(line = integer(), text = character()))
+  tibble(text = apply(as.matrix(x), 1, \(r) { r <- str_squish(r[!is.na(r)]); paste(r[nzchar(r)], collapse = ' | ') })) %>%
+    mutate(line = row_number()) %>% filter(nzchar(text)) %>% select(line, text)
+}
+notes <- versions %>% select(version, local) %>%
+  mutate(sheet = map(local, \(f) excel_sheets(f) %>% keep(\(s) tolower(s) %in% TEXT_SHEETS))) %>% unnest(sheet) %>%
+  mutate(lines = map2(local, sheet, read_text_sheet)) %>% unnest(lines) %>%
+  left_join(files %>% select(version, published, edition, role), by = 'version') %>%
+  select(version, published, edition, role, sheet, line, text) %>% arrange(published, sheet, line)
+write_output(notes, 'ons_notes.csv')
+cat(sprintf('\nNotes sheets: %d lines from %d sheets in %d files\n', nrow(notes), n_distinct(paste(notes$version, notes$sheet)), n_distinct(notes$version)))
+print(notes %>% count(edition, role, sheet) %>% pivot_wider(names_from = sheet, values_from = n), n = Inf)

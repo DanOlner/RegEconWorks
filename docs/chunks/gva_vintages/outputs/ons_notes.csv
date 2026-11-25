@@ -1,0 +1,380 @@
+version,published,edition,role,sheet,line,text
+v1,2017-12-20,Dec 2017,first,Information,1,Regional gross value added (balanced) reference tables
+v1,2017-12-20,Dec 2017,first,Information,3,These tables are part of the balanced regional gross value added (GVA(B)) dataset published on 20 December 2017.
+v1,2017-12-20,Dec 2017,first,Information,5,These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for NUTS1 and NUTS2 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures.
+v1,2017-12-20,Dec 2017,first,Information,10,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v1,2017-12-20,Dec 2017,first,Information,15,Further information about the balancing process can be found in the article:
+v1,2017-12-20,Dec 2017,first,Information,16,Development of a balanced measure of regional gross value added
+v1,2017-12-20,Dec 2017,first,Information,19,Contents:
+v1,2017-12-20,Dec 2017,first,Information,20,Table1 | NUTS1 & UK chained volume measures
+v1,2017-12-20,Dec 2017,first,Information,21,Table2 | NUTS2 chained volume measures
+v1,2017-12-20,Dec 2017,first,Information,22,Table3 | NUTS1 & UK current price estimates
+v1,2017-12-20,Dec 2017,first,Information,23,Table4 | NUTS2 current price estimates
+v1,2017-12-20,Dec 2017,first,Information,24,Table5 | NUTS1 & UK implied deflators
+v1,2017-12-20,Dec 2017,first,Information,25,Table6 | NUTS2 implied deflators
+v1,2017-12-20,Dec 2017,first,Information,28,Contact details:
+v1,2017-12-20,Dec 2017,first,Information,29,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v1,2017-12-20,Dec 2017,first,Information,31,Statistician | General enquiries
+v1,2017-12-20,Dec 2017,first,Information,32,Trevor Fenton | Regional Accounts
+v1,2017-12-20,Dec 2017,first,Information,33,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v1,2017-12-20,Dec 2017,first,Information,34,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v2,2018-12-11,Dec 2018,first,Information,1,Regional gross value added (balanced) reference tables
+v2,2018-12-11,Dec 2018,first,Information,3,These tables are part of the balanced regional gross value added (GVA(B)) dataset published on 12December 2018.
+v2,2018-12-11,Dec 2018,first,Information,5,These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for NUTS1 and NUTS2 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures.
+v2,2018-12-11,Dec 2018,first,Information,10,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v2,2018-12-11,Dec 2018,first,Information,15,Further information about the balancing process can be found in the article:
+v2,2018-12-11,Dec 2018,first,Information,16,Development of a balanced measure of regional gross value added
+v2,2018-12-11,Dec 2018,first,Information,18,Contents:
+v2,2018-12-11,Dec 2018,first,Information,19,Table 1a | NUTS1 & UK chained volume measures
+v2,2018-12-11,Dec 2018,first,Information,20,Table 1b | NUTS1 & UK chained volume measures pounds millions
+v2,2018-12-11,Dec 2018,first,Information,21,Table 1c | NUTS1 & UK current price estimates
+v2,2018-12-11,Dec 2018,first,Information,22,Table 1d | NUTS1 implied deflators
+v2,2018-12-11,Dec 2018,first,Information,23,Table 2a | NUTS2 & UK chained volume measures
+v2,2018-12-11,Dec 2018,first,Information,24,Table 2b | NUTS2 & UK chained volume measures pounds millions
+v2,2018-12-11,Dec 2018,first,Information,25,Table 2c | NUTS2 & UK current price measures
+v2,2018-12-11,Dec 2018,first,Information,26,Table 2d | NUTS2 implied deflators
+v2,2018-12-11,Dec 2018,first,Information,27,Table 3a | NUTS3 & UK chained volume measures
+v2,2018-12-11,Dec 2018,first,Information,28,Table 3b | NUTS3 & UK chained volume measures pounds millions
+v2,2018-12-11,Dec 2018,first,Information,29,Table 3c | NUTS3 & UK current price measures
+v2,2018-12-11,Dec 2018,first,Information,30,Table 3d | NUTS3 implied deflators
+v2,2018-12-11,Dec 2018,first,Information,32,Contact details:
+v2,2018-12-11,Dec 2018,first,Information,33,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v2,2018-12-11,Dec 2018,first,Information,35,Statistician | General enquiries
+v2,2018-12-11,Dec 2018,first,Information,36,Trevor Fenton | Regional Accounts
+v2,2018-12-11,Dec 2018,first,Information,37,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v2,2018-12-11,Dec 2018,first,Information,38,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v3,2018-12-12,Dec 2018,replacement,Information,1,Regional gross value added (balanced) reference tables
+v3,2018-12-12,Dec 2018,replacement,Information,3,These tables are part of the balanced regional gross value added (GVA(B)) dataset published on 12December 2018.
+v3,2018-12-12,Dec 2018,replacement,Information,5,These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for NUTS1 and NUTS2 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures.
+v3,2018-12-12,Dec 2018,replacement,Information,10,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v3,2018-12-12,Dec 2018,replacement,Information,15,Further information about the balancing process can be found in the article:
+v3,2018-12-12,Dec 2018,replacement,Information,16,Development of a balanced measure of regional gross value added
+v3,2018-12-12,Dec 2018,replacement,Information,18,Contents:
+v3,2018-12-12,Dec 2018,replacement,Information,19,Table 1a | NUTS1 & UK chained volume measures
+v3,2018-12-12,Dec 2018,replacement,Information,20,Table 1b | NUTS1 & UK chained volume measures pounds millions
+v3,2018-12-12,Dec 2018,replacement,Information,21,Table 1c | NUTS1 & UK current price estimates
+v3,2018-12-12,Dec 2018,replacement,Information,22,Table 1d | NUTS1 & UK implied deflators
+v3,2018-12-12,Dec 2018,replacement,Information,23,Table 2a | NUTS2 chained volume measures
+v3,2018-12-12,Dec 2018,replacement,Information,24,Table 2b | NUTS2 chained volume measures pounds millions
+v3,2018-12-12,Dec 2018,replacement,Information,25,Table 2c | NUTS2 current price measures
+v3,2018-12-12,Dec 2018,replacement,Information,26,Table 2d | NUTS2 implied deflators
+v3,2018-12-12,Dec 2018,replacement,Information,27,Table 3a | NUTS3 chained volume measures
+v3,2018-12-12,Dec 2018,replacement,Information,28,Table 3b | NUTS3 chained volume measures pounds millions
+v3,2018-12-12,Dec 2018,replacement,Information,29,Table 3c | NUTS3 current price measures
+v3,2018-12-12,Dec 2018,replacement,Information,30,Table 3d | NUTS3 implied deflators
+v3,2018-12-12,Dec 2018,replacement,Information,32,Contact details:
+v3,2018-12-12,Dec 2018,replacement,Information,33,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v3,2018-12-12,Dec 2018,replacement,Information,35,Statistician | General enquiries
+v3,2018-12-12,Dec 2018,replacement,Information,36,Trevor Fenton | Regional Accounts
+v3,2018-12-12,Dec 2018,replacement,Information,37,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v3,2018-12-12,Dec 2018,replacement,Information,38,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v3,2018-12-12,Dec 2018,replacement,Notice,1,Notice
+v3,2018-12-12,Dec 2018,replacement,Notice,2,12th December 2018
+v3,2018-12-12,Dec 2018,replacement,Notice,3,When we first published this table the implied deflators were rounded to integer values. We have now corrected these figures to display to 1dp. We apologise for any inconvenience caused.
+v4,2018-12-19,Dec 2018,replacement,Correction,1,Correction
+v4,2018-12-19,Dec 2018,replacement,Correction,2,19th December 2018
+v4,2018-12-19,Dec 2018,replacement,Correction,3,We have updated the data in table 3b (rows 6086 to 9319) as chained volume measure (CVM) index data were inadvertently presented in these rows instead of CVM pounds millions data. We apologise for any inconvenience caused.
+v4,2018-12-19,Dec 2018,replacement,Correction,8,Notice
+v4,2018-12-19,Dec 2018,replacement,Correction,9,12th December 2018
+v4,2018-12-19,Dec 2018,replacement,Correction,10,When we first published this table the implied deflators were rounded to integer values. We have now corrected these figures to display to 1dp. We apologise for any inconvenience caused.
+v4,2018-12-19,Dec 2018,replacement,Information,1,Regional gross value added (balanced) reference tables
+v4,2018-12-19,Dec 2018,replacement,Information,3,These tables are part of the balanced regional gross value added (GVA(B)) dataset published on 12December 2018.
+v4,2018-12-19,Dec 2018,replacement,Information,5,These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for NUTS1 and NUTS2 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures.
+v4,2018-12-19,Dec 2018,replacement,Information,10,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v4,2018-12-19,Dec 2018,replacement,Information,15,Further information about the balancing process can be found in the article:
+v4,2018-12-19,Dec 2018,replacement,Information,16,Development of a balanced measure of regional gross value added
+v4,2018-12-19,Dec 2018,replacement,Information,18,Contents:
+v4,2018-12-19,Dec 2018,replacement,Information,19,Table 1a | NUTS1 & UK chained volume measures
+v4,2018-12-19,Dec 2018,replacement,Information,20,Table 1b | NUTS1 & UK chained volume measures pounds millions
+v4,2018-12-19,Dec 2018,replacement,Information,21,Table 1c | NUTS1 & UK current price estimates
+v4,2018-12-19,Dec 2018,replacement,Information,22,Table 1d | NUTS1 & UK implied deflators
+v4,2018-12-19,Dec 2018,replacement,Information,23,Table 2a | NUTS2 chained volume measures
+v4,2018-12-19,Dec 2018,replacement,Information,24,Table 2b | NUTS2 chained volume measures pounds millions
+v4,2018-12-19,Dec 2018,replacement,Information,25,Table 2c | NUTS2 current price measures
+v4,2018-12-19,Dec 2018,replacement,Information,26,Table 2d | NUTS2 implied deflators
+v4,2018-12-19,Dec 2018,replacement,Information,27,Table 3a | NUTS3 chained volume measures
+v4,2018-12-19,Dec 2018,replacement,Information,28,Table 3b | NUTS3 chained volume measures pounds millions
+v4,2018-12-19,Dec 2018,replacement,Information,29,Table 3c | NUTS3 current price measures
+v4,2018-12-19,Dec 2018,replacement,Information,30,Table 3d | NUTS3 implied deflators
+v4,2018-12-19,Dec 2018,replacement,Information,32,Contact details:
+v4,2018-12-19,Dec 2018,replacement,Information,33,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v4,2018-12-19,Dec 2018,replacement,Information,35,Statistician | General enquiries
+v4,2018-12-19,Dec 2018,replacement,Information,36,Trevor Fenton | Regional Accounts
+v4,2018-12-19,Dec 2018,replacement,Information,37,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v4,2018-12-19,Dec 2018,replacement,Information,38,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v5,2019-12-19,Dec 2019,first,Information,2,Regional gross value added (balanced) by industry: all NUTS level regions
+v5,2019-12-19,Dec 2019,first,Information,4,These tables are part of the regional economic activity by gross domestic product release published on 19 December 2019.
+v5,2019-12-19,Dec 2019,first,Information,6,"These data are classified as National Statistics, according to the Code of Practice for official statistics."
+v5,2019-12-19,Dec 2019,first,Information,7,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for NUTS1, NUTS2 and NUTS3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures."
+v5,2019-12-19,Dec 2019,first,Information,12,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v5,2019-12-19,Dec 2019,first,Information,17,Further information about the balancing process can be found in the article:
+v5,2019-12-19,Dec 2019,first,Information,18,Development of a balanced measure of regional gross value added
+v5,2019-12-19,Dec 2019,first,Information,20,Contents:
+v5,2019-12-19,Dec 2019,first,Information,21,Table 1a | NUTS1 & UK chained volume measures index
+v5,2019-12-19,Dec 2019,first,Information,22,Table 1b | NUTS1 & UK chained volume measures in 2016 money value
+v5,2019-12-19,Dec 2019,first,Information,23,Table 1c | NUTS1 & UK current price estimates
+v5,2019-12-19,Dec 2019,first,Information,24,Table 1d | NUTS1 & UK implied deflators
+v5,2019-12-19,Dec 2019,first,Information,25,Table 2a | NUTS2 chained volume measures index
+v5,2019-12-19,Dec 2019,first,Information,26,Table 2b | NUTS2 chained volume measures in 2016 money value
+v5,2019-12-19,Dec 2019,first,Information,27,Table 2c | NUTS2 current price measures
+v5,2019-12-19,Dec 2019,first,Information,28,Table 2d | NUTS2 implied deflators
+v5,2019-12-19,Dec 2019,first,Information,29,Table 3a | NUTS3 chained volume measures index
+v5,2019-12-19,Dec 2019,first,Information,30,Table 3b | NUTS3 chained volume measures in 2016 money value
+v5,2019-12-19,Dec 2019,first,Information,31,Table 3c | NUTS3 current price measures
+v5,2019-12-19,Dec 2019,first,Information,32,Table 3d | NUTS3 implied deflators
+v5,2019-12-19,Dec 2019,first,Information,34,Contact details:
+v5,2019-12-19,Dec 2019,first,Information,35,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v5,2019-12-19,Dec 2019,first,Information,37,Statistician | General enquiries
+v5,2019-12-19,Dec 2019,first,Information,38,Trevor Fenton | Regional Accounts
+v5,2019-12-19,Dec 2019,first,Information,39,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v5,2019-12-19,Dec 2019,first,Information,40,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v6,2021-05-26,May 2021,first,Information,2,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v6,2021-05-26,May 2021,first,Information,4,These tables are part of the regional economic activity by gross domestic product release published on 26 May 2021.
+v6,2021-05-26,May 2021,first,Information,6,"These data are classified as National Statistics, according to the Code of Practice for official statistics."
+v6,2021-05-26,May 2021,first,Information,8,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures."
+v6,2021-05-26,May 2021,first,Information,9,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v6,2021-05-26,May 2021,first,Information,10,Further information about the balancing process can be found in the article:
+v6,2021-05-26,May 2021,first,Information,11,Development of a balanced measure of regional gross value added
+v6,2021-05-26,May 2021,first,Information,13,Contents:
+v6,2021-05-26,May 2021,first,Information,14,Table 1a | ITL1 & UK chained volume measures index
+v6,2021-05-26,May 2021,first,Information,15,Table 1b | ITL1 & UK chained volume measures in 2018 money value
+v6,2021-05-26,May 2021,first,Information,16,Table 1c | ITL1 & UK current price estimates
+v6,2021-05-26,May 2021,first,Information,17,Table 1d | ITL1 & UK implied deflators
+v6,2021-05-26,May 2021,first,Information,18,Table 2a | ITL2 chained volume measures index
+v6,2021-05-26,May 2021,first,Information,19,Table 2b | ITL2 chained volume measures in 2018 money value
+v6,2021-05-26,May 2021,first,Information,20,Table 2c | ITL2 current price measures
+v6,2021-05-26,May 2021,first,Information,21,Table 2d | ITL2 implied deflators
+v6,2021-05-26,May 2021,first,Information,22,Table 3a | ITL3 chained volume measures index
+v6,2021-05-26,May 2021,first,Information,23,Table 3b | ITL3 chained volume measures in 2018 money value
+v6,2021-05-26,May 2021,first,Information,24,Table 3c | ITL3 current price measures
+v6,2021-05-26,May 2021,first,Information,25,Table 3d | ITL3 implied deflators
+v6,2021-05-26,May 2021,first,Information,27,Contact details:
+v6,2021-05-26,May 2021,first,Information,28,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v6,2021-05-26,May 2021,first,Information,30,Statistician | General enquiries
+v6,2021-05-26,May 2021,first,Information,31,Trevor Fenton | Regional Accounts
+v6,2021-05-26,May 2021,first,Information,32,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v6,2021-05-26,May 2021,first,Information,33,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v7,2021-06-04,May 2021,replacement,Information,2,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v7,2021-06-04,May 2021,replacement,Information,4,These tables are part of the regional economic activity by gross domestic product release published on 26 May 2021.
+v7,2021-06-04,May 2021,replacement,Information,6,"These data are classified as National Statistics, according to the Code of Practice for official statistics."
+v7,2021-06-04,May 2021,replacement,Information,8,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures."
+v7,2021-06-04,May 2021,replacement,Information,9,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v7,2021-06-04,May 2021,replacement,Information,10,Further information about the balancing process can be found in the article:
+v7,2021-06-04,May 2021,replacement,Information,11,Development of a balanced measure of regional gross value added
+v7,2021-06-04,May 2021,replacement,Information,13,Contents:
+v7,2021-06-04,May 2021,replacement,Information,14,Table 1a | ITL1 & UK chained volume measures index
+v7,2021-06-04,May 2021,replacement,Information,15,Table 1b | ITL1 & UK chained volume measures in 2018 money value
+v7,2021-06-04,May 2021,replacement,Information,16,Table 1c | ITL1 & UK current price estimates
+v7,2021-06-04,May 2021,replacement,Information,17,Table 1d | ITL1 & UK implied deflators
+v7,2021-06-04,May 2021,replacement,Information,18,Table 2a | ITL2 chained volume measures index
+v7,2021-06-04,May 2021,replacement,Information,19,Table 2b | ITL2 chained volume measures in 2018 money value
+v7,2021-06-04,May 2021,replacement,Information,20,Table 2c | ITL2 current price estimates
+v7,2021-06-04,May 2021,replacement,Information,21,Table 2d | ITL2 implied deflators
+v7,2021-06-04,May 2021,replacement,Information,22,Table 3a | ITL3 chained volume measures index
+v7,2021-06-04,May 2021,replacement,Information,23,Table 3b | ITL3 chained volume measures in 2018 money value
+v7,2021-06-04,May 2021,replacement,Information,24,Table 3c | ITL3 current price estimates
+v7,2021-06-04,May 2021,replacement,Information,25,Table 3d | ITL3 implied deflators
+v7,2021-06-04,May 2021,replacement,Information,27,Contact details:
+v7,2021-06-04,May 2021,replacement,Information,28,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v7,2021-06-04,May 2021,replacement,Information,30,Statistician | General enquiries
+v7,2021-06-04,May 2021,replacement,Information,31,Trevor Fenton | Regional Accounts
+v7,2021-06-04,May 2021,replacement,Information,32,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v7,2021-06-04,May 2021,replacement,Information,33,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v8,2021-06-11,May 2021,replacement,Correction,1,Correction
+v8,2021-06-11,May 2021,replacement,Correction,2,44358
+v8,2021-06-11,May 2021,replacement,Correction,3,"We have corrected an error in Tables 3a, 3b, and 3d which affected annual ‘real’ (volume) growth estimates for 2019."
+v8,2021-06-11,May 2021,replacement,Correction,4,"This happened because of a processing error in the compilation of chained volume measures. The error affects all areas at the International Territorial Level (ITL) 3 and local authority levels, including city regions and enterprise regions, but does not affect areas at the ITL1 or ITL2 levels."
+v8,2021-06-11,May 2021,replacement,Correction,5,Please contact regionalaccounts@ons.gov.uk for more information.
+v8,2021-06-11,May 2021,replacement,Correction,7,44351
+v8,2021-06-11,May 2021,replacement,Correction,8,"We have corrected errors which affected data for Extra-Regio in Tables 1a, 1b, 1c and 1d."
+v8,2021-06-11,May 2021,replacement,Correction,9,"Due to a processing error, the previous version of Table 1a contained data for the manufacturing industry. This was incorrect and data have now been removed."
+v8,2021-06-11,May 2021,replacement,Correction,10,"Due to a separate processing error, the previous version of Tables 1a, 1b, 1c and 1d did not contain data for the production sector in 1998. This was incorrect and data have now been added."
+v8,2021-06-11,May 2021,replacement,Correction,11,Please contact regionalaccounts@ons.gov.uk for more information. We apologise for any inconvenience.
+v8,2021-06-11,May 2021,replacement,Information,2,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v8,2021-06-11,May 2021,replacement,Information,4,These tables are part of the regional economic activity by gross domestic product release published on 26 May 2021.
+v8,2021-06-11,May 2021,replacement,Information,6,"These data are classified as National Statistics, according to the Code of Practice for official statistics."
+v8,2021-06-11,May 2021,replacement,Information,8,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures."
+v8,2021-06-11,May 2021,replacement,Information,9,"Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v8,2021-06-11,May 2021,replacement,Information,10,Further information about the balancing process can be found in the article:
+v8,2021-06-11,May 2021,replacement,Information,11,Development of a balanced measure of regional gross value added
+v8,2021-06-11,May 2021,replacement,Information,13,Contents:
+v8,2021-06-11,May 2021,replacement,Information,14,Table 1a | ITL1 & UK chained volume measures index
+v8,2021-06-11,May 2021,replacement,Information,15,Table 1b | ITL1 & UK chained volume measures in 2018 money value
+v8,2021-06-11,May 2021,replacement,Information,16,Table 1c | ITL1 & UK current price estimates
+v8,2021-06-11,May 2021,replacement,Information,17,Table 1d | ITL1 & UK implied deflators
+v8,2021-06-11,May 2021,replacement,Information,18,Table 2a | ITL2 chained volume measures index
+v8,2021-06-11,May 2021,replacement,Information,19,Table 2b | ITL2 chained volume measures in 2018 money value
+v8,2021-06-11,May 2021,replacement,Information,20,Table 2c | ITL2 current price estimates
+v8,2021-06-11,May 2021,replacement,Information,21,Table 2d | ITL2 implied deflators
+v8,2021-06-11,May 2021,replacement,Information,22,Table 3a | ITL3 chained volume measures index
+v8,2021-06-11,May 2021,replacement,Information,23,Table 3b | ITL3 chained volume measures in 2018 money value
+v8,2021-06-11,May 2021,replacement,Information,24,Table 3c | ITL3 current price estimates
+v8,2021-06-11,May 2021,replacement,Information,25,Table 3d | ITL3 implied deflators
+v8,2021-06-11,May 2021,replacement,Information,27,Contact details:
+v8,2021-06-11,May 2021,replacement,Information,28,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v8,2021-06-11,May 2021,replacement,Information,30,Statistician | General enquiries
+v8,2021-06-11,May 2021,replacement,Information,31,Trevor Fenton | Regional Accounts
+v8,2021-06-11,May 2021,replacement,Information,32,Email: trevor.fenton@ons.gov.uk | Email: regionalaccounts@ons.gov.uk
+v8,2021-06-11,May 2021,replacement,Information,33,Telephone: +44 (0)1633 456083 | Telephone: +44 (0)1633 456878
+v9,2022-05-30,May 2022,first,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v9,2022-05-30,May 2022,first,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as National Statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v9,2022-05-30,May 2022,first,Information,3,More information about the balancing process
+v9,2022-05-30,May 2022,first,Information,4,"Notes, units and provisional data"
+v9,2022-05-30,May 2022,first,Information,5,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+v9,2022-05-30,May 2022,first,Information,6,Publication date
+v9,2022-05-30,May 2022,first,Information,7,These tables are part of the Regional economic activity by gross domestic product dataset published on 30 May 2022.
+v9,2022-05-30,May 2022,first,Information,8,Contact details
+v9,2022-05-30,May 2022,first,Information,9,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v9,2022-05-30,May 2022,first,Information,10,Statistician
+v9,2022-05-30,May 2022,first,Information,11,Trevor Fenton
+v9,2022-05-30,May 2022,first,Information,12,Email: trevor.fenton@ons.gov.uk
+v9,2022-05-30,May 2022,first,Information,13,Telephone: +44 (0)1633 456083
+v9,2022-05-30,May 2022,first,Information,14,General enquiries
+v9,2022-05-30,May 2022,first,Information,15,Regional Accounts
+v9,2022-05-30,May 2022,first,Information,16,Email: regionalaccounts@ons.gov.uk
+v9,2022-05-30,May 2022,first,Information,17,Telephone: +44 (0)1633 456878
+v9,2022-05-30,May 2022,first,Notes,1,Notes
+v9,2022-05-30,May 2022,first,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+v9,2022-05-30,May 2022,first,Notes,3,Note number | Note text
+v9,2022-05-30,May 2022,first,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+v9,2022-05-30,May 2022,first,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+v9,2022-05-30,May 2022,first,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+v9,2022-05-30,May 2022,first,Notes,7,4 | Within this table some cells contain the letter 'c'. This indicates a figure has been suppressed to avoid identification of individual company information.
+v10,2023-04-25,Apr 2023,first,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v10,2023-04-25,Apr 2023,first,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as National Statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v10,2023-04-25,Apr 2023,first,Information,3,More information about the balancing process
+v10,2023-04-25,Apr 2023,first,Information,4,"Notes, units and provisional data"
+v10,2023-04-25,Apr 2023,first,Information,5,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+v10,2023-04-25,Apr 2023,first,Information,6,Publication date
+v10,2023-04-25,Apr 2023,first,Information,7,These tables are part of the Regional economic activity by gross domestic product dataset published on 25 April 2023.
+v10,2023-04-25,Apr 2023,first,Information,8,Contact details
+v10,2023-04-25,Apr 2023,first,Information,9,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v10,2023-04-25,Apr 2023,first,Information,10,Statistician
+v10,2023-04-25,Apr 2023,first,Information,11,Trevor Fenton
+v10,2023-04-25,Apr 2023,first,Information,12,Email: trevor.fenton@ons.gov.uk
+v10,2023-04-25,Apr 2023,first,Information,13,Telephone: +44 (0)1633 456083
+v10,2023-04-25,Apr 2023,first,Information,14,General enquiries
+v10,2023-04-25,Apr 2023,first,Information,15,Regional Accounts
+v10,2023-04-25,Apr 2023,first,Information,16,Email: regionalaccounts@ons.gov.uk
+v10,2023-04-25,Apr 2023,first,Information,17,Telephone: +44 (0)1633 456878
+v10,2023-04-25,Apr 2023,first,Notes,1,Notes
+v10,2023-04-25,Apr 2023,first,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+v10,2023-04-25,Apr 2023,first,Notes,3,Note number | Note text
+v10,2023-04-25,Apr 2023,first,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+v10,2023-04-25,Apr 2023,first,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+v10,2023-04-25,Apr 2023,first,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+v10,2023-04-25,Apr 2023,first,Notes,7,4 | Within this table some cells contain the letter 'u'. This indicates a figure has been suppressed due to low reliability. Implied deflators in table 3d have been suppressed because of unusual values in Current Price and Chained Volume Measure data.
+v11,2024-04-24,Apr 2024,first,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v11,2024-04-24,Apr 2024,first,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as National Statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v11,2024-04-24,Apr 2024,first,Information,3,More information about the balancing process
+v11,2024-04-24,Apr 2024,first,Information,4,"Notes, units and provisional data"
+v11,2024-04-24,Apr 2024,first,Information,5,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+v11,2024-04-24,Apr 2024,first,Information,6,Publication date
+v11,2024-04-24,Apr 2024,first,Information,7,These tables are part of the Regional economic activity by gross domestic product dataset published on 24 April 2024.
+v11,2024-04-24,Apr 2024,first,Information,8,Contact details
+v11,2024-04-24,Apr 2024,first,Information,9,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v11,2024-04-24,Apr 2024,first,Information,11,General enquiries
+v11,2024-04-24,Apr 2024,first,Information,12,Regional Accounts
+v11,2024-04-24,Apr 2024,first,Information,13,Email: regionalaccounts@ons.gov.uk
+v11,2024-04-24,Apr 2024,first,Information,14,Telephone: +44 (0)1633 456878
+v11,2024-04-24,Apr 2024,first,Notes,1,Notes
+v11,2024-04-24,Apr 2024,first,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+v11,2024-04-24,Apr 2024,first,Notes,3,Note number | Note text
+v11,2024-04-24,Apr 2024,first,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+v11,2024-04-24,Apr 2024,first,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+v11,2024-04-24,Apr 2024,first,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+v11,2024-04-24,Apr 2024,first,Notes,7,4 | Within this table some cells contain the letter [u]. This indicates a figure has been suppressed due to low reliability. Implied deflators in table 3d have been suppressed because of unusual values in Current Price and Chained Volume Measure data.
+v12,2025-04-17,Apr 2025,first,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v12,2025-04-17,Apr 2025,first,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as accredited official statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v12,2025-04-17,Apr 2025,first,Information,3,More information about the balancing process
+v12,2025-04-17,Apr 2025,first,Information,4,"This year we have adopted the 2025 update to the International Territorial Levels (ITL) geography framework. This is the first major update since the introduction of the ITL in 2021, to replace the Nomenclature of Units for Territorial Statistics (NUTS) classification following the UK leaving the European Union. The new ITL classification is unchanged at the ITL1 level, still comprising Wales, Scotland, Northern Ireland and the nine English regions. There is also a 13th ""region"", called ""extra-regio"", which contains activity that cannot be assigned to a mainland region of the UK (North Sea oil and gas extraction, UK embassies and armed forces posted overseas). At the ITL2 level, there are now 46 subregions (formerly 41), with new subregions in Wales, Scotland, and the North East, South West and East of England. At the ITL3 level, there are now 182 local areas (formerly 179), with new areas in all countries and regions except Northern Ireland, the North East, East Midlands and West Midlands. With so many geography changes, we have reviewed and updated the industry groupings necessary to avoid disclosure of confidential information at each level of ITL geography. • At the ITL1 level, there is one extra industry, splitting out 36-37 into 36 (water supply) and 37 (sewerage). • At the ITL2 level, there are two extra industries, splitting 36-39 into 36-37 and 38-39 (waste management), and splitting 59-60 into 59 (TV and film production) and 60 (broadcasting). • At the ITL3 level, there is one fewer industry, splitting 31-33 into 31-32 (other manufacturing) and 33 (installation and repair), but combining 64-66 (finance and insurance activities), and combining 74-75 (other scientific activities, including vets)."
+v12,2025-04-17,Apr 2025,first,Information,5,"Notes, units and provisional data"
+v12,2025-04-17,Apr 2025,first,Information,6,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+v12,2025-04-17,Apr 2025,first,Information,7,Publication date
+v12,2025-04-17,Apr 2025,first,Information,8,These tables are part of the Regional economic activity by gross domestic product dataset published on 17 April 2025.
+v12,2025-04-17,Apr 2025,first,Information,9,Contact details
+v12,2025-04-17,Apr 2025,first,Information,10,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v12,2025-04-17,Apr 2025,first,Information,12,General enquiries
+v12,2025-04-17,Apr 2025,first,Information,13,Regional Accounts
+v12,2025-04-17,Apr 2025,first,Information,14,Email: regionalaccounts@ons.gov.uk
+v12,2025-04-17,Apr 2025,first,Information,15,Telephone: +44 (0)1633 456878
+v12,2025-04-17,Apr 2025,first,Notes,1,Notes
+v12,2025-04-17,Apr 2025,first,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+v12,2025-04-17,Apr 2025,first,Notes,3,Note number | Note text
+v12,2025-04-17,Apr 2025,first,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+v12,2025-04-17,Apr 2025,first,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+v12,2025-04-17,Apr 2025,first,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+v12,2025-04-17,Apr 2025,first,Notes,7,"4 | Within this table some cells contain the letter [u]. This indicates a figure has been suppressed due to low reliability. Data in tables 3a, 3b and 3d have been suppressed because of unusual values in chained volume measure and implied deflator data."
+v13,2025-10-10,Apr 2025,replacement,Correction,1,Correction
+v13,2025-10-10,Apr 2025,replacement,Correction,2,45940
+v13,2025-10-10,Apr 2025,replacement,Correction,3,"We have corrected an error in the regional gross value added (GVA) deflation and chain-linking process used to compile “real” volume estimates at the International Territorial Level (ITL) 3 and local authority (LA) levels of geography. The error mainly affected the “mining and quarrying” industry, though there were also smaller errors in the “real estate” and “public administration” industries. Higher level industry aggregates that include these components were also affected to some extent, including the total economy measure."
+v13,2025-10-10,Apr 2025,replacement,Correction,4,"Because the error affected the chained volume measures (CVM), it also affected the implied deflators derived from the CVM and current price data. Therefore, it fed through to the deflators used in our regional gross domestic product (GDP) volume estimates at the ITL3 and LA levels."
+v13,2025-10-10,Apr 2025,replacement,Correction,5,"Estimates we publish for city and enterprise regions are built from LA level components. Volume estimates for these areas were also affected, as were the 15 new ITL2 regions introduced in this year’s publication. The error did not affect any GVA or GDP estimates published for the UK or for ITL1 countries and regions, nor any current price data at lower levels."
+v13,2025-10-10,Apr 2025,replacement,Correction,6,"Although the error affected all areas at the ITL3 and LA levels, in most places the effect was relatively small. However, in a few specific places, the effect on the “mining and quarrying” industry was much larger. In these areas, the error distorted the total economy aggregate and gave a misleading picture of economic growth in the region."
+v13,2025-10-10,Apr 2025,replacement,Correction,7,"We have now published replacement data tables for all areas affected. We have amended the main points, Table 2 and the accompanying text in the bulletin to reflect changes to the annual growth figures for combined authorities."
+v13,2025-10-10,Apr 2025,replacement,Correction,8,We apologise for any inconvenience caused.
+v13,2025-10-10,Apr 2025,replacement,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v13,2025-10-10,Apr 2025,replacement,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as accredited official statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v13,2025-10-10,Apr 2025,replacement,Information,3,More information about the balancing process
+v13,2025-10-10,Apr 2025,replacement,Information,4,"This year we have adopted the 2025 update to the International Territorial Levels (ITL) geography framework. This is the first major update since the introduction of the ITL in 2021, to replace the Nomenclature of Units for Territorial Statistics (NUTS) classification following the UK leaving the European Union. The new ITL classification is unchanged at the ITL1 level, still comprising Wales, Scotland, Northern Ireland and the nine English regions. There is also a 13th ""region"", called ""extra-regio"", which contains activity that cannot be assigned to a mainland region of the UK (North Sea oil and gas extraction, UK embassies and armed forces posted overseas). At the ITL2 level, there are now 46 subregions (formerly 41), with new subregions in Wales, Scotland, and the North East, South West and East of England. At the ITL3 level, there are now 182 local areas (formerly 179), with new areas in all countries and regions except Northern Ireland, the North East, East Midlands and West Midlands. With so many geography changes, we have reviewed and updated the industry groupings necessary to avoid disclosure of confidential information at each level of ITL geography. • At the ITL1 level, there is one extra industry, splitting out 36-37 into 36 (water supply) and 37 (sewerage). • At the ITL2 level, there are two extra industries, splitting 36-39 into 36-37 and 38-39 (waste management), and splitting 59-60 into 59 (TV and film production) and 60 (broadcasting). • At the ITL3 level, there is one fewer industry, splitting 31-33 into 31-32 (other manufacturing) and 33 (installation and repair), but combining 64-66 (finance and insurance activities), and combining 74-75 (other scientific activities, including vets)."
+v13,2025-10-10,Apr 2025,replacement,Information,5,"Notes, units and provisional data"
+v13,2025-10-10,Apr 2025,replacement,Information,6,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+v13,2025-10-10,Apr 2025,replacement,Information,7,Publication date
+v13,2025-10-10,Apr 2025,replacement,Information,8,These tables are part of the Regional economic activity by gross domestic product dataset published on 17 April 2025.
+v13,2025-10-10,Apr 2025,replacement,Information,9,Contact details
+v13,2025-10-10,Apr 2025,replacement,Information,10,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v13,2025-10-10,Apr 2025,replacement,Information,12,General enquiries
+v13,2025-10-10,Apr 2025,replacement,Information,13,Regional Accounts
+v13,2025-10-10,Apr 2025,replacement,Information,14,Email: regionalaccounts@ons.gov.uk
+v13,2025-10-10,Apr 2025,replacement,Information,15,Telephone: +44 (0)1633 456878
+v13,2025-10-10,Apr 2025,replacement,Notes,1,Notes
+v13,2025-10-10,Apr 2025,replacement,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+v13,2025-10-10,Apr 2025,replacement,Notes,3,Note number | Note text
+v13,2025-10-10,Apr 2025,replacement,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+v13,2025-10-10,Apr 2025,replacement,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+v13,2025-10-10,Apr 2025,replacement,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+v13,2025-10-10,Apr 2025,replacement,Notes,7,"4 | Within this table some cells contain the letter [u]. This indicates a figure has been suppressed due to low reliability. Data in tables 3a, 3b and 3d have been suppressed because of unusual values in chained volume measure and implied deflator data."
+v14,2026-09-23,Sep 2026,first,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+v14,2026-09-23,Sep 2026,first,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as accredited official statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+v14,2026-09-23,Sep 2026,first,Information,3,More information about the balancing process
+v14,2026-09-23,Sep 2026,first,Information,4,"Notes, units and provisional data"
+v14,2026-09-23,Sep 2026,first,Information,5,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+v14,2026-09-23,Sep 2026,first,Information,6,Publication date
+v14,2026-09-23,Sep 2026,first,Information,7,These tables are part of the Regional economic activity by gross domestic product dataset published on 23 September 2026.
+v14,2026-09-23,Sep 2026,first,Information,8,Contact details
+v14,2026-09-23,Sep 2026,first,Information,9,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+v14,2026-09-23,Sep 2026,first,Information,11,General enquiries
+v14,2026-09-23,Sep 2026,first,Information,12,Regional Accounts
+v14,2026-09-23,Sep 2026,first,Information,13,Email: regionalaccounts@ons.gov.uk
+v14,2026-09-23,Sep 2026,first,Information,14,Telephone: +44 (0)1633 456878
+v14,2026-09-23,Sep 2026,first,Notes,1,Notes
+v14,2026-09-23,Sep 2026,first,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+v14,2026-09-23,Sep 2026,first,Notes,3,Note number | Note text
+v14,2026-09-23,Sep 2026,first,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+v14,2026-09-23,Sep 2026,first,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+v14,2026-09-23,Sep 2026,first,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+v14,2026-09-23,Sep 2026,first,Notes,7,4 | Within this table some cells contain the letter [u]. This indicates a figure has been suppressed due to uncertainty.
+v14,2026-09-23,Sep 2026,first,Notice,1,Notice
+v14,2026-09-23,Sep 2026,first,Notice,2,"We have identified an issue in the process used to convert from old International Territorial Level (ITL) 2 subregions to new subregions introduced in the ITL25 update. The issue affects ITL2 subregions: K5 (West of England), K6 (North Somerset, Somerset and Dorset), K7 (Gloucestershire and Wiltshire), L3 (North Wales), L4 (Mid and South West Wales), L5 (South East Wales), M2 (Highlands and Islands), and M3 (West Central Scotland). All lower-level areas within these subregions will also be affected, as will any city and enterprise regions containing parts of these subregions. ITL1 countries and regions are unaffected. We have suppressed any estimates for these areas to avoid releasing potentially misleading information. We expect to release a complete dataset within four to six weeks. We apologise for any inconvenience caused by this, and we thank you for your patience while we work to resolve the issue."
+current,2026-11-13,Sep 2026,replacement,Information,1,Regional gross value added (balanced) by industry: all International Territorial Level (ITL) regions
+current,2026-11-13,Sep 2026,replacement,Information,2,"These tables provide estimates of gross value added (GVA) derived by balancing the income and production approaches to measuring GVA. They show economic activity for ITL1, ITL2 and ITL3 regions of the United Kingdom as current price (nominal or value) and 'real' (chained volume) measures. These data are classified as accredited official statistics, according to the Code of Practice for official statistics. Also included are implied deflators obtained by dividing the value estimates by the volume estimates. Although these are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data, they do reflect regional variation in goods and services produced, and may therefore be of use in deflating other regional data."
+current,2026-11-13,Sep 2026,replacement,Information,3,More information about the balancing process
+current,2026-11-13,Sep 2026,replacement,Information,4,"Notes, units and provisional data"
+current,2026-11-13,Sep 2026,replacement,Information,5,"Some cells in the tables refer to notes which can be found in the notes worksheet. Note markers are presented in square brackets, for example: [note 1]. Units are presented in the headings of each table. The latest year's data are provisional. Workplace-based estimates are allocated to the region in which the economic activity takes place. Components may not sum to totals as a result of rounding."
+current,2026-11-13,Sep 2026,replacement,Information,6,Publication date
+current,2026-11-13,Sep 2026,replacement,Information,7,These tables are part of the Regional economic activity by gross domestic product dataset published on 23 September 2026.
+current,2026-11-13,Sep 2026,replacement,Information,8,Contact details
+current,2026-11-13,Sep 2026,replacement,Information,9,"Office for National Statistics, Government Buildings, Cardiff Road, Newport, NP10 8XG"
+current,2026-11-13,Sep 2026,replacement,Information,11,General enquiries
+current,2026-11-13,Sep 2026,replacement,Information,12,Regional Accounts
+current,2026-11-13,Sep 2026,replacement,Information,13,Email: regionalaccounts@ons.gov.uk
+current,2026-11-13,Sep 2026,replacement,Information,14,Telephone: +44 (0)1633 456878
+current,2026-11-13,Sep 2026,replacement,Notes,1,Notes
+current,2026-11-13,Sep 2026,replacement,Notes,2,"Note markers are presented throughout this dataset in square brackets, for example: [note 1]."
+current,2026-11-13,Sep 2026,replacement,Notes,3,Note number | Note text
+current,2026-11-13,Sep 2026,replacement,Notes,4,1 | Extra-Regio comprises activity that cannot be assigned to regions.
+current,2026-11-13,Sep 2026,replacement,Notes,5,2 | Components will not sum to totals since chain-linking produces non-additive volume estimates.
+current,2026-11-13,Sep 2026,replacement,Notes,6,"3 | Use of implied deflators duplicates the effect of chain-linking, though technically this results in constant price volume measures."
+current,2026-11-13,Sep 2026,replacement,Notes,7,4 | Within this table some cells contain the letter [u]. This indicates a figure has been suppressed due to low reliability. Implied deflators in table 3d have been suppressed because of unusual values in Current Price and Chained Volume Measure data.
+current,2026-11-13,Sep 2026,replacement,Notice,1,Notice
+current,2026-11-13,Sep 2026,replacement,Notice,2,"The issue affecting the 23 September 2026 release has now been resolved, and all datasets associated with the release are now available and complete for all areas. Shortly before our original publication on 23 September 2026 we identified an issue in the process used to convert from old International Territorial Level (ITL) 2 subregions to new subregions introduced in the ITL25 update. The issue affected ITL2 subregions: K5 (West of England), K6 (North Somerset, Somerset and Dorset), K7 (Gloucestershire and Wiltshire), L3 (North Wales), L4 (Mid and South West Wales), L5 (South East Wales), M2 (Highlands and Islands), and M3 (West Central Scotland). All lower-level areas within these subregions were also affected, as were any city and enterprise regions containing parts of these subregions. ITL1 countries and regions were unaffected. We suppressed any estimates for these areas in the original publication to avoid releasing potentially misleading information. We have corrected the issue, and this dataset is now complete. We apologise for any inconvenience caused by this delay, and we thank you for your patience while we worked to resolve the issue."

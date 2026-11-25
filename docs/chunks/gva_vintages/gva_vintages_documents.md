@@ -134,6 +134,23 @@ This was the Southampton report's second case. It wasn't in the ten, but the doc
 - **Hand adjustments.** "Manual adjustments can be made where the automated process produces results that conflict with perceived economic reality." (q20) The figures go through peer review by "volunteers from devolved government organisations who possess knowledge of the economy of their local area" (q31). Neither is logged anywhere public.
 - **Industry groupings change for disclosure.** Smaller areas get fewer industries "to safeguard against the identification of individual company information" (q29), and April 2025 regrouped industries at every level after the geography changed (q47).
 
+## What the data files themselves say
+
+Read 23 November 2026 from every file's Information, Notes, Notice and Correction sheets: 379 lines in the 15 files, in `outputs/ons_notes.csv` (from `code/gva_vintages/02_read_all.R`). Quotations here are copied from that table.
+
+- **Two standing statements, in every file since May 2022:** "The latest year's data are provisional." and "Workplace-based estimates are allocated to the region in which the economic activity takes place." The second is ONS's own statement of the rule the booking cases test: value goes where the work is done, not where a firm is registered or books its sales.
+- **Deflators.** The files say implied deflators "are not true regional price indices, owing to the use of national prices in the deflation of GVA(B) data". This matters for real-terms series only.
+- **Suppression never touches current prices.** The current-price figures this chunk uses are complete in every final file. Flags are only on deflators and chained volumes:
+  - "c", to avoid "identification of individual company information": 67 deflators, May 2022;
+  - "u", "suppressed due to low reliability": 68–89 deflators in April 2023 and April 2024, and 26 cells in each of three volume tables in April 2025;
+  - in September 2026, 243 deflators, now "suppressed due to uncertainty".
+- **Corrections, as the files record them,** match the bulletins (timeline below), with one more. The file of 19 December 2018 says rows 6086 to 9319 of table 3b had held "chained volume measure (CVM) index data" instead of "CVM pounds millions data".
+- **September 2026 was completed in November.** The file of 23 September 2026 had every area inside eight ITL2 subregions suppressed; the replacement of 13 November 2026 filled them (q28), and it's the file this chunk uses. Three areas in the cases are inside them:
+  - the leasing area (West of England, and North Somerset);
+  - Swindon (Gloucestershire and Wiltshire);
+  - Wiltshire, one of the unexplained pharmaceutical areas.
+- **Nothing else in the files** warns about using the figures for regional economies.
+
 ## What ONS says about reliability
 
 Dan's question: did ONS ever say these figures aren't good for examining regional economies? Not in those terms, and not in any of the 15 data files, bulletins or QMIs. These are the cautions it does give, from strongest to weakest.
@@ -171,7 +188,7 @@ From each bulletin's sections on revisions, quality and corrections. "Blue Book"
 | Edition | Blue Book | Changes documented | Corrections |
 |---|---|---|---|
 | Dec 2017 | 2017 | First balanced GVA. Extra industry detail for NUTS1 and NUTS2 only (q32) | None |
-| Dec 2018 | 2018 | Industry detail for NUTS3 and local authorities, split using VAT turnover (q12). NUTS 2018 boundaries in Scotland and Northern Ireland. Housing associations reclassified in Wales, Scotland and Northern Ireland. Finance industries | 12 Dec 2018: growth rates in the text. 17 Dec 2018: NUTS2 to NUTS3 split (q11). 11 Jul 2019: Fife and Perth and Kinross left out of city regions (q46) |
+| Dec 2018 | 2018 | Industry detail for NUTS3 and local authorities, split using VAT turnover (q12). NUTS 2018 boundaries in Scotland and Northern Ireland. Housing associations reclassified in Wales, Scotland and Northern Ireland. Finance industries | 12 Dec 2018: growth rates in the text. 17 Dec 2018: NUTS2 to NUTS3 split (q11). 19 Dec 2018: table 3b's volume rows held index values (the file's own correction sheet). 11 Jul 2019: Fife and Perth and Kinross left out of city regions (q46) |
 | Dec 2019 | 2019 | First regional GDP. No change to the balanced GVA method | None |
 | May 2021 | 2020 | ITL codes. Allocation of non-market capital consumption. Water and tobacco, Scotland and Northern Ireland (q45). New Scottish subregions from collected data. Quality assurance for lower-level geographies (q13). Consumer taxes in GDP | 1 Jun 2021: processing errors in a table and in datasets below ITL2. 11 Jun 2021: chained volume measures at ITL3 and local authority level (q37) |
 | May 2022 | 2021 | Nine pandemic subsidies | None |

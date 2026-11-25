@@ -14,7 +14,8 @@
 #                 depreciation, amortisation and impairment; from 03_firm_years.R in companieshouseopen). Left out of the
 #                 sum, and counted: a P&L that's a whole group's (consolidated, so including companies abroad), and
 #                 holding companies with no staff of their own, whose operating profit is mostly dividends from
-#                 subsidiaries and gains or write-downs on investments
+#                 subsidiaries and gains or write-downs on investments. A group's P&L is used where companieshouseopen's
+#                 cases.csv says so (use_group_pnl): a group that is one UK business and its financing companies
 #   with research the same, plus the year's research and development spending. National accounts treat research as
 #                 investment, so a firm's own research adds to its output and GVA; company accounts treat it as a cost.
 #                 This is an upper bound: research bought from another company (in the group or not) adds to the
@@ -42,7 +43,7 @@ units <- read_csv(file.path(output_dir, 'series_units.csv'), show_col_types = FA
 s <- read_parquet(file.path(gv_local, 'series.parquet'))
 
 # The firms' figures, one row per company and year, for the record
-firm_cols <- c('case', 'company_number', 'company_name', 'role', 'year', 'year_end', 'from_own', 'filled', 'currency', 'pnl_scope', 'holding', 'sales',
+firm_cols <- c('case', 'company_number', 'company_name', 'role', 'year', 'year_end', 'from_own', 'filled', 'currency', 'pnl_scope', 'use_group_pnl', 'holding', 'sales',
                'pay', 'op_profit', 'disposals', 'dep', 'gva', 'research_spend', 'employees_own', 'employees_research',
                'employees_manufacturing', 'people', 'principal_activity')
 firms <- firms %>% select(any_of(firm_cols))
@@ -56,7 +57,7 @@ write_output(firms %>% mutate(across(c(sales, pay, op_profit, disposals, dep, gv
 membership <- areas %>% distinct(case, firm_group, companies) %>% filter(!is.na(companies)) %>%
   mutate(company_number = str_split(companies, ';')) %>% unnest(company_number) %>% select(-companies)
 in_group <- membership %>% inner_join(firms %>% filter(!is.na(gva)), by = c('case', 'company_number')) %>%
-  mutate(group_pnl = coalesce(pnl_scope == 'group', FALSE) | coalesce(holding, FALSE),
+  mutate(group_pnl = coalesce(pnl_scope == 'group', FALSE) & !coalesce(use_group_pnl, FALSE) | coalesce(holding, FALSE),
          across(c(gva, pay, research_spend, people, employees_research), \(v) if_else(group_pnl, NA_real_, v)))
 spans <- in_group %>% filter(!is.na(gva)) %>% group_by(case, firm_group, company_number) %>%
   summarise(first = min(year), last = max(year), .groups = 'drop')

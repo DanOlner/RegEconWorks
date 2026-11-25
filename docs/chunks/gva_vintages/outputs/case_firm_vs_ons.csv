@@ -155,8 +155,8 @@ c23_lambeth,Shell trading,2017,1880,1965,FALSE,FALSE,85,0,2,342.12,342.12,222.49
 c23_lambeth,Shell trading,2018,1943,2018,FALSE,FALSE,75,0,3,155.212,155.212,276.634,1807,0,TRUE,0.077,0.08,0.483,0.077,0.08
 c23_lambeth,Shell trading,2019,1969,2032,FALSE,FALSE,63,0,3,633.455,633.455,297.506,1854,0,TRUE,0.312,0.322,0.099,0.312,0.322
 c23_lambeth,Shell trading,2020,1055,1088,FALSE,FALSE,33,0,2,799.255,799.255,258.488,1634,0,FALSE,0.735,0.758,0.041,0.735,0.758
-c23_lambeth,Shell trading,2021,1449,1490,FALSE,FALSE,41,0,3,644.858,644.858,325.469,1186,0,TRUE,0.433,0.445,0.064,0.433,0.445
-c23_lambeth,Shell trading,2022,2366,3396,FALSE,FALSE,1030,0,3,982.396,982.396,636.436,1272,0,TRUE,0.289,0.415,1.048,0.289,0.415
+c23_lambeth,Shell trading,2021,1449,1490,FALSE,FALSE,41,0,3,644.873,644.873,325.469,1186,0,TRUE,0.433,0.445,0.064,0.433,0.445
+c23_lambeth,Shell trading,2022,2366,3396,FALSE,FALSE,1030,0,3,984.075,984.075,636.436,1272,0,TRUE,0.29,0.416,1.047,0.29,0.416
 c23_lambeth,Shell trading,2023,2317,2625,TRUE,FALSE,308,0,3,1116.261,1116.261,497.484,1431,0,TRUE,0.425,0.482,0.276,0.425,0.482
 c23_lambeth,Shell trading,2024,,2229,,TRUE,,0,3,736.138,736.138,484.688,1590,0,TRUE,0.33,,,0.33,
 c24_milton_keynes,VW and Mercedes,1998,666,666,FALSE,FALSE,0,,,,,,,,,,,,,
@@ -185,6 +185,58 @@ c24_milton_keynes,VW and Mercedes,2020,1164,1164,FALSE,FALSE,0,0,2,385.849,385.8
 c24_milton_keynes,VW and Mercedes,2021,958,906,FALSE,FALSE,-52,0,2,359.487,359.487,105.566,1421,0,TRUE,0.397,0.375,-0.145,0.397,0.375
 c24_milton_keynes,VW and Mercedes,2022,949,2265,TRUE,FALSE,1316,0,2,370.22,370.22,113.74,1412,0,TRUE,0.163,0.39,3.555,0.163,0.39
 c24_milton_keynes,VW and Mercedes,2023,,2211,,TRUE,,0,2,481.115,481.115,135.136,1574,0,TRUE,0.218,,,0.218,
+c26_humber,All firms with Wren,1998,425,425,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,1999,480,480,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2000,462,462,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2001,442,442,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2002,402,402,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2003,548,548,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2004,632,632,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2005,610,610,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2006,405,405,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2007,661,661,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2008,910,910,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2009,800,800,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2010,903,903,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2011,639,639,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2012,549,549,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2013,701,701,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2014,646,646,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2015,946,946,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,All firms with Wren,2016,979,979,FALSE,FALSE,0,0,1,177.9,182.277,41.776,520,0,FALSE,0.182,0.182,0,0.186,0.186
+c26_humber,All firms with Wren,2017,1154,1154,FALSE,FALSE,0,1,5,772.101,773.882,172.704,1884,0,TRUE,0.669,0.669,0,0.671,0.671
+c26_humber,All firms with Wren,2018,1026,1026,FALSE,FALSE,0,1,16,1206.307,1214.998,357.097,7102,0,TRUE,1.176,1.176,0,1.184,1.184
+c26_humber,All firms with Wren,2019,1660,1660,FALSE,FALSE,0,1,16,1101.481,1108.677,390.9,7580,0,TRUE,0.664,0.664,0,0.668,0.668
+c26_humber,All firms with Wren,2020,1188,1179,FALSE,FALSE,-9,2,16,118.023,126.013,444.592,8509,0,TRUE,0.1,0.099,-0.076,0.107,0.106
+c26_humber,All firms with Wren,2021,1979,1958,FALSE,FALSE,-21,2,16,988.765,995.672,508.8,9955.5,0,TRUE,0.505,0.5,-0.021,0.509,0.503
+c26_humber,All firms with Wren,2022,2665,1900,TRUE,FALSE,-765,2,18,2080.757,2087.89,563.313,11285,0,TRUE,1.095,0.781,-0.368,1.099,0.783
+c26_humber,All firms with Wren,2023,,1364,,TRUE,,2,18,1338.209,1347.746,562.938,10570,0,TRUE,0.981,,,0.988,
+c26_humber,Chemicals firms,1998,425,425,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,1999,480,480,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2000,462,462,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2001,442,442,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2002,402,402,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2003,548,548,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2004,632,632,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2005,610,610,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2006,405,405,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2007,661,661,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2008,910,910,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2009,800,800,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2010,903,903,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2011,639,639,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2012,549,549,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2013,701,701,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2014,646,646,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2015,946,946,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2016,979,979,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Chemicals firms,2017,1154,1154,FALSE,FALSE,0,1,3,32.647,33.181,15.161,419,0,TRUE,0.028,0.028,0,0.029,0.029
+c26_humber,Chemicals firms,2018,1026,1026,FALSE,FALSE,0,1,13,156.229,163.676,92.515,1556,0,TRUE,0.152,0.152,0,0.16,0.16
+c26_humber,Chemicals firms,2019,1660,1660,FALSE,FALSE,0,1,13,185.267,191.547,91.732,1514,0,TRUE,0.112,0.112,0,0.115,0.115
+c26_humber,Chemicals firms,2020,1188,1179,FALSE,FALSE,-9,2,13,210.869,218.072,95.917,1753,0,TRUE,0.179,0.177,-0.043,0.185,0.184
+c26_humber,Chemicals firms,2021,1979,1958,FALSE,FALSE,-21,2,13,212.335,219.242,99.964,1769.5,0,TRUE,0.108,0.107,-0.099,0.112,0.111
+c26_humber,Chemicals firms,2022,2665,1900,TRUE,FALSE,-765,2,15,190.224,196.757,111.014,1882,0,TRUE,0.1,0.071,-4.022,0.104,0.074
+c26_humber,Chemicals firms,2023,,1364,,TRUE,,2,15,216.861,226.398,124.801,2038,0,TRUE,0.159,,,0.166,
 c26_humber,Refiners,1998,425,425,FALSE,FALSE,0,,,,,,,,,,,,,
 c26_humber,Refiners,1999,480,480,FALSE,FALSE,0,,,,,,,,,,,,,
 c26_humber,Refiners,2000,462,462,FALSE,FALSE,0,,,,,,,,,,,,,
@@ -207,10 +259,62 @@ c26_humber,Refiners,2016,979,979,FALSE,FALSE,0,0,1,177.9,182.277,41.776,520,0,FA
 c26_humber,Refiners,2017,1154,1154,FALSE,FALSE,0,0,2,739.454,740.701,157.544,1465,0,TRUE,0.641,0.641,0,0.642,0.642
 c26_humber,Refiners,2018,1026,1026,FALSE,FALSE,0,0,2,887.451,888.694,139.172,1389,0,TRUE,0.865,0.865,0,0.866,0.866
 c26_humber,Refiners,2019,1660,1660,FALSE,FALSE,0,0,2,673.428,674.344,147.102,1350,0,TRUE,0.406,0.406,0,0.406,0.406
-c26_humber,Refiners,2020,1188,1179,FALSE,FALSE,-9,0,2,-377.305,-376.518,157.617,1362,0,TRUE,-0.32,-0.318,0.024,-0.319,-0.317
-c26_humber,Refiners,2021,1979,1958,FALSE,FALSE,-21,0,2,373.597,373.597,160.466,1385,0,TRUE,0.191,0.189,-0.056,0.191,0.189
-c26_humber,Refiners,2022,2665,1900,TRUE,FALSE,-765,0,2,1436.632,1437.232,166.673,1381,0,TRUE,0.756,0.539,-0.532,0.756,0.539
-c26_humber,Refiners,2023,,1364,,TRUE,,0,2,716.147,716.147,169.993,1413,0,TRUE,0.525,,,0.525,
+c26_humber,Refiners,2020,1188,1179,FALSE,FALSE,-9,0,2,-359.389,-358.602,157.617,1362,0,TRUE,-0.305,-0.303,0.025,-0.304,-0.302
+c26_humber,Refiners,2021,1979,1958,FALSE,FALSE,-21,0,2,391.767,391.767,160.466,1385,0,TRUE,0.2,0.198,-0.054,0.2,0.198
+c26_humber,Refiners,2022,2665,1900,TRUE,FALSE,-765,0,2,1454.448,1455.048,166.673,1381,0,TRUE,0.765,0.546,-0.526,0.766,0.546
+c26_humber,Refiners,2023,,1364,,TRUE,,0,2,736.257,736.257,169.993,1413,0,TRUE,0.54,,,0.54,
+c26_humber,Refiners and chemicals firms,1998,425,425,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,1999,480,480,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2000,462,462,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2001,442,442,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2002,402,402,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2003,548,548,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2004,632,632,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2005,610,610,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2006,405,405,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2007,661,661,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2008,910,910,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2009,800,800,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2010,903,903,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2011,639,639,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2012,549,549,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2013,701,701,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2014,646,646,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2015,946,946,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Refiners and chemicals firms,2016,979,979,FALSE,FALSE,0,0,1,177.9,182.277,41.776,520,0,FALSE,0.182,0.182,0,0.186,0.186
+c26_humber,Refiners and chemicals firms,2017,1154,1154,FALSE,FALSE,0,1,5,772.101,773.882,172.704,1884,0,TRUE,0.669,0.669,0,0.671,0.671
+c26_humber,Refiners and chemicals firms,2018,1026,1026,FALSE,FALSE,0,1,15,1043.68,1052.371,231.687,2945,0,TRUE,1.017,1.017,0,1.026,1.026
+c26_humber,Refiners and chemicals firms,2019,1660,1660,FALSE,FALSE,0,1,15,858.695,865.892,238.834,2864,0,TRUE,0.517,0.517,0,0.522,0.522
+c26_humber,Refiners and chemicals firms,2020,1188,1179,FALSE,FALSE,-9,2,15,-148.52,-140.53,253.534,3115,0,TRUE,-0.126,-0.125,0.061,-0.119,-0.118
+c26_humber,Refiners and chemicals firms,2021,1979,1958,FALSE,FALSE,-21,2,15,604.102,611.008,260.43,3154.5,0,TRUE,0.309,0.305,-0.035,0.312,0.309
+c26_humber,Refiners and chemicals firms,2022,2665,1900,TRUE,FALSE,-765,2,17,1644.672,1651.805,277.687,3263,0,TRUE,0.866,0.617,-0.465,0.869,0.62
+c26_humber,Refiners and chemicals firms,2023,,1364,,TRUE,,2,17,953.117,962.654,294.794,3451,0,TRUE,0.699,,,0.706,
+c26_humber,Wren Kitchens,1998,425,425,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,1999,480,480,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2000,462,462,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2001,442,442,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2002,402,402,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2003,548,548,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2004,632,632,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2005,610,610,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2006,405,405,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2007,661,661,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2008,910,910,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2009,800,800,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2010,903,903,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2011,639,639,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2012,549,549,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2013,701,701,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2014,646,646,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2015,946,946,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2016,979,979,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2017,1154,1154,FALSE,FALSE,0,,,,,,,,,,,,,
+c26_humber,Wren Kitchens,2018,1026,1026,FALSE,FALSE,0,0,1,162.627,162.627,125.41,4157,0,TRUE,0.159,0.159,0,0.159,0.159
+c26_humber,Wren Kitchens,2019,1660,1660,FALSE,FALSE,0,0,1,242.786,242.786,152.066,4716,0,TRUE,0.146,0.146,0,0.146,0.146
+c26_humber,Wren Kitchens,2020,1188,1179,FALSE,FALSE,-9,0,1,266.543,266.543,191.059,5394,0,TRUE,0.226,0.224,-0.034,0.226,0.224
+c26_humber,Wren Kitchens,2021,1979,1958,FALSE,FALSE,-21,0,1,384.663,384.663,248.37,6801,0,TRUE,0.196,0.194,-0.055,0.196,0.194
+c26_humber,Wren Kitchens,2022,2665,1900,TRUE,FALSE,-765,0,1,436.085,436.085,285.626,8022,0,TRUE,0.23,0.164,-1.754,0.23,0.164
+c26_humber,Wren Kitchens,2023,,1364,,TRUE,,0,1,385.092,385.092,268.143,7119,0,TRUE,0.282,,,0.282,
 new_southampton_cruise,Carnival plc (group only),1998,173,164,FALSE,FALSE,-9,,,,,,,,,,,,,
 new_southampton_cruise,Carnival plc (group only),1999,176,166,FALSE,FALSE,-10,,,,,,,,,,,,,
 new_southampton_cruise,Carnival plc (group only),2000,247,237,FALSE,FALSE,-10,,,,,,,,,,,,,
@@ -259,6 +363,96 @@ new_swindon_energy,Npower,2015,477,1374,FALSE,FALSE,897,0,1,235,235,109,2546,0,T
 new_swindon_energy,Npower,2016,499,1057,FALSE,FALSE,558,0,1,193,193,103,2371,0,TRUE,0.183,0.387,2.891,0.183,0.387
 new_swindon_energy,Npower,2017,492,729,TRUE,FALSE,237,0,1,171,171,96,1839,0,TRUE,0.235,0.348,1.386,0.235,0.348
 new_swindon_energy,Npower,2018,,805,,TRUE,,0,1,201,201,64,1708,0,TRUE,0.25,,,0.25,
+new_swindon_energy,Npower and RWE,1998,370,617,FALSE,FALSE,247,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,1999,369,618,FALSE,FALSE,249,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2000,367,553,FALSE,FALSE,186,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2001,305,476,FALSE,FALSE,171,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2002,405,548,FALSE,FALSE,143,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2003,470,733,FALSE,FALSE,263,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2004,435,814,FALSE,FALSE,379,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2005,616,970,FALSE,FALSE,354,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2006,741,1284,FALSE,FALSE,543,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2007,863,1607,FALSE,FALSE,744,,,,,,,,,,,,,
+new_swindon_energy,Npower and RWE,2008,803,1773,FALSE,FALSE,970,0,1,546,555,179,2497,0,FALSE,0.308,0.68,1.777,0.313,0.691
+new_swindon_energy,Npower and RWE,2009,818,1792,FALSE,FALSE,974,0,1,375,384,263,2573,0,FALSE,0.209,0.458,2.597,0.214,0.469
+new_swindon_energy,Npower and RWE,2010,591,1479,FALSE,FALSE,888,0,1,528,534,192,2579,0,FALSE,0.357,0.893,1.682,0.361,0.904
+new_swindon_energy,Npower and RWE,2011,503,1236,FALSE,FALSE,733,0,1,426,434,227,2409,0,FALSE,0.345,0.847,1.721,0.351,0.863
+new_swindon_energy,Npower and RWE,2012,476,1157,FALSE,FALSE,681,0,2,661.1,662.1,206,4263,0,TRUE,0.571,1.389,1.03,0.572,1.391
+new_swindon_energy,Npower and RWE,2013,487,1220,FALSE,FALSE,733,0,2,204.3,205.3,219.7,3866,0,TRUE,0.167,0.42,3.588,0.168,0.422
+new_swindon_energy,Npower and RWE,2014,566,1345,FALSE,FALSE,779,0,2,284.8,284.8,198,3702,0,TRUE,0.212,0.503,2.735,0.212,0.503
+new_swindon_energy,Npower and RWE,2015,477,1374,FALSE,FALSE,897,0,2,434,434,260,3604,0,TRUE,0.316,0.91,2.067,0.316,0.91
+new_swindon_energy,Npower and RWE,2016,499,1057,FALSE,FALSE,558,0,2,438,438,230,3425,0,TRUE,0.414,0.878,1.274,0.414,0.878
+new_swindon_energy,Npower and RWE,2017,492,729,TRUE,FALSE,237,0,2,320,320,172,2913,0,TRUE,0.439,0.65,0.741,0.439,0.65
+new_swindon_energy,Npower and RWE,2018,,805,,TRUE,,0,2,342,342,142,2832,0,TRUE,0.425,,,0.425,
+new_swindon_energy,RWE Generation,1998,370,617,FALSE,FALSE,247,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,1999,369,618,FALSE,FALSE,249,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2000,367,553,FALSE,FALSE,186,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2001,305,476,FALSE,FALSE,171,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2002,405,548,FALSE,FALSE,143,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2003,470,733,FALSE,FALSE,263,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2004,435,814,FALSE,FALSE,379,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2005,616,970,FALSE,FALSE,354,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2006,741,1284,FALSE,FALSE,543,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2007,863,1607,FALSE,FALSE,744,,,,,,,,,,,,,
+new_swindon_energy,RWE Generation,2008,803,1773,FALSE,FALSE,970,0,1,546,555,179,2497,0,TRUE,0.308,0.68,1.777,0.313,0.691
+new_swindon_energy,RWE Generation,2009,818,1792,FALSE,FALSE,974,0,1,375,384,263,2573,0,TRUE,0.209,0.458,2.597,0.214,0.469
+new_swindon_energy,RWE Generation,2010,591,1479,FALSE,FALSE,888,0,1,528,534,192,2579,0,TRUE,0.357,0.893,1.682,0.361,0.904
+new_swindon_energy,RWE Generation,2011,503,1236,FALSE,FALSE,733,0,1,426,434,227,2409,0,TRUE,0.345,0.847,1.721,0.351,0.863
+new_swindon_energy,RWE Generation,2012,476,1157,FALSE,FALSE,681,0,1,423,424,154,2352,0,TRUE,0.366,0.889,1.61,0.366,0.891
+new_swindon_energy,RWE Generation,2013,487,1220,FALSE,FALSE,733,0,1,210,211,139,1992,0,TRUE,0.172,0.431,3.49,0.173,0.433
+new_swindon_energy,RWE Generation,2014,566,1345,FALSE,FALSE,779,0,1,115,115,115,1372,0,TRUE,0.086,0.203,6.774,0.086,0.203
+new_swindon_energy,RWE Generation,2015,477,1374,FALSE,FALSE,897,0,1,199,199,151,1058,0,TRUE,0.145,0.417,4.508,0.145,0.417
+new_swindon_energy,RWE Generation,2016,499,1057,FALSE,FALSE,558,0,1,245,245,127,1054,0,TRUE,0.232,0.491,2.278,0.232,0.491
+new_swindon_energy,RWE Generation,2017,492,729,TRUE,FALSE,237,0,1,149,149,76,1074,0,TRUE,0.204,0.303,1.591,0.204,0.303
+new_swindon_energy,RWE Generation,2018,,805,,TRUE,,0,1,141,141,78,1124,0,TRUE,0.175,,,0.175,
+new_swindon_energy,Thames Water (London's water and sewerage),1998,349,522,FALSE,FALSE,173,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),1999,306,486,FALSE,FALSE,180,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2000,371,609,FALSE,FALSE,238,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2001,404,633,FALSE,FALSE,229,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2002,455,731,FALSE,FALSE,276,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2003,467,740,FALSE,FALSE,273,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2004,465,767,FALSE,FALSE,302,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2005,508,881,FALSE,FALSE,373,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2006,529,897,FALSE,FALSE,368,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2007,657,1037,FALSE,FALSE,380,,,,,,,,,,,,,
+new_swindon_energy,Thames Water (London's water and sewerage),2008,855,1298,FALSE,FALSE,443,0,1,1150.5,1154,215,5075,0,TRUE,0.886,1.346,0.385,0.889,1.35
+new_swindon_energy,Thames Water (London's water and sewerage),2009,949,1478,FALSE,FALSE,529,0,1,1177.5,1181,200.8,5095,0,TRUE,0.797,1.241,0.449,0.799,1.244
+new_swindon_energy,Thames Water (London's water and sewerage),2010,964,1504,FALSE,FALSE,540,0,1,1201,1204.4,207.5,4886,0,TRUE,0.799,1.246,0.45,0.801,1.249
+new_swindon_energy,Thames Water (London's water and sewerage),2011,999,1504,FALSE,FALSE,505,0,1,1255,1258.9,199.4,4551,0,TRUE,0.834,1.256,0.402,0.837,1.26
+new_swindon_energy,Thames Water (London's water and sewerage),2012,910,1385,FALSE,FALSE,475,0,1,1205.3,1209.2,198.5,4681,0,TRUE,0.87,1.325,0.394,0.873,1.329
+new_swindon_energy,Thames Water (London's water and sewerage),2013,901,1444,FALSE,FALSE,543,0,1,1357.2,1361.1,218.4,4682,0,TRUE,0.94,1.506,0.4,0.943,1.511
+new_swindon_energy,Thames Water (London's water and sewerage),2014,889,1353,FALSE,FALSE,464,0,1,1459.2,1463.2,229.7,4809,0,TRUE,1.078,1.641,0.318,1.081,1.646
+new_swindon_energy,Thames Water (London's water and sewerage),2015,756,1276,FALSE,FALSE,520,0,1,1411.1,1414.2,241,5057,0,TRUE,1.106,1.867,0.369,1.108,1.871
+new_swindon_energy,Thames Water (London's water and sewerage),2016,739,1225,FALSE,FALSE,486,0,1,1417.2,1421.2,265.9,4967,0,TRUE,1.157,1.918,0.343,1.16,1.923
+new_swindon_energy,Thames Water (London's water and sewerage),2017,727,1118,TRUE,FALSE,391,0,1,1349.5,1353,285,5421,0,TRUE,1.207,1.856,0.29,1.21,1.861
+new_swindon_energy,Thames Water (London's water and sewerage),2018,,923,,TRUE,,0,1,1382.6,1386.5,329.1,6063,0,TRUE,1.498,,,1.502,
+new_swindon_machinery,BMW (UK) Manufacturing,1998,361,330,FALSE,FALSE,-31,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,1999,303,265,FALSE,FALSE,-38,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2000,337,302,FALSE,FALSE,-35,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2001,430,370,FALSE,FALSE,-60,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2002,516,456,FALSE,FALSE,-60,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2003,553,478,FALSE,FALSE,-75,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2004,521,453,FALSE,FALSE,-68,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2005,539,488,FALSE,FALSE,-51,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2006,535,461,FALSE,FALSE,-74,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2007,548,467,FALSE,FALSE,-81,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2008,546,452,FALSE,FALSE,-94,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2009,428,392,FALSE,FALSE,-36,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2010,591,540,FALSE,FALSE,-51,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2011,499,445,FALSE,FALSE,-54,,,,,,,,,,,,,
+new_swindon_machinery,BMW (UK) Manufacturing,2012,622,562,FALSE,FALSE,-60,0,1,377.112,377.112,141.291,3277,0,TRUE,0.671,0.606,-0.159,0.671,0.606
+new_swindon_machinery,BMW (UK) Manufacturing,2013,714,638,FALSE,FALSE,-76,0,1,356.822,356.822,147.415,3319,0,TRUE,0.559,0.5,-0.213,0.559,0.5
+new_swindon_machinery,BMW (UK) Manufacturing,2014,762,664,FALSE,FALSE,-98,0,1,440.83,440.83,164.463,4251,0,TRUE,0.664,0.579,-0.222,0.664,0.579
+new_swindon_machinery,BMW (UK) Manufacturing,2015,694,596,FALSE,FALSE,-98,0,1,455.826,455.826,176.476,4257,0,TRUE,0.765,0.657,-0.215,0.765,0.657
+new_swindon_machinery,BMW (UK) Manufacturing,2016,858,758,FALSE,FALSE,-100,0,1,434.384,434.384,177.897,3946,0,TRUE,0.573,0.506,-0.23,0.573,0.506
+new_swindon_machinery,BMW (UK) Manufacturing,2017,913,784,FALSE,FALSE,-129,0,1,457.117,457.117,213.427,4398,0,TRUE,0.583,0.501,-0.282,0.583,0.501
+new_swindon_machinery,BMW (UK) Manufacturing,2018,808,682,FALSE,FALSE,-126,0,1,412.588,412.588,171.246,4329,0,TRUE,0.605,0.511,-0.305,0.605,0.511
+new_swindon_machinery,BMW (UK) Manufacturing,2019,854,742,FALSE,FALSE,-112,0,1,417.781,417.781,174.131,4230,0,TRUE,0.563,0.489,-0.268,0.563,0.489
+new_swindon_machinery,BMW (UK) Manufacturing,2020,732,595,FALSE,FALSE,-137,0,1,348.594,348.594,175.92,3985,0,TRUE,0.586,0.476,-0.393,0.586,0.476
+new_swindon_machinery,BMW (UK) Manufacturing,2021,420,277,FALSE,FALSE,-143,0,1,424.594,424.594,189.58,3760,0,TRUE,1.533,1.011,-0.337,1.533,1.011
+new_swindon_machinery,BMW (UK) Manufacturing,2022,657,262,FALSE,FALSE,-395,0,1,408.395,408.395,161.587,3676,0,TRUE,1.559,0.622,-0.967,1.559,0.622
+new_swindon_machinery,BMW (UK) Manufacturing,2023,761,285,TRUE,FALSE,-476,0,1,419.32,419.32,186.486,3370,0,TRUE,1.471,0.551,-1.135,1.471,0.551
+new_swindon_machinery,BMW (UK) Manufacturing,2024,,239,,TRUE,,0,1,327.191,327.191,172.21,3150,0,TRUE,1.369,,,1.369,
 new_swindon_machinery,Honda,1998,361,330,FALSE,FALSE,-31,,,,,,,,,,,,,
 new_swindon_machinery,Honda,1999,303,265,FALSE,FALSE,-38,,,,,,,,,,,,,
 new_swindon_machinery,Honda,2000,337,302,FALSE,FALSE,-35,,,,,,,,,,,,,
@@ -367,3 +561,30 @@ pharma,Unexplained,2021,300,2194,FALSE,FALSE,1894,,,,,,,,,,,,,
 pharma,Unexplained,2022,393,3486,FALSE,FALSE,3093,,,,,,,,,,,,,
 pharma,Unexplained,2023,226,1899,TRUE,FALSE,1673,,,,,,,,,,,,,
 pharma,Unexplained,2024,,2612,,TRUE,,,,,,,,,,,,,,
+pharma,Vertex,1998,107,73,FALSE,FALSE,-34,,,,,,,,,,,,,
+pharma,Vertex,1999,100,75,FALSE,FALSE,-25,,,,,,,,,,,,,
+pharma,Vertex,2000,95,75,FALSE,FALSE,-20,,,,,,,,,,,,,
+pharma,Vertex,2001,72,75,FALSE,FALSE,3,,,,,,,,,,,,,
+pharma,Vertex,2002,70,71,FALSE,FALSE,1,,,,,,,,,,,,,
+pharma,Vertex,2003,66,66,FALSE,FALSE,0,,,,,,,,,,,,,
+pharma,Vertex,2004,61,63,FALSE,FALSE,2,,,,,,,,,,,,,
+pharma,Vertex,2005,59,61,FALSE,FALSE,2,,,,,,,,,,,,,
+pharma,Vertex,2006,65,66,FALSE,FALSE,1,,,,,,,,,,,,,
+pharma,Vertex,2007,66,64,FALSE,FALSE,-2,,,,,,,,,,,,,
+pharma,Vertex,2008,59,58,FALSE,FALSE,-1,,,,,,,,,,,,,
+pharma,Vertex,2009,62,59,FALSE,FALSE,-3,,,,,,,,,,,,,
+pharma,Vertex,2010,57,54,FALSE,FALSE,-3,,,,,,,,,,,,,
+pharma,Vertex,2011,43,39,FALSE,FALSE,-4,,,,,,,,,,,,,
+pharma,Vertex,2012,35,34,FALSE,FALSE,-1,0,1,13.872,32.012,13.202,129,97,TRUE,0.408,0.396,-0.072,0.942,0.915
+pharma,Vertex,2013,55,59,FALSE,FALSE,4,0,1,20.33,45.036,17.2,144,109,TRUE,0.345,0.37,0.197,0.763,0.819
+pharma,Vertex,2014,64,59,FALSE,FALSE,-5,0,1,20.062,58.523,19.319,142,107,TRUE,0.34,0.313,-0.249,0.992,0.914
+pharma,Vertex,2015,82,202,FALSE,FALSE,120,0,1,-66.149,76.45,28.521,192,107,TRUE,-0.327,-0.807,-1.814,0.378,0.932
+pharma,Vertex,2016,139,440,FALSE,FALSE,301,0,1,-6.811,144.201,33.293,211,108,TRUE,-0.015,-0.049,-44.192,0.328,1.037
+pharma,Vertex,2017,143,249,FALSE,FALSE,106,0,1,9.369,237.238,49.775,241,106,TRUE,0.038,0.066,11.314,0.953,1.659
+pharma,Vertex,2018,139,386,FALSE,FALSE,247,0,1,-11.701,159.682,57.339,299,136,TRUE,-0.03,-0.084,-21.11,0.414,1.149
+pharma,Vertex,2019,179,365,FALSE,FALSE,186,0,1,167.103,310.965,69.803,351,182,TRUE,0.458,0.934,1.113,0.852,1.737
+pharma,Vertex,2020,213,1761,FALSE,FALSE,1548,0,1,664.315,841.582,84.775,410,203,TRUE,0.377,3.119,2.33,0.478,3.951
+pharma,Vertex,2021,238,1697,FALSE,FALSE,1459,0,1,492.523,719.395,95.888,492,242,TRUE,0.29,2.069,2.962,0.424,3.023
+pharma,Vertex,2022,290,2549,FALSE,FALSE,2259,0,1,1109.883,1380.936,120.446,564,307,TRUE,0.435,3.827,2.035,0.542,4.762
+pharma,Vertex,2023,183,1498,TRUE,FALSE,1315,0,1,1107.825,1306.354,141.595,643,348,TRUE,0.74,6.054,1.187,0.872,7.139
+pharma,Vertex,2024,,2041,,TRUE,,0,1,1468.004,1675.692,153.964,712,396,TRUE,0.719,,,0.821,

@@ -51,7 +51,7 @@ All open, downloaded by the scripts:
 |---|---|
 | `functions.R` | Paths, caching, ONS version list and downloads, the file reader, industry keys and their SIC divisions, geography lookups, Nomis downloads |
 | `01_download.R` | Every ONS file and the two lookups; writes `outputs/ons_versions.csv` |
-| `02_read_all.R` | Every table sheet of every file into one long table (version, level, measure, area, industry, year, value, any flag); gives each file its edition and role; writes `outputs/ons_files.csv` |
+| `02_read_all.R` | Every table sheet of every file into one long table (version, level, measure, area, industry, year, value, any flag); gives each file its edition and role; writes `outputs/ons_files.csv`, and every line of the files' notes sheets to `outputs/ons_notes.csv` |
 | `03_bres.R` | BRES jobs by local authority, ITL3 (2021 and 2025 areas, built from local authorities and checked against Nomis) and Great Britain. Also ITL3 2021 areas for 2009–2015 from the older dataset, with councils merged since 2019 mapped to their successors (`bres_itl3_2009_2015.parquet`) |
 | `04_case_checks.R` | For the ten cases: jobs by SIC division, GVA per job against Great Britain in every edition, and the finer industry split at ITL2 and ITL1 |
 | `functions_documents.R` | Wayback Machine listing, polite fetching, page and PDF text as paragraphs, version comparison, topic search, the quotation check |
@@ -66,6 +66,7 @@ All open, downloaded by the scripts:
 | `13_within_edition.R` | Steps, spikes, concentration and three-year GVA per job in the latest edition (`within_edition_scores.csv`) |
 | `14_candidates.R` | The ranked list of candidates with descriptions, suggested kinds, mirror partners and the kinds sorted by hand from `inputs/candidate_kinds.csv` (`candidates.csv`, `candidate_dossier.csv`) |
 | `15_cases.R` | The firms' GVA from their accounts against ONS's series for their areas, in every edition (`case_firm_years.csv`, `case_firm_vs_ons.csv` for the two editions compared, `case_firm_vs_editions.csv` for all of them, `case_shape.csv`). Reads companieshouseopen's `local/reports/gva_vintage_cases/data/firm_years.csv` (or the folder in `GV_CH_CASES`); without it, it writes nothing |
+| `16_spread.R` | How far each figure moves across editions: the range of each area-industry-year's value, and of its share of the UK industry, as a share of its latest value, by level, for whole areas and by industry block (`spread_summary.csv`, `spread_by_block.csv`). Read by the main report |
 | `11_jobs_lag.R` | Whether areas' GVA shares follow their BRES jobs shares in the same year or the next: regressions by sector and edition, clean jobs steps, and the share of each move made in the step year (`jobs_lag_*.csv`). Results in [gva_vintages_jobs_lag.md](../../docs/chunks/gva_vintages/gva_vintages_jobs_lag.md). Also saves its panel for script 12 |
 | `12_lag_illusion.R` | GVA per job relative to Great Britain four ways (single year, two- and three-year averages, jobs matched to GVA's timing); overshoot at clean jobs steps against stable cells; bounces and one-year extremes; by-area tables and ITL3 2021 boundaries for maps (`lag_illusion_*.csv`). Read by `docs/chunks/gva_vintages/gva_vintages_lag_illusion.qmd` |
 
