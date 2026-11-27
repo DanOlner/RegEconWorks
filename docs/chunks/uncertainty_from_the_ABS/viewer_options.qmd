@@ -1,0 +1,835 @@
+---
+title: "ABS viewers: the display options"
+subtitle: "Working note: every option in ABS_viewers_plan.md, drawn on ABS data"
+author: "Drafted by Claude Code (Claude Opus 5.5) for Dan Olner"
+date: 2026-11-25
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    output-file: viewer_options.html
+    embed-resources: true
+    fig-width: 7.5
+    fig-height: 5
+    fig-dpi: 130
+knitr:
+  opts_chunk:
+    fig.retina: 1
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+
+library(tidyverse)
+library(patchwork)
+library(knitr)
+
+render_start <- Sys.time()
+
+# Paths are relative to this file: docs/chunks/uncertainty_from_the_ABS/
+source('../../../code/ABS_viewer_functions.R')
+abs_long <- read_csv('../../../data/abs_itl1_long.csv', col_types = cols(SIC_code = 'c'), show_col_types = FALSE)
+legacy <- read_csv('../../../data/abs_itl1_aGVA_legacyshape.csv', col_types = cols(SIC07_code = 'c'), show_col_types = FALSE)
+
+years <- 2012:2024
+cap <- log(1.5)       # colour depth tops out at +50% / -33%
+base_year <- 2019     # option D: changes from the last pre-COVID year
+lq_year <- 2023       # latest revised year (2024 is provisional)
+
+sector_names <- abs_long %>%
+  filter(level == 'division') %>%
+  distinct(SIC_code, SIC_description) %>%
+  mutate(short = short_sector(SIC_description, 45))
+sector_short <- set_names(sector_names$short, sector_names$SIC_code)
+
+get_series <- function(region, sic, lvl = 'division') {
+  abs_long %>%
+    filter(variable == 'aGVA', level == lvl, SIC_code == sic, ITL_code == region, year >= 2012) %>%
+    select(year, value, SE) %>%
+    add_log_scale()
+}
+
+case_title <- function(region, sic) paste0(sector_short[sic], ', ', region_short[region])
+series_note <- 'aGVA, £m cash. Bands: 50%, 80%, 95%. Hollow point: 2024 (provisional).'
+
+# Figures inside tabs are written to PNG and embedded as data URIs, so each can have its own size
+fig_html <- function(p, w = 7.5, h = 6, dpi = 100, alt = '') {
+  f <- tempfile(fileext = '.png')
+  ggsave(f, p, width = w, height = h, dpi = dpi, bg = vc$surface)
+  sprintf('<img src="%s" alt="%s" style="width:100%%;max-width:%dpx">', image_uri(f), alt, round(w * 100))
+}
+
+stack_h <- function(n_tri = 1, w = 7.5, series_in = 2.3) series_in + n_tri * triangle_height(w) + 0.1
+
+pct <- function(x, digits = 0) paste0(round(100 * x, digits), '%')
+```
+
+## What this is
+
+This is the bake-off from phase 0 of [ABS_viewers_plan.md](ABS_viewers_plan.md). It draws every display option in that plan on real data, so we can pick one before building any pages.
+
+- **Data:** ABS aGVA in £m cash (not deflated), 12 ITL1 regions, two-digit divisions, 2012 to 2024, from `data/abs_itl1_long.csv`. 2024 is provisional and shows as a hollow point. Years ONS hides show as gaps, and as crossed-out diamonds in the triangles.
+- **Test cases:** the ones the original chunk wrote about, now on ABS data, plus a noisy one:
+  - fabricated metals in Yorkshire and the Humber, and in the East Midlands;
+  - land transport in London (the 2020 drop, and a hidden 2023);
+  - computer programming in the West Midlands;
+  - food and beverage services in the North East.
+- **Code:** the functions are in [code/ABS_viewer_functions.R](../../../code/ABS_viewer_functions.R) and everything else is in this file. Nothing here writes data.
+- **Tabs:** most sections use tabs. Flipping between tabs keeps the layout fixed, so only the colouring changes.
+
+## 1. The statistic and the colour options
+
+Every option starts from the same numbers. For one region × sector series and any two years:
+
+- **Change:** the log of the ratio of the two values, shown as a % change.
+- **Its uncertainty:** the SE of that change, from the two years' published SEs. By default the two years' errors are treated as independent; section 5 shows what allowing for the ABS's sample overlap does.
+- **Probability of direction:** how likely it is that the later year really is the higher one. The old 95% test is the same as this being above 97.5% or below 2.5%.
+
+The colour options then show those numbers in different ways. Blue is a rise and orange a fall throughout. These are the Okabe-Ito blue and orange from the triangle plots in `uncertainty_in_regionalGVA`, which stay distinguishable for colour-blind readers.
+
+```{r}
+#| label: fig-legends
+#| fig-cap: "The five colour scales. B1 and B2 are both two-way: the size of the change across, and how sure we are (B1: SE of the change; B2: confidence in its direction) down."
+#| fig-width: 10
+#| fig-height: 7.2
+
+(legend_old() + legend_pd()) / (legend_vsup() + legend_b2()) / (legend_at_least() + plot_spacer()) +
+  plot_layout(heights = c(1, 1.5, 1))
+```
+
+- **Old rule:** two years differ only if their 95% CIs don't overlap.
+- **A:** colour shows only how sure we are of the direction, with no sense of size.
+- **B1 (VSUP):** the more uncertain the change, the fewer colours it can take, until it's plain grey.
+- **B2:** depth of colour shows the size of the change, and the colour fades to grey as confidence in the direction falls. The fade uses confidence squared, so a 75%-likely rise is mostly grey and a 97.5%-likely rise is almost full colour.
+- **C:** the smallest change the data support, using the 90% range: "grew by at least X%". Anything whose range crosses zero is neutral.
+
+All colour depth tops out at +50% / −33% (a factor of 1.5 either way), so very big changes look the same as moderately big ones.
+
+## 2. Reading the hanging triangle on made-up series
+
+Each diamond is one pair of years. It sits directly under the midpoint of its two years: follow its two edges up and they lead to the two years. The top row is next-door years and each row down adds a year, so the bottom diamond is 2012 against 2024.
+
+These three series are made up, so we know the truth. Each has an 8% CoV every year, the size of a typical two-digit cell. They're coloured with option B2.
+
+```{r}
+#| label: fig-synthetic
+#| fig-width: 10.5
+#| fig-height: 4.6
+
+set.seed(42)
+noise <- rnorm(length(years), 0, 0.08)
+synthetic <- list(
+  'No real change' = rep(1000, length(years)),
+  'A real step: +25% from 2020' = ifelse(years >= 2020, 1250, 1000),
+  'Steady real growth: +4% a year' = 1000 * 1.04^(years - 2012)
+)
+synth_plots <- imap(synthetic, function(truth, name) {
+  s <- tibble(year = years, value = truth * exp(noise), SE = value * 0.08) %>% add_log_scale()
+  pr <- year_pairs(s, years) %>% add_fills(cap)
+  ser <- plot_series(s, title = name, ylab = NULL, short_years = TRUE, base_size = 8) +
+    geom_line(data = tibble(year = years, truth), aes(year, truth), colour = vc$ink, linetype = 'dashed', linewidth = 0.4)
+  stack_series_triangles(ser, list(plot_triangle(pr, 'fill_B2', label_rows = c(1, 6, 12), base_size = 8)),
+                         width_in = 3.5, series_in = 1.9)
+})
+wrap_plots(synth_plots, nrow = 1) +
+  plot_annotation(caption = 'Dashed line: the truth. Blue line and bands: what a survey with 8% CoVs might publish. Same random noise in all three.')
+```
+
+- **No real change:** mostly grey and pale. A few diamonds still colour up, as chance alone would produce, and they're scattered rather than forming a shape.
+- **A real step:** a solid block hangs below the step, holding every pair that straddles 2019 and 2020. Pairs within the same side of the step stay grey.
+- **Steady growth:** colour gets deeper going down. Next-door years can't be told apart, but longer spans can, and the longer the span the surer and bigger the change.
+
+Real changes make shapes, and noise makes speckle. The old square grid had the same information, but split across two mirror-image halves, with no shape to the long-span pairs.
+
+## 3. Every option on one case: fabricated metals in Yorkshire and the Humber
+
+```{r}
+#| label: case-builders
+
+# Old square grid, as on the old page: every ordered pair, three colours
+plot_old_square <- function(pairs, title = NULL) {
+  both <- bind_rows(
+    pairs %>% transmute(col_year = year2, row_year = year1, fill = fill_old_rule(old_sig, d)),
+    pairs %>% transmute(col_year = year1, row_year = year2, fill = fill_old_rule(old_sig, -d))
+  )
+  ggplot(both, aes(factor(col_year), factor(row_year), fill = fill)) +
+    geom_tile(colour = vc$surface, linewidth = 0.4) +
+    scale_fill_identity(na.value = vc$missing) +
+    coord_fixed() +
+    labs(title = title, subtitle = 'Blue: column year higher. Orange: column year lower. Grey: 95% CIs overlap.',
+         x = 'Year (column)', y = 'Year (row)') +
+    theme_viewer(9) +
+    theme(axis.text.x = element_text(angle = 45, hjust = 1), panel.grid.major = element_blank())
+}
+
+plot_smooth <- function(s, title) {
+  st <- smooth_trend(s)
+  p1 <- plot_series(s, title = title, subtitle = 'Dashed: smoothed trend that knows the SEs (dotted: its 80% band)') +
+    geom_line(data = st, aes(year, exp(trend)), colour = vc$ink, linetype = 'dashed', linewidth = 0.5) +
+    geom_line(data = st, aes(year, exp(lo80)), colour = vc$ink_2, linetype = 'dotted', linewidth = 0.35) +
+    geom_line(data = st, aes(year, exp(hi80)), colour = vc$ink_2, linetype = 'dotted', linewidth = 0.35)
+  strip <- ggplot(st, aes(year, 1, fill = fill_pd(p_rising))) +
+    geom_tile(width = 0.1, height = 1) +
+    scale_fill_identity() +
+    year_axis(years) +
+    labs(title = 'Is the trend rising (blue) or falling (orange)? Colour = probability, as in option A',
+         x = NULL, y = NULL) +
+    theme_viewer(9) +
+    theme(axis.text.y = element_blank(), panel.grid.major = element_blank())
+  wrap_plots(p1, strip, ncol = 1, heights = c(2.3, 0.5))
+}
+
+# Draws for the years with data, with hidden years put back as NA so lines break there
+draws_with_gaps <- function(s, n, rho1) {
+  series_draws(s %>% filter(!is.na(lv)), n_draws = n, rho1 = rho1) %>%
+    complete(draw, year = years)
+}
+
+plot_ensemble <- function(s, title, rho1 = 0, n = 40) {
+  dr <- draws_with_gaps(s, n, rho1)
+  ggplot() +
+    geom_line(data = dr, aes(year, value, group = draw), colour = blue_arm[4], alpha = 0.3, linewidth = 0.35) +
+    geom_point(data = dr, aes(year, value), colour = blue_arm[4], alpha = 0.3, size = 0.6) +
+    geom_line(data = s, aes(year, value), colour = vc$ink, linewidth = 0.6) +
+    geom_point(data = s, aes(year, value), colour = vc$ink, size = 1.4) +
+    year_axis(years) +
+    scale_y_continuous(labels = scales::label_comma()) +
+    labs(title = title, subtitle = paste(n, 'plausible series consistent with the SEs (blue); published values (black)'),
+         x = NULL, y = '£m') +
+    theme_viewer() +
+    theme(panel.grid.major.x = element_blank())
+}
+
+# Animated plausible series (hypothetical outcome plot): frames cycle every 0.5 seconds
+hops_html <- function(s, title, id, n = 20, rho1 = 0) {
+  dr <- draws_with_gaps(s, n, rho1)
+  ylim <- range(c(dr$value, s$value), na.rm = TRUE)
+  frames <- map_chr(seq_len(n), function(k) {
+    p <- ggplot(dr %>% filter(draw == paste0('draw_', k)), aes(year, value)) +
+      # Published values, faint and underneath, as a fixed reference for each draw
+      geom_line(data = s, colour = vc$base, linewidth = 0.6) +
+      geom_point(data = s, colour = vc$base, size = 1.4) +
+      geom_line(colour = blue_arm[6], linewidth = 0.7) +
+      geom_point(colour = blue_arm[6], size = 1.8) +
+      year_axis(years) +
+      scale_y_continuous(labels = scales::label_comma()) +
+      coord_cartesian(ylim = ylim) +
+      labs(title = title, x = NULL, y = '£m',
+           subtitle = paste0('One plausible series at a time (', k, ' of ', n, '), in blue. Grey: the published values')) +
+      theme_viewer() + theme(panel.grid.major.x = element_blank())
+    f <- tempfile(fileext = '.png')
+    ggsave(f, p, width = 7.5, height = 2.8, dpi = 85, bg = vc$surface)
+    image_uri(f)
+  })
+  imgs <- paste0('<img src="', frames, '" style="width:100%;max-width:750px;display:',
+                 c('block', rep('none', n - 1)), '">', collapse = '')
+  paste0('<div id="', id, '">', imgs, '</div>',
+         '<script>(function(){var im=document.getElementById("', id,
+         '").getElementsByTagName("img");var k=0;setInterval(function(){im[k].style.display="none";',
+         'k=(k+1)%im.length;im[k].style.display="block";},500);})();</script>')
+}
+
+# Every option's figure for one case, as HTML, with short notes
+case_tabs <- function(region, sic, heading = '###', notes = list(), include_square = FALSE, hops_id = NULL) {
+  s <- get_series(region, sic)
+  pr <- year_pairs(s, years) %>% add_fills(cap)
+  title <- case_title(region, sic)
+  ser <- plot_series(s, title = title, subtitle = series_note)
+  tri <- function(col, lab) stack_series_triangles(ser, list(plot_triangle(pr, col, title = lab)))
+  out <- list()
+  if (include_square) {
+    old_series <- plot_series(s, bands = 0.95, title = title, subtitle = 'aGVA, £m cash, with one 95% band, as on the old pages')
+    out[['Old grid']] <- paste0(
+      fig_html(old_series, h = 2.6), '\n\n',
+      fig_html(plot_old_square(pr, 'Old view: every pair of years, 95% CIs overlap or not'), w = 6, h = 6))
+  }
+  out[['Old rule']] <- fig_html(tri('fill_old', 'Old rule: 95% CIs overlap (grey) or not'), h = stack_h())
+  out[['A']] <- fig_html(tri('fill_A', 'A. Probability the later year is higher'), h = stack_h())
+  out[['B1']] <- fig_html(tri('fill_B1', 'B1. VSUP: size of change, fewer colours as its SE grows'), h = stack_h())
+  out[['B2']] <- fig_html(tri('fill_B2', 'B2. Size of change, fading to grey as confidence in its direction falls'), h = stack_h())
+  out[['C']] <- fig_html(tri('fill_C', 'C. Smallest change the data support (90% range)'), h = stack_h())
+  out[['D']] <- fig_html(wrap_plots(ser, plot_changes_from(pr, base_year, title = paste0('D. Change from ', base_year, ': 80% and 95% ranges, shaded by likelihood')),
+                                    ncol = 1, heights = c(2.3, 2.8)), h = 5.4)
+  out[['E']] <- fig_html(plot_smooth(s, title), h = 3.3)
+  out[['F']] <- fig_html(plot_ensemble(s, title), h = 2.8)
+  if (!is.null(hops_id)) out[['F']] <- paste0(out[['F']], '\n\n', hops_html(s, title, hops_id))
+
+  cat('::: {.panel-tabset}\n\n')
+  for (tab in names(out)) {
+    cat(heading, ' ', tab, '\n\n', sep = '')
+    if (!is.null(notes[[tab]])) cat(notes[[tab]], '\n\n', sep = '')
+    cat(out[[tab]], '\n\n', sep = '')
+  }
+  cat(':::\n\n')
+}
+```
+
+Fabricated metals grew strongly in cash terms here, with a dip in 2020. Flip through the tabs: the old grid, then the old rule on the new layout, then options A to F.
+
+```{r}
+#| label: case-main
+#| results: asis
+
+notes_main <- list(
+  'Old grid' = paste(
+    '- **What the old page showed,** rebuilt on ABS data: every pair of years twice, as mirror images, and the series in a separate pop-up.',
+    '- **Grey covers a lot.** Grey means the two 95% CIs overlap. That test is stricter than a 95% test of the difference, so real changes go grey.', sep = '\n'),
+  'Old rule' = paste(
+    '- **The same three colours on the new layout.** This isolates what the layout alone adds: each pair appears once, under its two years.',
+    '- **The colouring is still all-or-nothing.** A 96%-likely rise and a 99.99% one look the same, and a 97%-likely rise looks like a coin flip.', sep = '\n'),
+  'A' = paste(
+    '- **Shows only how sure we are of the direction.** Most long spans are near-certain rises, so they come out uniformly dark: the scale saturates.',
+    '- **No sense of size.** A precisely measured 5% rise looks like a precisely measured 50% one.', sep = '\n'),
+  'B1' = paste(
+    '- **Size of change in steps.** Precise changes get eight colours; uncertain ones get fewer, until they are plain grey.',
+    '- **Uncertainty here means the SE of the change, not confidence in its direction.** A big change with a big SE fades even when its direction is clear.', sep = '\n'),
+  'B2' = paste(
+    '- **Size of change, fading to grey as confidence in its direction falls.** Strong colour means a big change we are sure of. A pale tint means a small one we are sure of. Grey means we cannot tell which way it went.',
+    '- **Recommended in the plan.** It shows the growth story (deeper colour for longer spans) as well as where the evidence is thin.', sep = '\n'),
+  'C' = paste(
+    '- **Reads as "grew by at least X%".** It is cautious: anything whose 90% range crosses zero is neutral.',
+    '- **It still has a hard edge at zero,** and it would change if we picked an 80% or 95% range instead.', sep = '\n'),
+  'D' = paste0(
+    '- **Every year compared with ', base_year, '**, each as an interval shaded by likelihood, with 80% and 95% ranges.\n',
+    '- **The easiest single view to read,** with nothing to decode. But it shows one base year at a time, so it suits a click-through from the triangle rather than the overview.'),
+  'E' = paste(
+    '- **A smoothed trend that treats the published SEs as the noise.** Only wiggle beyond the noise counts as real.',
+    '- **The strip under the series** shows where the trend is probably rising or falling. It answers "which periods?" directly.',
+    '- **It cannot follow one-year shocks.** See the E tab for land transport in London (section 4): the trend misses the 2020 drop almost entirely and turns it into a slow decline from 2016.', sep = '\n'),
+  'F' = paste(
+    '- **Plausible series consistent with the SEs.** Faint lines (static) and an animation (a hypothetical outcome plot, cycling every half second).',
+    '- **What to look for:** real moves persist from draw to draw while noise jiggles. In the animation, watch whether 2020 is always below 2019.', sep = '\n')
+)
+case_tabs('TLE', '25', heading = '###', notes = notes_main, include_square = TRUE, hops_id = 'hops-main')
+```
+
+## 4. The other test cases
+
+Same tabs, same order. Every case uses a base year of `r base_year` for option D.
+
+```{r}
+#| label: case-gallery
+#| results: asis
+
+gallery <- tribble(
+  ~region, ~sic, ~intro,
+  'TLF', '25', 'Fabricated metals in the East Midlands. The old chunk saw a mid-period dip and recovery here.',
+  'TLI', '49', 'Land transport in London. A huge 2020 drop that has not fully recovered. 2023 is hidden, so its pairs are crossed out.',
+  'TLG', '62', 'Computer programming in the West Midlands. Strong cash growth, with noisier early years.',
+  'TLC', '56', 'Food and beverage services in the North East. Noisy (median CoV 11%), with a COVID dip.'
+)
+for (k in seq_len(nrow(gallery))) {
+  cat('### ', case_title(gallery$region[k], gallery$sic[k]), '\n\n', gallery$intro[k], '\n\n', sep = '')
+  case_tabs(gallery$region[k], gallery$sic[k], heading = '####', hops_id = paste0('hops-gallery-', k))
+}
+```
+
+## 5. Allowing for sample overlap between consecutive years
+
+The ABS keeps half its sample from one year to the next, so errors in consecutive years should be positively correlated. ONS doesn't publish how much. Allowing for it makes next-door changes more precise. It leaves pairs two or more years apart alone, because they share no sample.
+
+```{r}
+#| label: fig-rho
+#| fig-height: 9.3
+
+s_rho <- get_series('TLC', '56')
+tri_rho <- map2(c(0, 0.45), c('B2, consecutive-year correlation 0 (published SEs only)',
+                              'B2, consecutive-year correlation 0.45 (allowing for the sample overlap)'),
+                function(r, lab) plot_triangle(year_pairs(s_rho, years, rho1 = r) %>% add_fills(cap), 'fill_B2', title = lab))
+stack_series_triangles(plot_series(s_rho, title = case_title('TLC', '56'), subtitle = series_note), tri_rho)
+```
+
+Only the top row changes: next-door pairs firm up. Everything else is identical. Section 10 shows why I'd still default to 0: wrongly assuming the correlation costs more than wrongly ignoring it.
+
+## 6. Cash or share of the UK sector
+
+In cash terms almost everything grew, because prices rose too: UK aGVA rose 86% from 2012 to 2024. A region's share of the UK total for the same sector takes out price changes common to the sector. So a change in share reads as "grew faster or slower than the sector nationally".
+
+The share's SE uses the published UK row (which includes hidden cells), assuming the region's errors are independent of the other regions'.
+
+```{r}
+#| label: fig-share
+#| fig-width: 11
+#| fig-height: 5.4
+
+share_series <- function(region, sic) {
+  r <- get_series(region, sic) %>% select(year, v_r = value, se_r = SE)
+  u <- get_series('UK', sic) %>% select(year, v_u = value, se_u = SE)
+  r %>%
+    left_join(u, by = 'year') %>%
+    mutate(
+      value = v_r / v_u, w = v_r / v_u, c_r = se_r / v_r, c_u = se_u / v_u,
+      var_log = pmax(c_r^2 * (1 - 2 * w) + c_u^2, (c_r * (1 - w))^2),
+      SE = value * sqrt(var_log), lv = log(value), sigma = sqrt(var_log)
+    )
+}
+share_case <- c(region = 'TLG', sic = '62')
+s_cash <- get_series(share_case['region'], share_case['sic'])
+s_share <- share_series(share_case['region'], share_case['sic'])
+col_cash <- stack_series_triangles(
+  plot_series(s_cash, title = 'Cash (£m)', subtitle = case_title(share_case['region'], share_case['sic']), short_years = TRUE, base_size = 9),
+  list(plot_triangle(year_pairs(s_cash, years) %>% add_fills(cap), 'fill_B2', base_size = 9)), width_in = 5.5)
+col_share <- stack_series_triangles(
+  plot_series(s_share, title = 'Share of the UK sector', subtitle = case_title(share_case['region'], share_case['sic']),
+              ylab = 'Share', y_labels = scales::label_percent(accuracy = 0.1), short_years = TRUE, base_size = 9),
+  list(plot_triangle(year_pairs(s_share, years) %>% add_fills(cap), 'fill_B2', base_size = 9)), width_in = 5.5)
+wrap_plots(col_cash, col_share, ncol = 2)
+```
+
+The cash view says the West Midlands' computer programming grew. The share view asks a sharper question: did it grow faster than computer programming across the UK?
+
+## 7. What the growth page overview could look like
+
+Land transport, all 12 regions, option B2. This is the first screen of the planned growth page: every region's series directly above its own triangle, so there's nothing to hover. Y-axes are free, because the triangles show % changes and compare fairly across regions of very different size.
+
+```{r}
+#| label: fig-overview
+#| fig-width: 10.5
+#| fig-height: 13
+
+overview <- map(names(region_short), function(r) {
+  s <- get_series(r, '49')
+  pr <- year_pairs(s, years) %>% add_fills(cap)
+  stack_series_triangles(
+    plot_series(s, title = region_short[r], ylab = NULL, short_years = TRUE, base_size = 7.5),
+    list(plot_triangle(pr, 'fill_B2', label_rows = integer(0), base_size = 7.5)),
+    width_in = 3.5, series_in = 1.4)
+})
+wrap_plots(overview, ncol = 3) +
+  plot_annotation(title = paste0(sector_short['49'], ': all 12 regions, option B2'),
+                  theme = theme(plot.title = element_text(face = 'bold', colour = vc$ink)))
+```
+
+The 2020 block is visible in every region at a glance. So are the differences: how deep the drop was, which regions have recovered (the block thins out towards the right), and where noise or hidden years leave grey.
+
+## 8. Location quotients
+
+### 8.1 The old test treated two regions' LQs as independent
+
+```{r}
+#| label: lq-draws
+
+lq_t0 <- Sys.time()
+draws <- lq_draws(legacy, n_draws = 1000, rho1 = 0, seed = 2026)
+lq_secs <- as.numeric(difftime(Sys.time(), lq_t0, units = 'secs'))
+
+real_sectors <- legacy %>% filter(!is_remainder) %>% distinct(SIC07_code) %>% pull()
+
+lq_pairs <- map_dfr(real_sectors, function(sic) {
+  x <- lq_sector_year(draws, sic, lq_year)
+  n <- nrow(x$meta)
+  if (n < 2) return(NULL)
+  idx <- combn(n, 2)
+  sd_lq <- apply(x$lq, 1, sd)
+  tibble(
+    sic, a = x$meta$ITL_code[idx[1, ]], b = x$meta$ITL_code[idx[2, ]],
+    p_within = map2_dbl(idx[1, ], idx[2, ], ~ mean(x$lq[.x, ] > x$lq[.y, ])),
+    p_old = pnorm((x$meta$LQ[idx[1, ]] - x$meta$LQ[idx[2, ]]) / sqrt(sd_lq[idx[1, ]]^2 + sd_lq[idx[2, ]]^2)),
+    cor_ab = map2_dbl(idx[1, ], idx[2, ], ~ cor(x$lq[.x, ], x$lq[.y, ]))
+  )
+}) %>%
+  mutate(
+    call_old = case_when(p_old > 0.975 ~ 'higher', p_old < 0.025 ~ 'lower', TRUE ~ 'not separable'),
+    call_within = case_when(p_within > 0.975 ~ 'higher', p_within < 0.025 ~ 'lower', TRUE ~ 'not separable')
+  )
+
+lq_summary <- lq_pairs %>%
+  summarise(
+    pairs = n(),
+    agree = mean(call_old == call_within),
+    old_sig = mean(call_old != 'not separable'),
+    within_sig = mean(call_within != 'not separable'),
+    median_cor = median(cor_ab),
+    big_gap = mean(abs(p_old - p_within) > 0.1)
+  )
+```
+
+The old triangle plots compared two regions' LQs with a z-test, treating the two LQs as independent. They share the same UK sector total and the same UK total, so they aren't quite. The Monte Carlo draws already hold the joint picture. Comparing inside each draw and counting gives the probability directly.
+
+For `r lq_year`, across `r format(lq_summary$pairs, big.mark = ',')` region pairs in `r length(real_sectors)` sectors (1,000 draws, `r round(lq_secs)` seconds for all years):
+
+- The two methods give the same 95% call for `r pct(lq_summary$agree, 1)` of pairs.
+- The old z-test calls `r pct(lq_summary$old_sig, 1)` of pairs different; comparing within draws calls `r pct(lq_summary$within_sig, 1)`.
+- The median correlation between two regions' LQ draws is `r round(lq_summary$median_cor, 3)`. Only `r pct(lq_summary$big_gap, 1)` of pairs differ by more than 10 points in probability.
+
+```{r}
+#| label: fig-lq-old-vs-within
+#| fig-width: 6
+#| fig-height: 5.2
+
+ggplot(lq_pairs, aes(p_old, p_within)) +
+  geom_abline(colour = vc$base, linewidth = 0.4) +
+  geom_point(colour = blue_arm[5], alpha = 0.15, size = 0.8) +
+  scale_x_continuous(labels = scales::label_percent()) +
+  scale_y_continuous(labels = scales::label_percent()) +
+  coord_fixed() +
+  labs(title = 'P(region A has the higher LQ): old z-test vs within draws',
+       subtitle = paste0(lq_year, ', every pair of regions in every two-digit sector'),
+       x = 'Old z-test (LQs treated as independent)', y = 'Counted within joint draws') +
+  theme_viewer(9)
+```
+
+So treating the two LQs as independent made almost no difference. The shared denominators pull two regions' LQs very slightly in opposite directions, too little to change many calls. The gain from comparing within draws is consistency: the same draws give P(LQ > 1), ranks and changes over time, with no extra assumptions.
+
+### 8.2 One sector across regions (replacing the LQ error-bar page)
+
+```{r}
+#| label: lq-sector
+#| results: asis
+
+lq_sector_tabs <- function(sic, year = lq_year) {
+  x <- lq_sector_year(draws, sic, year)
+  meta <- x$meta %>%
+    mutate(region = region_short[ITL_code], p_above1 = rowMeans(x$lq > 1),
+           lo = apply(x$lq, 1, quantile, 0.025), hi = apply(x$lq, 1, quantile, 0.975))
+  ord <- meta$region[order(meta$LQ)]
+  meta <- meta %>% mutate(region = factor(region, levels = ord))
+  long <- as_tibble(t(x$lq), .name_repair = ~ meta$ITL_code) %>%
+    pivot_longer(everything(), names_to = 'ITL_code', values_to = 'lq') %>%
+    mutate(region = factor(region_short[ITL_code], levels = ord))
+  ttl <- paste0(sector_short[sic], ', ', year)
+  lq_x <- scale_x_log10(breaks = c(0.1, 0.25, 0.5, 1, 2, 4, 8), labels = c('0.1', '0.25', '0.5', '1', '2', '4', '8'))
+
+  p_old <- ggplot(meta, aes(LQ, region)) +
+    geom_vline(xintercept = 1, colour = vc$ink_2, linetype = 'dashed', linewidth = 0.4) +
+    geom_errorbar(aes(xmin = lo, xmax = hi), width = 0.3, orientation = 'y', colour = vc$ink_2) +
+    geom_point(colour = vc$ink, size = 2) +
+    lq_x + labs(title = ttl, subtitle = 'Old style: LQ with 2.5th to 97.5th percentile of the draws', x = 'LQ (log scale)', y = NULL) +
+    theme_viewer(9)
+
+  p_grad <- ggplot(long, aes(lq, region)) +
+    geom_vline(xintercept = 1, colour = vc$ink_2, linetype = 'dashed', linewidth = 0.4) +
+    ggdist::stat_gradientinterval(fill = blue_arm[3], colour = blue_arm[6], point_size = 1.5, .width = c(0.8, 0.95)) +
+    geom_text(data = meta, aes(x = max(long$lq) * 1.6, y = region, label = paste0(round(100 * p_above1), '%')),
+              hjust = 1, size = 3, colour = vc$ink_2) +
+    lq_x + labs(title = ttl, subtitle = 'Shaded by likelihood, with 80% and 95% ranges. Right: P(LQ > 1)', x = 'LQ (log scale)', y = NULL) +
+    theme_viewer(9)
+
+  p_dots <- ggplot(long, aes(lq, region)) +
+    geom_vline(xintercept = 1, colour = vc$ink_2, linetype = 'dashed', linewidth = 0.4) +
+    ggdist::stat_dots(aes(fill = after_stat(x > 1), colour = after_stat(x > 1)), quantiles = 20) +
+    scale_fill_manual(values = c('TRUE' = blue_arm[4], 'FALSE' = orange_arm[4]), guide = 'none') +
+    scale_colour_manual(values = c('TRUE' = blue_arm[4], 'FALSE' = orange_arm[4]), guide = 'none') +
+    lq_x + labs(title = ttl, subtitle = 'Quantile dotplot: 20 equally likely values per region. Blue: above 1; orange: below', x = 'LQ (log scale)', y = NULL) +
+    theme_viewer(9)
+
+  ranks <- apply(x$lq, 2, function(v) rank(-v, ties.method = 'random'))
+  rank_probs <- map_dfr(seq_len(nrow(meta)), function(i) tibble(region = meta$region[i], rank = seq_len(nrow(meta)),
+                                                              p = tabulate(ranks[i, ], nbins = nrow(meta)) / ncol(ranks)))
+  p_rank <- ggplot(rank_probs, aes(rank, region, fill = p)) +
+    geom_tile(colour = vc$surface, linewidth = 0.6) +
+    geom_text(data = rank_probs %>% filter(p >= 0.1),
+              aes(label = paste0(round(100 * p), '%'), colour = ifelse(p > 0.5, vc$surface, vc$ink)), size = 2.6) +
+    scale_colour_identity() +
+    scale_fill_gradientn(colours = c(vc$surface, blue_arm), limits = c(0, 1), guide = 'none') +
+    scale_x_continuous(breaks = seq_len(nrow(meta)), expand = c(0, 0)) +
+    labs(title = ttl, subtitle = 'Probability of each rank (1 = highest LQ). Labels shown where 10% or more', x = 'Rank', y = NULL) +
+    theme_viewer(9) + theme(panel.grid.major = element_blank())
+
+  tabs <- list('Old error bars' = p_old, 'Shaded intervals' = p_grad, 'Quantile dots' = p_dots, 'Rank probabilities' = p_rank)
+  cat('::: {.panel-tabset}\n\n')
+  for (tab in names(tabs)) cat('#### ', tab, '\n\n', fig_html(tabs[[tab]], w = 7.5, h = 4.6), '\n\n', sep = '')
+  cat(':::\n\n')
+}
+cat('Fabricated metals, ', lq_year, '.\n\n', sep = '')
+lq_sector_tabs('25')
+cat('Computer programming, ', lq_year, ': London dominates, and the rest are closer together.\n\n', sep = '')
+lq_sector_tabs('62')
+```
+
+- **Shaded intervals** keep the error-bar layout but stop the range from looking like a hard box. P(LQ > 1) answers "is this region specialised?" with one number.
+- **Quantile dots** turn the range into 20 equally likely outcomes. "17 of 20 dots above 1" is easy to say aloud.
+- **Rank probabilities** show what a claim like "third most specialised region" is worth. Where several regions are close, ranks spread across several columns.
+
+### 8.3 LQ change over time, from joint draws
+
+The same hanging triangle works for LQs. Each diamond is the change in a region's LQ between two years, coloured by B2. Its probability is counted within draws that link the years. Consecutive-year correlation is 0 here, as everywhere else in section 8.
+
+```{r}
+#| label: lq-time
+#| results: asis
+
+plot_lq_series <- function(cy, title) {
+  qs <- tibble(year = cy$years, LQ = cy$central,
+               lo95 = apply(cy$lq, 1, quantile, 0.025, na.rm = TRUE), hi95 = apply(cy$lq, 1, quantile, 0.975, na.rm = TRUE),
+               lo80 = apply(cy$lq, 1, quantile, 0.1, na.rm = TRUE), hi80 = apply(cy$lq, 1, quantile, 0.9, na.rm = TRUE),
+               lo50 = apply(cy$lq, 1, quantile, 0.25, na.rm = TRUE), hi50 = apply(cy$lq, 1, quantile, 0.75, na.rm = TRUE))
+  ggplot(qs, aes(year)) +
+    geom_hline(yintercept = 1, colour = vc$ink_2, linetype = 'dashed', linewidth = 0.4) +
+    geom_ribbon(aes(ymin = lo95, ymax = hi95), fill = blue_arm[1]) +
+    geom_ribbon(aes(ymin = lo80, ymax = hi80), fill = blue_arm[2]) +
+    geom_ribbon(aes(ymin = lo50, ymax = hi50), fill = blue_arm[3]) +
+    geom_line(aes(y = LQ), colour = blue_arm[6], linewidth = 0.6) +
+    geom_point(aes(y = LQ), colour = blue_arm[6], size = 1.6) +
+    year_axis(years) +
+    labs(title = title, subtitle = 'LQ with 50/80/95% bands from the draws. Dashed: LQ = 1', x = NULL, y = 'LQ') +
+    theme_viewer() + theme(panel.grid.major.x = element_blank())
+}
+lq_time_cases <- tribble(~region, ~sic, 'TLE', '25', 'TLF', '25', 'TLG', '62')
+cat('::: {.panel-tabset}\n\n')
+for (k in seq_len(nrow(lq_time_cases))) {
+  cy <- lq_cell_years(draws, lq_time_cases$region[k], lq_time_cases$sic[k])
+  pr <- lq_year_pairs(cy) %>% mutate(fill_B2 = fill_b2(d, pd, cap))
+  p <- stack_series_triangles(plot_lq_series(cy, paste('LQ:', case_title(lq_time_cases$region[k], lq_time_cases$sic[k]))),
+                              list(plot_triangle(pr, 'fill_B2', title = 'B2: change in LQ between every pair of years')))
+  cat('#### ', case_title(lq_time_cases$region[k], lq_time_cases$sic[k]), '\n\n', fig_html(p, h = stack_h()), '\n\n', sep = '')
+}
+cat(':::\n\n')
+```
+
+This replaces the old "2017 vs 2023" view. That view put two years' intervals side by side, but those intervals were built to compare regions within a year, not years.
+
+### 8.4 One region against every other (replacing the triangle page)
+
+```{r}
+#| label: focal-builder
+
+# Cells: one row per sector x column, with a fill. Columns 1 and 2 are summaries, 4+ are regions.
+plot_focal_grid <- function(cells, col_labels, row_labels, title, subtitle, base_size = 8) {
+  ggplot(cells, aes(x, row, fill = fill)) +
+    geom_tile(colour = vc$surface, linewidth = 0.5) +
+    scale_fill_identity(na.value = vc$missing) +
+    scale_x_continuous(breaks = col_labels$x, labels = col_labels$label, position = 'top', expand = c(0, 0)) +
+    scale_y_continuous(breaks = seq_along(row_labels), labels = row_labels, expand = c(0, 0), transform = 'reverse') +
+    labs(title = title, subtitle = subtitle, x = NULL, y = NULL) +
+    theme_viewer(base_size) +
+    theme(axis.text.x.top = element_text(angle = 45, hjust = 0, vjust = 0), panel.grid.major = element_blank(),
+          plot.margin = margin(5.5, 50, 5.5, 5.5))
+}
+
+focal_lq <- function(focal, year = lq_year, change_from = 2015, method = c('within', 'old')) {
+  method <- match.arg(method)
+  d_now <- draws[[as.character(year)]]
+  d_then <- draws[[as.character(change_from)]]
+  sectors <- d_now$meta %>% filter(ITL_code == focal, !is_remainder, value > 0) %>% pull(SIC07_code)
+  others <- setdiff(names(region_short), focal)
+  rows <- map_dfr(sectors, function(sic) {
+    x <- lq_sector_year(draws, sic, year)
+    f <- which(x$meta$ITL_code == focal)
+    sd_lq <- apply(x$lq, 1, sd)
+    comp <- tibble(ITL_code = x$meta$ITL_code[-f], d = log(x$meta$LQ[f] / x$meta$LQ[-f]),
+                   p_within = rowMeans(matrix(x$lq[f, ], nrow(x$lq) - 1, ncol(x$lq), byrow = TRUE) > x$lq[-f, , drop = FALSE]),
+                   p_old = pnorm((x$meta$LQ[f] - x$meta$LQ[-f]) / sqrt(sd_lq[f]^2 + sd_lq[-f]^2)))
+    then_row <- which(d_then$meta$ITL_code == focal & d_then$meta$SIC07_code == sic & d_then$meta$value > 0)
+    change <- if (length(then_row) == 1) {
+      c(d = log(x$meta$LQ[f] / d_then$meta$LQ[then_row]), pd = mean(x$lq[f, ] > d_then$lq[then_row, ]))
+    } else c(d = NA, pd = NA)
+    tibble(sic, LQ = x$meta$LQ[f], lo = quantile(x$lq[f, ], 0.025), hi = quantile(x$lq[f, ], 0.975),
+           p_above1 = mean(x$lq[f, ] > 1), change_d = change['d'], change_pd = change['pd'],
+           expected_above = sum(comp$p_within), comp = list(comp))
+  }) %>%
+    arrange(desc(expected_above)) %>%
+    mutate(row = row_number(),
+           label = paste0(sector_short[sic], '  ', formatC(LQ, format = 'f', digits = 2), ' (',
+                          formatC(lo, format = 'f', digits = 2), '–', formatC(hi, format = 'f', digits = 2), ')'))
+  region_cols <- tibble(ITL_code = others, x = seq_along(others) + 3)
+  comp_cells <- rows %>% select(row, comp) %>% unnest(comp) %>% left_join(region_cols, by = 'ITL_code') %>%
+    mutate(fill = if (method == 'within') fill_b2(d, p_within, log(3))
+                  else case_when(p_old > 0.975 ~ blue_arm[4], p_old < 0.025 ~ orange_arm[4], TRUE ~ vc$unsure))
+  summary_cells <- bind_rows(
+    rows %>% transmute(row, x = 1, fill = fill_pd(p_above1)),
+    rows %>% transmute(row, x = 2, fill = fill_b2(change_d, change_pd, cap))
+  )
+  list(cells = bind_rows(summary_cells, comp_cells %>% select(row, x, fill)),
+       col_labels = bind_rows(tibble(x = 1:2, label = c('P(LQ > 1)', paste('Change since', change_from))),
+                              region_cols %>% transmute(x, label = region_short[ITL_code])),
+       row_labels = rows$label, n = nrow(rows))
+}
+```
+
+For one focal region and one year: rows are sectors and columns are the other 11 regions. Each cell is one colour on the B2 scale. Blue means the focal region's LQ is higher than that region's; depth of colour shows how much (topping out at three times as high); the cell fades to grey as confidence in the direction falls.
+
+The two columns on the left are P(LQ > 1), coloured as in option A, and the change in the focal LQ since 2015, coloured as in B2. Rows are sorted by the expected number of regions the focal region is above: the version of "count of significant differences" without a cut-off. Each row label gives the LQ and its 95% range.
+
+```{r}
+#| label: focal-lq
+#| results: asis
+
+fl_new <- focal_lq('TLE', method = 'within')
+fl_old <- focal_lq('TLE', method = 'old')
+h_focal <- 1.6 + fl_new$n * 0.17
+cat('::: {.panel-tabset}\n\n')
+cat('#### B2 (new)\n\n', fig_html(plot_focal_grid(fl_new$cells, fl_new$col_labels, fl_new$row_labels,
+    paste0('Yorkshire & Humber against every other region, LQ ', lq_year),
+    'Blue: Y&H LQ higher; orange: lower. Depth: how much (capped at 3×).\nFades to grey as confidence in the direction falls.'),
+    w = 8, h = h_focal), '\n\n', sep = '')
+cat('#### Old rule (95%, LQs treated as independent)\n\n', fig_html(plot_focal_grid(fl_old$cells, fl_old$col_labels, fl_old$row_labels,
+    paste0('Yorkshire & Humber against every other region, LQ ', lq_year),
+    'Region columns: three colours from a 95% z-test, as on the old triangle page.\nSame rows and order as the B2 tab.'),
+    w = 8, h = h_focal), '\n\n', sep = '')
+cat(':::\n\n')
+```
+
+The new view shows every sector, not just the top and bottom 15. Its order is still meaningful: sectors where Yorkshire and the Humber stands out sit at the top and bottom, with less certain ones in the middle.
+
+## 9. Growth slopes
+
+```{r}
+#| label: slopes
+
+slope_t0 <- Sys.time()
+slopes <- abs_long %>%
+  filter(variable == 'aGVA', level == 'division', ITL_code %in% c(names(region_short), 'UK'), year >= 2012) %>%
+  select(ITL_code, SIC_code, year, value, SE) %>%
+  add_log_scale() %>%
+  filter(ok) %>%
+  group_by(ITL_code, SIC_code) %>%
+  filter(n() >= 8) %>%
+  summarise(
+    old = list(slope_old(year, lv, sigma)),
+    meta = list(slope_meta(year, lv, sigma, rho1 = 0)),
+    .groups = 'drop'
+  ) %>%
+  unnest_wider(old) %>%
+  unnest_wider(meta, names_sep = '_')
+slope_secs <- as.numeric(difftime(Sys.time(), slope_t0, units = 'secs'))
+
+slope_summary <- slopes %>%
+  filter(ITL_code != 'UK') %>%
+  summarise(
+    n = n(),
+    ratio_meta_old = median(meta_se / se_old_combined),
+    ratio_meta_ols = median(meta_se / se_ols),
+    tau_zero = mean(meta_tau < 0.005)
+  )
+```
+
+The old slopes added the OLS SE and the sampling noise in quadrature. That probably counts the noise twice, because the OLS residuals already include it.
+
+The alternative is a random-effects meta-regression. Each year's log value is a straight-line trend, plus a "real" wobble around the trend (estimated), plus sampling noise of known size (the ABS SE). The trend's SE then allows for both, once. `r slope_summary$n` region × sector series took `r round(slope_secs, 1)` seconds.
+
+- The meta-regression SE is a median `r pct(slope_summary$ratio_meta_old)` of the old combined SE, and `r pct(slope_summary$ratio_meta_ols)` of the plain OLS SE.
+- For `r pct(slope_summary$tau_zero)` of series, the estimated real wobble is essentially zero. All the scatter around the trend is what the SEs alone would predict.
+
+```{r}
+#| label: fig-slopes-se
+#| fig-width: 6
+#| fig-height: 5.2
+
+ggplot(slopes %>% filter(ITL_code != 'UK'), aes(se_old_combined, meta_se)) +
+  geom_abline(colour = vc$base, linewidth = 0.4) +
+  geom_point(colour = blue_arm[5], alpha = 0.3, size = 0.9) +
+  scale_x_log10(labels = scales::label_percent(accuracy = 0.1)) +
+  scale_y_log10(labels = scales::label_percent(accuracy = 0.1)) +
+  coord_fixed() +
+  labs(title = 'SE of the trend growth rate: old combined vs meta-regression',
+       subtitle = 'Each point is a region × two-digit sector, aGVA 2012–2024 (log scales)',
+       x = 'Old: OLS SE and sampling noise in quadrature', y = 'Meta-regression') +
+  theme_viewer(9)
+```
+
+The focal grid then works for slopes too. Here the first column compares each sector's trend with the same sector's UK trend, ignoring the overlap between the two (the region is part of the UK), which makes it slightly cautious.
+
+```{r}
+#| label: fig-focal-slopes
+#| fig-width: 8
+#| fig-height: 13
+
+focal_slopes <- function(focal) {
+  uk <- slopes %>% filter(ITL_code == 'UK') %>% select(SIC_code, uk_b = meta_slope, uk_se = meta_se)
+  f <- slopes %>% filter(ITL_code == focal) %>% select(SIC_code, f_b = meta_slope, f_se = meta_se)
+  others <- setdiff(names(region_short), focal)
+  comp <- slopes %>% filter(ITL_code %in% others) %>% select(ITL_code, SIC_code, o_b = meta_slope, o_se = meta_se) %>%
+    inner_join(f, by = 'SIC_code') %>%
+    mutate(d = f_b - o_b, pd = pnorm(d / sqrt(f_se^2 + o_se^2)))
+  rows <- f %>% left_join(uk, by = 'SIC_code') %>%
+    left_join(comp %>% group_by(SIC_code) %>% summarise(expected_faster = sum(pd)), by = 'SIC_code') %>%
+    filter(!is.na(expected_faster)) %>%
+    arrange(desc(expected_faster)) %>%
+    mutate(row = row_number(),
+           label = paste0(sector_short[SIC_code], '  ', pct_lab(f_b, 1), '/yr'))
+  region_cols <- tibble(ITL_code = others, x = seq_along(others) + 2)
+  cells <- bind_rows(
+    rows %>% transmute(row, x = 1, fill = fill_b2(f_b - uk_b, pnorm((f_b - uk_b) / sqrt(f_se^2 + uk_se^2)), log(1.05))),
+    comp %>% inner_join(rows %>% select(SIC_code, row), by = 'SIC_code') %>% left_join(region_cols, by = 'ITL_code') %>%
+      transmute(row, x, fill = fill_b2(d, pd, log(1.05)))
+  )
+  plot_focal_grid(cells,
+                  bind_rows(tibble(x = 1, label = 'vs UK sector'), region_cols %>% transmute(x, label = region_short[ITL_code])),
+                  rows$label,
+                  paste('Yorkshire & Humber: trend growth against every other region'),
+                  'Meta-regression slopes, cash, 2012–2024. Blue: Y&H growing faster; orange: slower.\nDepth: how much (capped at 5 points a year).')
+}
+focal_slopes('TLE')
+```
+
+## 10. Checking the probabilities by simulation
+
+How often does each rule call a change when there isn't one? Below are 4,000 made-up series with no real change and an 8% CoV, the same as section 2. The truth is either independent errors or errors linked between consecutive years at 0.45.
+
+```{r}
+#| label: tbl-sim
+
+sim_rates <- function(rho_true, n = 4000, sigma = 0.08, step = 0) {
+  w <- ma1_weights(rho_true)
+  set.seed(7)
+  z <- matrix(rnorm(n * (length(years) + 1)), n)
+  e <- w['a'] * z[, -1] + w['b'] * z[, -ncol(z)]
+  truth <- ifelse(years >= 2020, log(1 + step), 0)
+  lv <- sweep(e * sigma, 2, truth, '+')
+  cov <- sqrt(exp(sigma^2) - 1)
+  map_dfr(c(0, 0.45), function(rho_assumed) {
+    expand_grid(i = seq_along(years), j = seq_along(years)) %>%
+      filter(i < j) %>%
+      mutate(gap = j - i, real = years[i] < 2020 & years[j] >= 2020 & step != 0) %>%
+      mutate(stats = map2(i, j, function(i, j) {
+        d <- lv[, j] - lv[, i]
+        se <- sigma * sqrt(2 - 2 * ifelse(j - i == 1, rho_assumed, 0))
+        v1 <- exp(lv[, i]); v2 <- exp(lv[, j])
+        c(new = mean(abs(d / se) > 1.96), old = mean(abs(v2 - v1) > 1.96 * cov * (v1 + v2)))
+      })) %>%
+      unnest_wider(stats) %>%
+      mutate(rho_assumed = rho_assumed)
+  }) %>%
+    mutate(rho_true = rho_true)
+}
+sim <- bind_rows(sim_rates(0), sim_rates(0.45))
+fp_wrong_overlap <- sim %>% filter(rho_true == 0, rho_assumed == 0.45, gap == 1) %>% pull(new) %>% mean()
+step_sim <- sim_rates(0, step = 0.25) %>% filter(real, rho_assumed == 0)
+step_old <- mean(step_sim$old)
+step_new <- mean(step_sim$new)
+sim %>%
+  mutate(gap = ifelse(gap == 1, 'Next-door years', 'Two or more years apart')) %>%
+  group_by(`True consecutive-year correlation` = rho_true, `Correlation assumed` = rho_assumed, Pairs = gap) %>%
+  summarise(`Old rule` = pct(mean(old), 1), `95% test of the difference` = pct(mean(new), 1), .groups = 'drop') %>%
+  kable(caption = 'Share of pairs called different when nothing really changed. A 95% test should give 5%.')
+```
+
+- **The old rule calls very little by chance** (well under 1%). That's what made it too strict: it also misses real change. With a real 25% step and the same noise, it catches `r pct(step_old)` of the pairs that straddle the step. The proper test catches `r pct(step_new)`.
+- **The proper test gives 5% when its assumption is right,** as it should.
+- **Getting the correlation wrong is lopsided:**
+  - If the true correlation is 0.45 and we assume 0, next-door pairs come out at well under 5%: assuming no correlation is cautious.
+  - If the truth is 0 and we assume 0.45, next-door pairs come out at `r pct(fp_wrong_overlap)`: too many false alarms.
+
+  That's a reason to default to 0 until ONS says how big the correlation is.
+- **In a triangle of 78 pairs with nothing going on,** about four diamonds will look strong by chance. That's why shapes matter more than single cells.
+
+## 11. What to take from this
+
+```{r}
+#| label: render-time
+render_secs <- as.numeric(difftime(Sys.time(), render_start, units = 'secs'))
+```
+
+These are my readings. The choice is Dan's (plan section 8).
+
+- **Layout:** the hanging triangle works. Real changes show as shapes (the 2020 block in land transport, the deepening colour of steady growth), and the series sits right above with no hover. Hidden years show clearly as crossed-out Vs.
+- **Colour:**
+  - B2 carries the most. It shows the size of change and fades where the evidence is thin.
+  - A saturates. In fabricated metals in Yorkshire and the Humber, almost every pair four or more years apart is the same dark blue, because cash growth makes long spans near-certain.
+  - B1 is the most muted. With typical two-digit CoVs, most pairs land in its second or third uncertainty level, so even long-span changes we're sure of come out in pale, washed-out colours.
+  - C is cautious and readable, but has a hard edge at zero.
+- **Detail views:**
+  - D is the easiest thing to read for "since year X" questions, and suits a click-through.
+  - E fails on one-year shocks: London's land transport trend misses the 2020 drop and turns it into a slow decline from 2016. Giving the smooth much more flexibility doesn't fix it. It would need a break in the model, so I'd drop it.
+  - F's animation is the most intuitive way to show noise to non-specialists.
+- **Cash vs share:** share of the UK sector removes common price growth, and can tell a different story. West Midlands computer programming grew in cash terms but lost share after 2020. It's worth having one click away on the growth page.
+- **LQs:** comparing within draws barely changes pairwise calls, but it's the consistent way to get P(LQ > 1), ranks and LQ change over time from one set of draws. Rank probabilities and P(LQ > 1) are the new things worth having.
+- **Slopes:** the meta-regression counts the sampling noise once. The old combined SE was about `r pct(1 / slope_summary$ratio_meta_old - 1)` larger.
+
+Rendering this page took `r round(render_secs)` seconds.

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Location quotients with uncertainty</title>
+  <meta name="description" content="Location quotients for UK regions and industries from the ONS Annual Business Survey, shown as quantile dotplots that carry the survey's sampling error.">
+  <link rel="stylesheet" href="../shared/viewer.css">
+</head>
+<body>
+<main>
+  <h1>Location quotients, with their uncertainty</h1>
+  <p class="lede">
+    A location quotient (LQ) compares an industry's share of a region's output with its share of the UK's.
+    Above 1, the region is more specialised in that industry than the UK as a whole.
+    The ABS is a sample survey, so every value has a sampling error.
+    The dots show the spread of LQs those errors allow: <strong>each dot is 1 of 20 equally likely outcomes</strong>.
+  </p>
+
+  <form class="controls" id="controls" onsubmit="return false">
+    <div class="control-row">
+      <div class="control">
+        <span class="control-label" id="view-label">Show</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="view-label">
+          <input type="radio" name="view" id="view-industry" value="industry" checked>
+          <label for="view-industry">One industry, all regions</label>
+          <input type="radio" name="view" id="view-region" value="region">
+          <label for="view-region">One region, all industries</label>
+        </div>
+      </div>
+      <div class="control">
+        <span class="control-label" id="level-label">Industry detail</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="level-label">
+          <input type="radio" name="level" id="level-section" value="section">
+          <label for="level-section">Sections (17)</label>
+          <input type="radio" name="level" id="level-division" value="division" checked>
+          <label for="level-division">Divisions (81)</label>
+        </div>
+      </div>
+      <div class="control grow">
+        <label class="control-label" for="place-select" id="place-label">Industry</label>
+        <select id="place-select"></select>
+      </div>
+      <div class="control" id="n-control" hidden>
+        <label class="control-label" for="n-select">How many</label>
+        <select id="n-select">
+          <option value="3">3</option>
+          <option value="5">5</option>
+          <option value="10">10</option>
+          <option value="20">20</option>
+        </select>
+      </div>
+    </div>
+    <div class="control-row">
+      <div class="control">
+        <label class="control-label" for="from-year">From</label>
+        <div class="slider">
+          <input type="range" id="from-year" step="1">
+          <output id="from-out" for="from-year"></output>
+        </div>
+      </div>
+      <div class="control">
+        <label class="control-label" for="to-year">To</label>
+        <div class="slider">
+          <input type="range" id="to-year" step="1">
+          <output id="to-out" for="to-year"></output>
+        </div>
+      </div>
+      <div class="control">
+        <span class="control-label" id="avg-label">Each point is</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="avg-label">
+          <input type="radio" name="avg" id="avg-1" value="1">
+          <label for="avg-1">One year</label>
+          <input type="radio" name="avg" id="avg-3" value="3">
+          <label for="avg-3">3-year average</label>
+          <input type="radio" name="avg" id="avg-3f" value="3f" checked>
+          <label for="avg-3f">3-year, or 2<span class="wide-only"> if one’s missing</span></label>
+        </div>
+      </div>
+      <div class="control">
+        <label class="control-label" for="sort-select" id="sort-label">Sort by</label>
+        <select id="sort-select"></select>
+      </div>
+      <div class="control">
+        <span class="control-label">&nbsp;</span>
+        <label class="check"><input type="checkbox" id="bars-check"> Error bars</label>
+      </div>
+      <div class="control">
+        <span class="control-label" id="base-label">Compare with</span>
+        <div class="segmented" role="radiogroup" aria-labelledby="base-label">
+          <input type="radio" name="base" id="base-uk" value="uk" checked>
+          <label for="base-uk">Whole UK</label>
+          <input type="radio" name="base" id="base-exl" value="exl">
+          <label for="base-exl">UK excluding London</label>
+        </div>
+      </div>
+      <div class="control">
+        <label class="control-label" for="rho-select">Year-to-year error correlation</label>
+        <select id="rho-select">
+          <option value="0">0 (cautious, default)</option>
+          <option value="0.45">0.45 (sample overlap)</option>
+        </select>
+      </div>
+    </div>
+  </form>
+
+  <div class="status" id="status" aria-live="polite"></div>
+  <details class="notes-fold" id="notes-fold">
+    <summary><strong id="notes-count">Notes on this view:</strong> <span id="notes-list"></span></summary>
+    <div class="notes" id="notes"></div>
+  </details>
+
+  <section class="chart-card" aria-labelledby="chart-title">
+    <div class="chart-head">
+      <h2 id="chart-title"></h2>
+      <span class="chart-sub" id="chart-sub"></span>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div id="chart"></div>
+  </section>
+
+  <details id="table-details">
+    <summary>Show these numbers as a table</summary>
+    <div class="table-wrap" id="table"></div>
+  </details>
+
+  <p class="permalink"><a id="permalink" href="#">Link to this view</a></p>
+
+  <details class="method" id="method">
+    <summary>How this is worked out</summary>
+    <div id="method-body">
+      <h3>Data</h3>
+      <ul>
+        <li id="method-source"></li>
+        <li>The ABS covers the non-financial business economy. It leaves out finance and insurance and public administration. For agriculture (division 01) and education (85), it covers only part of the industry.</li>
+        <li>Division is the finest industry detail the ABS publishes for regions. Cells ONS suppresses to protect confidentiality are shown as hidden.</li>
+      </ul>
+      <h3>The dots</h3>
+      <ul>
+        <li>Every region × industry value is drawn 1,000 times, as a log-normal centred on the published value with its published standard error. The region totals and UK industry totals are drawn alongside, so they stay consistent with the cells. An LQ is worked out within each draw.</li>
+        <li>The 20 dots are the 2.5th, 7.5th, … 97.5th percentiles of those 1,000 LQs. So each dot is 1 of 20 equally likely outcomes, and the dots cover the middle 95%. Blue dots are above 1, orange below.</li>
+        <li>"Chance above 1" is the share of the 1,000 draws where the LQ is above 1. "Chance it rose" is the share where the later LQ is higher than the earlier one. Both are worked out within each draw, so they allow for both years and for the shared totals.</li>
+        <li>Error bars, if switched on: the thick part is ±1 standard error (the 16th to 84th percentiles), the thin part the 95% range. The point is the LQ from the published values.</li>
+        <li>A 3-year average is the LQ of the three years' average values, ending at the year shown.</li>
+        <li>"3-year, or 2 if one's missing" does the same, except that a cell hidden in one of the three years (or, with London left out, whose rest-of-UK total isn't known that year) uses the other two. All four parts of its LQ (the cell, its region's total, the industry total and the all-industry total) then use those two years, so it's the LQ of those two years' combined values. It gets a "2y" badge by its percentage (on the change panel if either window used two years), and its tooltip says which years. A cell missing two years is still left out. This is the default; "3-year average" uses only cells with all three years.</li>
+      </ul>
+      <h3>Totals and hidden cells</h3>
+      <ul>
+        <li>The region totals and UK totals are the published ones. Hidden cells are still inside them, as a remainder with its own error. So hiding one region's value doesn't shrink the UK total and push everyone else's LQ up.</li>
+        <li>Where ONS doesn't publish the UK value for an industry in a year, its LQs use the regions that are visible. A note says when.</li>
+        <li>Where negative values in some regions almost cancel out the rest, the UK total gets near zero and the LQ swings wildly. These are left out and marked "can't be estimated".</li>
+      </ul>
+      <h3>Grouping and rankings</h3>
+      <ul>
+        <li>One region's divisions are grouped by section. Sections are ordered by the average of their divisions' LQs, weighted by each division's UK aGVA. With no division hidden, that average is the section's own LQ. Hidden divisions are left out of it. Within each section, divisions run from highest LQ to lowest. The ◆ on each section's header marks its average.</li>
+        <li>The Industry list for divisions starts with four rankings. Each shows the top or bottom few divisions, with every region for each. They rank on the To year (or 3-year window).</li>
+        <li>Concentration is the standard deviation, across regions, of log LQ. On the log scale an LQ of 2 and one of 0.5 are equally far from 1, as they are on the chart.</li>
+        <li>Uncertainty is the average, across regions, of the log of the top of each 95% range over its bottom. Only cells with draws count: hidden cells, cells with no SE and cells that can't be estimated are left out.</li>
+        <li>A division needs at least 6 regions with an LQ (or a range) to be ranked. The note above the chart lists the ones left out.</li>
+      </ul>
+      <h3>Leaving out London</h3>
+      <ul>
+        <li>"Compare with: UK excluding London" treats the other 11 regions as their own economy. Each LQ compares a region's share of an industry with that industry's share of the 11 regions' combined output. London's rows go.</li>
+        <li>The rest of the UK's all-industry total is the sum of the 11 regions' published totals. Its total for an industry is the sum of the 11 regions where all are published, and otherwise the UK total minus London, which keeps the hidden regions' values in it.</li>
+        <li>Where London and another region are both hidden in a division, neither works: all we know is their combined value. Those divisions are left out for that year, with a note. This only happens at division level. London is never hidden at section level.</li>
+        <li>Within one industry, leaving London out multiplies every other region's LQ by the same amount, so their order doesn't change; the line at 1 moves. Across industries the amounts differ, so one region's industries can reorder.</li>
+        <li>The tooltip and table also give each LQ against the whole UK, from the published values.</li>
+      </ul>
+      <h3>Year-to-year error correlation</h3>
+      <ul>
+        <li>The ABS keeps about half its sample from one year to the next, so sampling errors in consecutive years are probably positively correlated. ONS doesn't publish that correlation.</li>
+        <li>0 is the cautious default. It makes change between consecutive years look less certain than it may be. 0.45 is roughly what the sample overlap suggests. Years two or more apart share no sample, so this setting only matters for consecutive years and overlapping 3-year windows.</li>
+      </ul>
+      <h3>The latest year</h3>
+      <ul><li id="method-revisions"></li></ul>
+      <h3>Code</h3>
+      <ul>
+        <li>R builds the inputs: <a href="https://github.com/DanOlner/RegEconWorks/blob/master/code/ABS_viewer_dataprep.R">code/ABS_viewer_dataprep.R</a>. The browser draws the samples: <a href="../shared/lq_sim.js">lq_sim.js</a>. <a href="https://github.com/DanOlner/RegEconWorks/blob/master/code/ABS_viewer_lq_check.R">code/ABS_viewer_lq_check.R</a> checks the browser's numbers against the same calculation in R.</li>
+        <li>Plan and background: <a href="https://github.com/DanOlner/RegEconWorks/blob/master/docs/chunks/uncertainty_from_the_ABS/ABS_viewers_plan.md">ABS_viewers_plan.md</a>.</li>
+      </ul>
+    </div>
+  </details>
+</main>
+
+<div class="tooltip" id="tooltip" role="tooltip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="../data/lq_inputs_aGVA.js"></script>
+<script src="../shared/lq_sim.js"></script>
+<script src="lq.js"></script>
+</body>
+</html>

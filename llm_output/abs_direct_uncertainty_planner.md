@@ -93,12 +93,13 @@ So each year's first published figure gets revised once, a year later. ONS keeps
 ### Checks that shape the plan
 
 1. **The regions sum to the UK.** At the `A to S (Exc K)` level, the 12 regions sum to the published UK figure within 0.0002% in every year, 2008 to 2024. Within-ABS shares and LQs therefore have a coherent denominator. We should use the published totals rather than summing visible cells, which undercount wherever cells are suppressed.
-   - This is additive by construction, not balancing. The regions are domains of one national sample, with reporting-unit returns apportioned to local units, and the "UK" row in the regional file is the sum over all local units. Technical report section 5.8 says the regional estimates are designed to add up to the national all-industry total, which follows from apportionment preserving each business's own total. In the published files they don't quite: whole-economy aGVA differs from the national release by -0.4% to +0.6% in every year from 2008 to 2024, and by 0.9% within the same (original) 2023 vintage. This isn't explained anywhere I found; worth asking ABAPS@ons.gov.uk. At industry level the two differ by design, because national figures use reporting-unit classification and regional figures use local-unit classification. At two-digit level, the regions sum to the regional UK row within £4m (rounding) in all 651 cases where no region is suppressed.
+   - This is additive by construction, not balancing. Reporting-unit returns are apportioned to local units, keeping each business's own total, and the "UK" row in the regional file is the sum over all local units. Technical report section 5.8 adds that at the all-industry, all-region level "the regional data are constrained to equal the national total for each variable using a scaling factor, which is then applied to every local unit". That's one factor per variable, so it doesn't move value between regions. (Corrected 25 Nov 2026. I first called the regions "domains of one national sample", but Scotland and Northern Ireland are sampled separately; see [ABS_guide.md](../docs/chunks/uncertainty_from_the_ABS/ABS_guide.md).) Even so, the regional total doesn't quite match the national release: whole-economy aGVA differs from the national release by -0.4% to +0.6% in every year from 2008 to 2024, and by 0.9% within the same (original) 2023 vintage. This isn't explained anywhere I found; worth asking ABAPS@ons.gov.uk. At industry level the two differ by design, because national figures use reporting-unit classification and regional figures use local-unit classification. At two-digit level, the regions sum to the regional UK row within £4m (rounding) in all 651 cases where no region is suppressed.
    - So use the regional file's own UK row as the national denominator, not the national ABS publication.
 2. **Sampling errors are effectively independent across divisions.** The published section SE divided by `sqrt(sum of division SE^2)` has a median of 1.004, with a 5th to 95th percentile range of 0.95 to 1.06 (n = 1,799 section × region × year cells with no suppressed divisions). This means:
    - SEs for any custom sector grouping can be built as `sqrt(sum(SE^2))`. That's a proper replacement for the old GVA-weighted mean of CoVs.
    - The independent draws across sectors in the Monte Carlo LQ code are justified.
 3. **Regions are mildly negatively correlated within a division.** The UK SE divided by `sqrt(sum of 12 regional SE^2)` has a median of 0.935 (5th to 95th percentile 0.75 to 1.61). Treating regions as independent is slightly conservative for sums across regions. That's fine for now, but worth a sentence in the write-up.
+   - **Update, 25 Nov 2026:** the correlation is all within England. England's SE vs its nine regions combined has a median of 0.93, but the UK's SE vs the four countries combined is 1.00, so the countries behave independently. For comparisons between English regions (differences, shares, LQs), independence slightly *understates* the uncertainty. Details in [ABS_guide.md](../docs/chunks/uncertainty_from_the_ABS/ABS_guide.md), section 5.
 4. **The accounting identity nearly holds.** `turnover - purchases - aGVA` has a median of -0.5% of turnover (5th to 95th percentile -5.6% to +2.4%). If we treat aGVA ≈ turnover − purchases, the implied correlation between turnover and purchases errors has a median of 0.89, and only 2.3% of cells give an impossible |ρ| > 1. So we can back out approximate covariances and put SEs on ratios such as aGVA/turnover. Employment costs aren't in the identity, so the labour share needs an assumed correlation.
    - The identity is only approximate by design. The technical report's formula (section 8.1, "Calculation of approximate GVA in the ABS") is turnover + movement in stocks + own-staff capital work + insurance claims received + other subsidies received + business rates + Vehicle Excise Duty − purchases − Work Programme receipts − total net taxes (total taxes for service industries). aGVA is at basic prices, so product duties come off. That deduction is large in a few divisions: pooled UK 2012 to 2024, (turnover − purchases − aGVA) is 62% of turnover for tobacco (12), 23% for refined petroleum (19), 13% for beverages (11), 5% for gambling (92) and 3% for wholesale (46). Those divisions must be excluded from the covariance trick.
 5. **The published CoV is SE/value, at varying precision.** In the 2024 edition, 2022 to 2024 are full precision (99.5% match SE/|value| exactly) and 2012 to 2021 are rounded to 2dp (97% match within rounding). The remaining mismatches are tiny or negative cells: ONS computes CoV from unrounded values and keeps the sign. Computing CoV ourselves from the SE loses nothing, but for cells of a few £m any CoV is noise.
@@ -151,7 +152,7 @@ Proposed name: `code/ABS_direct_dataprep.R`. It would do data prep only, with no
   - `min95` and `max95` as `value ± 1.96 * SE`
   - `has_se` (SE present and > 0)
   - `positive` (value > 0), needed for log-normal draws and log slopes.
-- Keep values back to 2008 (with `has_se = FALSE`) but default all analysis to 2012 to 2024. As well as the SEs starting in 2012, the ABS notes say purchases (and so aGVA) changed apportionment method between 2011 and 2012, which leaves a small discontinuity.
+- Keep values back to 2008 (with `has_se = FALSE`) but default all analysis to 2012 to 2024. As well as the SEs starting in 2012, purchases (and so aGVA) changed apportionment method. Technical report section 1.4 says the new method was introduced in 2015, "from the 2013 regional publication onwards". (Corrected 25 Nov 2026: I'd written "between 2011 and 2012" and can't trace a source for that.)
 
 ### Step 5: a "suppressed remainder" pseudo-sector
 
@@ -271,6 +272,20 @@ Decisions from Dan, 19 Oct 2026, except question 2, which is still open.
 - [code/ABS_direct_functions.R](../code/ABS_direct_functions.R): readers (work on the 2022, 2023 and 2024 editions), SIC harmonising, the D/L/P copy-down, suppressed remainders, derived columns, the legacy-shape helper and edition comparison.
 - [code/ABS_direct_dataprep.R](../code/ABS_direct_dataprep.R): downloads (cached in `local/abs_raw/`, gitignored), joins, checks, outputs. Runs in about 20 seconds once the files are cached.
 - [code/ABS_direct_suppression_test.R](../code/ABS_direct_suppression_test.R): the neighbouring-years test behind step 5, and the sector-level trade-off figures in question 2. Reads `data/abs_itl1_long.csv` and prints results only.
+- [code/ABS_direct_correlation_test.R](../code/ABS_direct_correlation_test.R) (added 25 Nov 2026): where the regional SE correlation sits (England vs its regions, UK vs the four countries), behind check 3 and section 5 of [ABS_guide.md](../docs/chunks/uncertainty_from_the_ABS/ABS_guide.md). Section 3 compares the regional file's UK whole-economy SE with the national file's (guide section 4).
+- [code/ABS_direct_sic_reclassification_test.R](../code/ABS_direct_sic_reclassification_test.R) (added 25 Nov 2026): how much aGVA changes two-digit division between national (business SIC) and regional (site SIC) figures. It's behind "Site SIC vs business SIC" in section 4 of the guide. Reads `data/abs_itl1_long.csv` and prints results only.
+- [code/ABS_direct_pairwise_test.R](../code/ABS_direct_pairwise_test.R) (added 25 Nov 2026): the old growth-grid rule (95% CIs don't overlap) against a proper test of the difference between years, and the within-England correlation per pair of regions. It's behind sections 2 and 3 of [ABS_viewers_plan.md](../docs/chunks/uncertainty_from_the_ABS/ABS_viewers_plan.md), the plan for rebuilding the three site viewers on ABS data. Prints results only.
+- [code/ABS_viewer_functions.R](../code/ABS_viewer_functions.R) (added 25 Nov 2026) holds the shared viewer code:
+  - year-pair statistics and the colour scales;
+  - the hanging-triangle plots;
+  - joint LQ draws across years;
+  - meta-regression slopes.
+
+  [docs/chunks/uncertainty_from_the_ABS/viewer_options.qmd](../docs/chunks/uncertainty_from_the_ABS/viewer_options.qmd) uses it to draw every display option in the viewers plan on ABS data.
+- The LQ viewer (added 25 Nov 2026):
+  - [code/ABS_viewer_dataprep.R](../code/ABS_viewer_dataprep.R) writes `docs/chunks/uncertainty_from_the_ABS/viewers/data/lq_inputs_aGVA.js` (211 KB, under 2 seconds). It holds values, SEs and flags at section and division level, plus the units that make the LQ totals match the published ones.
+  - The page is `docs/chunks/uncertainty_from_the_ABS/viewers/lq/index.html`. It draws its Monte Carlo samples in the browser (`viewers/shared/lq_sim.js`).
+  - [code/ABS_viewer_lq_check.R](../code/ABS_viewer_lq_check.R) runs that JavaScript in node, through `code/ABS_viewer_lq_check.js`, and compares it with the same calculation in R. It prints results only and takes about 15 seconds.
 - Outputs:
   - `data/abs_itl1_long.csv` (17 MB): all four variables, 12 ITL1 + England + UK, 2008 to 2024, all SIC levels plus remainder rows.
   - `data/abs_itl1_aGVA_legacyshape.csv` (1.5 MB): 91 sectors (78 two-digit, the D/L/P copies and 10 remainder types), 12 regions, 2012 to 2024. It has the old columns plus `is_remainder` and `provisional`.
@@ -304,3 +319,268 @@ Decisions from Dan, 19 Oct 2026, except question 2, which is still open.
 - **Smoke test.** `simulate_LQ_with_CIs` and `simulate_slopes`, extracted unchanged from `ABS_error_rates.R`, run on the legacy-shape file. For example, 2024 fabricated metal LQs run from West Midlands 2.36 (95% interval 2.21 to 2.54) to London 0.10. The pre-existing `rlnorm` NA warnings are harmless: `ifelse` evaluates draws for rows without SEs and then discards them. The only missing outputs are:
   - five tobacco LQs, where every visible regional value is 0;
   - 15 slope series with fewer than three positive years.
+
+### LQ viewer build (25 Nov 2026)
+
+This is the first of the rebuilt site viewers: [docs/chunks/uncertainty_from_the_ABS/viewers/lq/index.html](../docs/chunks/uncertainty_from_the_ABS/viewers/lq/index.html). It opens straight from disk, with no server needed. It isn't linked from the site index yet, and isn't committed. The design and phase notes are in sections 6 and 7 of [ABS_viewers_plan.md](../docs/chunks/uncertainty_from_the_ABS/ABS_viewers_plan.md).
+
+**Pipeline: R builds the data, the browser draws the samples.**
+
+- **R builds the inputs.** [code/ABS_viewer_dataprep.R](../code/ABS_viewer_dataprep.R) writes `viewers/data/lq_inputs_aGVA.js` (211 KB) in under 2 seconds. It holds:
+  - values, SEs and flags for every region × industry × year, at section and division level;
+  - an 'other' unit per region-year and a 'hidden' unit per industry-year, so that drawn totals match the published ones;
+  - revision sizes for the provisional-year note.
+
+  It's a script that sets a global rather than JSON, so the page works from `file://`. The input builder is `lq_inputs()` in [code/ABS_viewer_functions.R](../code/ABS_viewer_functions.R).
+- **The page draws the samples.** `viewers/shared/lq_sim.js` makes 1,000 joint draws of every unit, log-normal and mean-centred, with the MA(1) link between years. It then works out LQs, changes and probabilities within each draw. That takes 0.1 to 0.3 seconds per view, and the worst case (3-year windows with ρ₁ = 0.45) is 0.26 seconds.
+- **Why not precompute.** Start and end years, 3-year averages, two levels, two views and two ρ₁ values give too many combinations: about 35 MB to store, against 211 KB of inputs.
+- **R stays the reference.** `lq_window_draws()` in R does the same calculation. [code/ABS_viewer_lq_check.R](../code/ABS_viewer_lq_check.R) runs the page's JavaScript in node, through `code/ABS_viewer_lq_check.js`, at 4,000 draws each, and compares the two:
+  - central LQs match exactly;
+  - P(LQ > 1) and P(rose) are within 3 Monte Carlo SDs for 99.3 to 100% of cells (99.7% expected);
+  - 95% ranges agree to about 1.5%;
+  - the same cells are left out in both.
+
+**What the page does.**
+
+- **Quantile dots by default,** captioned "Each dot is 1 of 20 equally likely outcomes". The dots are the 2.5th, 7.5th, … 97.5th percentiles of the draws. Blue is above 1 and orange below, with "chance above 1" per row.
+- **Error bars toggle.** The thick part is ±1 SE (16th to 84th percentiles) and the thin part the 95% range; the point is the LQ from the published values. The bars sit under the dots rather than replacing them.
+- **Sections (17) or divisions (81).** Divisions are the finest detail the ABS publishes for regions.
+- **Two views:** one industry across all 12 regions, or one region across all industries.
+- **From and To sliders.**
+  - Change in LQ gets its own panel of quantile dots, with "chance it rose" counted within draws. Blue means it rose, orange that it fell.
+  - The start year's LQ shows as a tick on the LQ panel.
+  - Dragging one slider past the other pushes the other along.
+- **One year or 3-year average.** A 3-year point is the LQ of the three years' average values, labelled by its window (for example 2022–24).
+- **The provisional year.** When 2024 is in view, a note says it's provisional, with how much the latest year moved when it was last revised.
+- **Other controls:** sort by LQ, change, or region or SIC order, and the year-to-year error correlation (0 by default, or 0.45).
+- **Reading the numbers:**
+  - hover and keyboard-focus tooltips;
+  - a table view;
+  - links that keep the current view (`?view=…&level=…&sector=…&from=…&to=…`).
+- **Display:** light and dark mode, and on phones the change panel stacks under the LQ panel.
+- **Colours.** Dots use step 4 of each arm (#368BCF, #CC6D08), the same as the bake-off. The pair passes the dataviz colour-blindness check on both the light and dark surfaces.
+
+**Choices made along the way (open to change).**
+
+- **Defaults:** division 25 (fabricated metals), all regions, 3-year averages from 2012–14 to 2022–24 (using 2 years where a cell can't use the third), ρ₁ = 0, sorted by LQ.
+  - The default was one year, 2012 to 2024, until 25 Nov 2026. Links without `avg` now mean 3-year averages, and one-year links carry `avg=1`. Switching from the 2012–14 window to one year starts From at 2012, not 2014.
+  - "3-year, or 2 if one's missing" became the default on 26 Nov 2026. Links without `flex` now mean that; plain 3-year links carry `flex=0`. See "3-year windows that fall back to 2 years" below.
+- **Robust axis.** A few very uncertain rows used to stretch the axis (to +900% for Yorkshire and the Humber's film and TV), squashing everyone else. Now each row's dots can widen the axis only so far beyond its central value. The limit is 1.25 × the median row's 95% spread, and at least ×1.5 either way. Dots beyond the axis are counted at its edge ("8▸").
+- **Dot size per row.** Each row uses the biggest dot size, down to 2.6 px, whose columns fit the row height. Dots only overlap if even that doesn't fit.
+- **Hidden rows are compact,** with a note saying which year and why (suppressed, too small to publish, not available).
+- **No-SE cells** (25 division cell-years) show the published value only, without dots.
+- **SEs for the 'other' and 'hidden' units.**
+  - They come from the variance difference, sqrt(parent SE² − visible SE²), as with the remainder rows.
+  - Where that isn't positive, they come from the median CoV of the visible cells.
+  - CoV is capped at 100%, so tiny units can't throw extreme draws. 32 units hit the cap.
+  - Units that are negative or zero are held fixed. At division level, that's 2 'other' and 11 'hidden' units, where the suppressed cells net to a loss (for example motor vehicles 2023).
+
+**What the build found.**
+
+- **The bake-off's denominators were wrong.** `lq_draws()` summed the visible regions, so a hidden region made the UK industry total too small and everyone else's LQ too high. The new inputs use the published UK totals, with the hidden part drawn as a remainder.
+  - In 2023, in division sectors with a hidden region, the median LQ moves by −6%, and 59% of those LQs move by more than 5%.
+  - Sectors with nothing hidden are unchanged.
+- **ONS suppresses some UK values themselves.**
+  - This happens in 78 of 1,053 division industry-years and 8 of 221 section industry-years.
+  - Most are tiny sectors where every region is hidden too (coal, metal ores, tobacco), but there are also single years such as food products 2024 and chemicals 2023.
+  - Those LQs use the visible regions only, and the page marks them with †.
+- **Some LQs can't be estimated.** Where negative cells almost cancel the rest, the UK total gets near zero in some draws. Libraries and museums in 2012 is an example: visible regions sum to −£21m against a UK value of £38m, and the LQ draws run from −170 to +250. Cells are left out ("can't be estimated") when the UK industry total isn't positive in every draw, or the LQ itself goes non-positive.
+- **Revisions to the provisional year,** 12 regions, aGVA:
+
+  | Level | Year revised | Median move | 90th percentile | Moved more than 1 SE |
+  |----|----|----|----|----|
+  | Division | 2022 | 1.9% | 11.5% | 16% |
+  | Division | 2023 | 1.7% | 10.5% | 16% |
+  | Section | 2022 | 1.7% | 6.7% | 17% |
+  | Section | 2023 | 1.5% | 6.9% | 17% |
+
+  Revisions are uncertainty the dots don't show. The page's method notes say so.
+- **To check:** London's manufacturing (section C) LQ rises about 30% from 2023 to 2024, with "chance it rose" over 99%. 2024 is provisional, and I haven't looked into why.
+
+**Checks run.**
+
+- **R against JS,** as above.
+- **Smoke test in headless Chrome.** It covered 610 views: both levels, every industry and every region, under five year settings (2012 to 2024; 2023 to 2024 with ρ₁ = 0.45; 3-year 2012–14 to 2022–24; a single year; 3-year with error bars). There were no console errors, and no NaN, undefined or Infinity in the chart or table.
+- **Controls test.** It covered:
+  - sliders crossing;
+  - section ↔ division keeping the industry (25 → C → 25);
+  - 3-year mode moving the slider minimum to 2014;
+  - region view drawing 81 rows;
+  - keyboard focus showing the tooltip.
+- **Screenshots** checked by eye in light, dark and phone layouts.
+- **Where the browser tests live.** They ran from a throwaway puppeteer-core script outside the repo, using the installed Chrome. Add it to the repo if they need to be rerunnable.
+
+**Machine time.** Data prep takes under 2 seconds, the R check about 15 seconds, the browser smoke test about 2 minutes, and each page draw 0.1 to 0.3 seconds.
+
+**Not built yet:**
+
+- rank probabilities (plan section 5.2);
+- the hanging triangle of LQ change on click;
+- the comparator grid for a focal region (plan section 5.3);
+- the growth page;
+- a link from the site index or the chunk page.
+
+### LQ viewer: grouping and rankings (25 Nov 2026)
+
+**One region's divisions are grouped by section.** This is the default sort for "one region, all industries" at division level.
+
+- Sections are ordered by the average of their divisions' LQs, weighted by each division's UK aGVA for the window. With nothing hidden, that weighted average equals the section's own LQ.
+- Hidden divisions are left out of the average, and the section's header says how many. With many hidden, the average rests on few divisions: in Northern Ireland, mining's 3.19 comes from one division of five.
+- Within a section, divisions run from highest LQ to lowest, with hidden ones last. They were first built in SIC order, which turned out to be a misreading of what was wanted.
+- Each section's header is a shaded band, with the section average drawn as a ◆ on the LQ axis and labelled, for example "1.77 average, from 17 of 24 divisions". This makes the order visible: the markers step left down the page. On phones the marker and label move to a second line when they would run into the section name. Text-only headers made the ordering hard to check by eye.
+- The drawn order was checked by reading it back from the page, across every region under four year settings (48 views). Sections always ran from the highest average down, and divisions within each from the highest LQ down.
+- The other sorts (LQ, change, SIC order) still give one flat list. Switching view or level carries a default sort over to the new view's default, and keeps any other sort.
+
+**Rankings in the Industry list (divisions only).** Four options sit above the divisions, with a "How many" selector (3, 5, 10 or 20; 5 by default). Each shows the top or bottom n divisions, with all 12 regions under each.
+
+- **Most and least concentrated:** the SD across regions of log LQ, so LQs of 2 and 0.5 count as equally far from 1, as they look on the chart's log axis. The SD of raw LQ gives almost the same least-concentrated list. Its most-concentrated list leans to divisions with one very high LQ, bringing in motor vehicles and beverages, and drops paper and publishing.
+- **Most and least uncertain:** the mean across regions of log(97.5th ÷ 2.5th percentile). Only cells with draws count, so hidden cells, cells with no SE and cells that can't be estimated are left out.
+- Both rank on the To window. A division needs at least 6 regions with an LQ (or a range) to be ranked. For 2024 that leaves out 10 of 81, including the most concentrated ones in reality (coal, oil and gas, metal ores, tobacco), because ONS hides most of their regions. The note above the chart lists them.
+- In 2024, the most concentrated are fishing, mining support, paper, pharmaceuticals and other transport equipment. The least concentrated are food and beverage services, education, building services, employment activities and land transport. The most uncertain are libraries and museums, membership organisations, mining support, creative arts and film/TV. The least uncertain are retail, food products, gambling, residential care and education.
+- Within each division, regions follow the Sort control. A ranking's † and * go on the division's header rather than on every region row.
+- Choosing sections and then divisions again brings the ranking back, if the section wasn't changed in between.
+
+**Checks.**
+
+- **Smoke test:** 685 views, now including every ranking at n = 3 and 20 under all five year settings, and each region-view sort. There were 0 errors and no NaN, undefined or Infinity in the chart or table.
+- **Controls test:** the view, level, ranking and sort changes above all landed on the expected URL and row counts.
+- **Draw time:** the heaviest view (20 most uncertain, 3-year windows, change, ρ₁ = 0.45) draws 240 rows in 0.37 to 0.48 seconds.
+- **R reference check:** rerun, still passes. `lq_sim.js` now also returns the window's UK totals, for the weights.
+- **Screenshots** checked by eye on desktop and phone. On phones, group subtitles wrap onto a second line.
+
+### LQ viewer: leaving out London (25 Nov 2026)
+
+**Why.** London warps everyone else's LQs. It's 26.5% of ABS aGVA in 2024, so it pulls the UK's industry shares a long way towards its own. A "Compare with: UK excluding London" switch treats the other 11 regions as their own economy, and works out LQs within it.
+
+**How big the effect is (2024, published values).** Within one industry, leaving London out multiplies every other region's LQ by the same factor, (S/G) ÷ (S′/G′). So their order doesn't change; the line at 1 moves. Across industries the factors differ, so one region's industries reorder.
+
+| | Sections | Divisions |
+|----|----|----|
+| Factor on other regions' LQs | ×0.75 to ×1.37 | ×0.60 to ×2.62 |
+| Biggest rises | Information and communication ×1.37 (London 46% of UK), professional ×1.24 | Publishing ×2.62 (London 72%), information services ×2.36, advertising ×2.09 |
+| Biggest falls | Agriculture ×0.75, manufacturing ×0.78 | Motor vehicles ×0.60 (London's aGVA is negative), paper, fishing, machinery |
+| Other regions' LQs that cross 1 | 35 of 177 | 112 of 645 |
+
+**What it needs: the rest-of-UK total for each industry.** No London data is needed in principle: the LQs are ratios within the 11-region geography. But ONS doesn't publish an "11 regions" industry total, so it has to be built, in one of two ways:
+
+1. **Sum the 11 regions.** This works when all 11 are published.
+2. **UK total minus London.** This works when London is published, and keeps any hidden non-London regions in, because the published UK total includes them.
+
+The all-industry total for the rest of the UK is always known: it's the sum of the 11 published region totals.
+
+My first scoping note said "London's own value has to be published". That was wrong as a general statement, and Dan caught it: London's value only matters through route 2.
+
+**Where both routes fail.** London is never hidden at section level, so sections are always exact. At division level London is hidden in 9 to 16 of 81 divisions a year, 156 division-years in all:
+
+- 1 is fine: London is the only hidden region, so route 1 works.
+- 41 have no published UK value either. The whole-UK page already uses the visible regions there, and the rest-of-UK version uses the visible non-London regions, with the same † caveat.
+- **114 are a real gap:** London and at least one other region are hidden, and all that's known is their combined value.
+
+The section table can't separate London's part in any of the 114. In every case London has two or more hidden divisions in the same section. That is ONS's secondary suppression, which hides extra cells so a hidden one can't be worked out by subtraction.
+
+In 2024 the gap includes divisions where London matters most: film and TV, telecoms, pharmaceuticals, scientific R&D and gambling.
+
+**Options for the gap, and the choice.**
+
+- **Leave them out (chosen).** Those division-years get a row note: "Rest-of-UK total not known in 2024: London and another region hidden". Over all years that loses 749 of 11,583 non-London division cell-years (6.5%).
+- **Sum the visible non-London regions (rejected).** The total would be too small and the LQs too high, by up to about 50% for telecoms 2024.
+- **Draw within limits from the published totals (not built, possible later).** London's region and section totals, and the other hidden regions' totals, limit how much of the hidden value is London's. Across the 101 usable cases, the ex-London LQ would be pinned to within a median ×1.23 (p75 ×1.62, p90 ×2.46), and to within ×1.1 for 35. But it's ×2.4 for film and TV 2024, and ×7 to ×18 for coke, air transport and water transport, so those would still be left out. It also assumes hidden values aren't negative.
+
+**How many divisions drop out, by year setting.** One bad year in a window loses the whole window, and a change needs both windows.
+
+| Setting | Divisions left out (of 81) |
+|----|----|
+| One year | 5 to 13 a year (13 in 2024) |
+| 2024 vs 2012 | 21 |
+| 3-year, 2022–24 | 18 |
+| 3-year, 2012–14 vs 2022–24 (the default) | 24 |
+| Any setting, sections | 0 |
+
+**What was built.**
+
+- **`viewers/shared/lq_sim.js`:** `windowDraws(years, n, rho, exclude)`. The left-out region's cells leave the industry totals, and its all-industry total leaves the grand total. Where it's hidden and no other region is, the industry's hidden remainder (which is its value) comes out too. Two new flags: 7 for "rest-of-UK total not known" and 8 for the left-out region's own cells. With `n = 0` it returns central LQs only, cheaply.
+- **`code/ABS_viewer_functions.R`:** the same `exclude` argument for `lq_window_draws()`, so R stays the reference.
+- **The page.**
+  - A "Compare with: Whole UK / UK excluding London" switch, with `exlon=1` in links. Whole UK stays the default.
+  - London's rows go. In the region list, London is greyed out as "(left out)". If London was the region on show, the view moves to Yorkshire and the Humber, and a note says so.
+  - Rankings run over 11 regions. Section averages are weighted by rest-of-UK aGVA.
+  - Titles and the legend say "compared with the UK excluding London".
+  - The tooltip and table add each cell's LQ against the whole UK, from the published values, so the effect can be read row by row.
+  - The "How this is worked out" section has a new "Leaving out London" part.
+- **Notes now sit in a fold.** "Notes on this view (n): 2024 is provisional · London left out · …" is closed by default, and its summary line names each note in a few words. Dan asked for this as the notes were getting long, and it's the pattern for future pages.
+
+**Choices made without asking (open to change).**
+
+- London only, rather than "leave out any region". The code takes any region, so a general version, including the usual "this region against the rest of the UK", only needs a different control.
+- London's own LQ against the rest of the UK isn't shown. It's well defined, but it's outside the 11-region geography.
+
+**Checks.**
+
+- **R against JS,** three new leave-London-out cases (division 2024; division 2012–14 vs 2022–24 with ρ₁ = 0.45; section 2024 vs 2015):
+  - central LQs identical;
+  - probabilities within 3 Monte Carlo SDs for 99.6 to 100% of cells;
+  - 95% ranges within about 1.5%;
+  - the same cells left out.
+- **Hand calculation** from the published numbers (new section 4 of `ABS_viewer_lq_check.R`): (x / T_r) ÷ (rest-of-UK industry total ÷ sum of the 11 region totals). It matches the page exactly for 628 division and 177 section cells in 2024.
+  - A first version used UK − London everywhere, and differed by up to 0.22%. That came from an existing rule: where no region is hidden, an industry's total is the sum of the 12 regions, which differs slightly from the published UK value. With route 1 used where all 11 are published, the match is exact.
+- **Same factor within each industry:** the ratio of ex-London to whole-UK LQ varies across regions by at most 4×10⁻¹⁶, over 64 divisions.
+- **Browser tests:**
+  - the switch, London's rows, the greyed-out region option, the move off London with its note, the tooltip's two LQs, the notes fold, and telecoms 2024's row notes;
+  - smoke test: 959 views, now with two leave-London-out settings across every view, 0 errors and no NaN, undefined or Infinity;
+  - screenshots checked in light, dark and phone layouts.
+
+**Machine time.**
+
+- **Leaving London out costs the same as the whole UK.** A 3-year view with a change takes about 0.6 to 0.7 seconds on its first draw either way (0.57 s against 0.60 s for Yorkshire and the Humber's divisions). Switching back and forth after that is instant (0.01 to 0.03 s), because both are cached.
+- **The 3-year default is slower to open** than the earlier one-year default (about 0.6 s rather than 0.1 to 0.3 s).
+- **The R check** now takes about 50 seconds with its 8 cases.
+- **The browser smoke test** takes about 5 minutes.
+
+### LQ viewer: 3-year windows that fall back to 2 years (25 Nov 2026)
+
+**Why.** With London left out, a 3-year window loses a division if the rest-of-UK total is unknown in any one of its three years. At the default windows, that left out 21 to 24 divisions. Dan asked for a "3-year, or 2 if one's missing" option, to get some back.
+
+**How it works.** A third "Each point is" option: "3-year, or 2 if one's missing". It was added as an option on 25 Nov 2026, and became the default on 26 Nov at Dan's request. Plain "3-year average" (`flex=0` in links) uses only cells with all three years.
+
+- A cell can use a year if it's visible that year and, with London left out, its rest-of-UK total is known. A cell that can use only two of its window's three years uses those two. One that can use fewer is left out, as before.
+- **All four parts of the LQ use the same two years:** the cell, its region's total, the industry total and the all-industry total. Otherwise the ratio would mix periods. So it's the LQ of those two years' combined values.
+- It works per cell, so it also recovers cells that ONS hides in one year of three, with or without London. Each set of years' totals is worked out once and shared by every cell that uses that set.
+- **Marking the 2-year rows.** They were first marked with ‡ after the row name. Once the option became the default, Dan asked for a clearer indicator, so ‡ was replaced by a small outlined "2y" badge.
+  - The badge sits just left of the panel's percentage: on the LQ panel when its window used two years, and on the change panel when either window did.
+  - A legend key explains it.
+  - On phones the percentage column is 6px wider (56px) so a badge fits beside ">99%". If a badge would run into a count of off-axis dots, it moves above the percentage instead.
+- **Saying which years.** The tooltip says which years were used and why the other was skipped, for example "2022–24 uses 2022 and 2023 only: 2024 is hidden". So do the row's screen-reader label and the table's note column. A "2y: 2-year averages" note in the fold says how many rows use two years.
+- The dots for these rows come out a little wider, as fewer years are averaged.
+- Within a change, each window chooses its own years, so a row can use 3 years at one end and 2 at the other.
+
+**What it gets back (divisions, 2012–14 vs 2022–24).**
+
+| | Cells with a 2022–24 LQ | …and a change | Divisions with any LQ | Divisions left out for the rest-of-UK total |
+|----|----|----|----|----|
+| Whole UK, 3-year | 706 | 662 | 78 | – |
+| Whole UK, 3 or 2 | 817 (111 on 2 years) | 785 | 78 | – |
+| No London, 3-year | 556 | 530 | 60 | 21 |
+| No London, 3 or 2 | 684 (128 on 2 years) | 647 | 70 | 11 |
+
+- **Sections:** 11 more cells with an LQ and 20 more with a change, with or without London.
+- **Telecoms with London left out:** 7 of 11 regions now have an LQ, against none before.
+- **The 21 here vs the 24 in the last entry:** the 24 counted divisions with an unknown-total year in either window. The 21 counts divisions where a region's LQ is lost for that reason. In the other 3, every region with a missing year is hidden anyway, so those cells are flagged hidden rather than for the total.
+
+**The code.** `lq_sim.js` was restructured, with the R mirror changed to match:
+
+- `yearDraws()` draws one year and returns that year's cells and totals.
+- `windowDraws(years, n, rho, exclude, minYears)` records which years each cell can use, sums the totals once for each set of years, and works out each cell's LQ from its own set.
+- `lq_window_draws(..., min_years)` in R does the same, grouping cells by which years they use.
+
+With `minYears` left at the window length, it's the plain 3-year window.
+
+**Checks.**
+
+- **The rework didn't change the plain windows.** JS against R gives the same results as before the rework for all 8 earlier cases: the same cells left out (186, 186, 266, 173, 10, 327, 416, 27), identical central LQs, and the same probability agreement. The node timings fell, by a fifth to two-thirds depending on the case.
+- **The new path agrees with R.** Two new cases (2022–24 vs 2012–14 with 2 of 3; and the same with London left out and ρ₁ = 0.45) gave identical central LQs and probabilities within 3 Monte Carlo SDs for 99.7 to 99.9% of cells. Section 5 of the check script looks at the 2-year cells alone: JS and R pick the same ones (110 whole UK, 128 no London), with identical central LQs and every probability within 3 SDs.
+- **The hand calculation and the same-factor check** (section 4) still pass. The count of division cells left out for the rest-of-UK total in 2024 went from 78 to 80, because the order of checks changed slightly: a cell whose total is unknown and whose value isn't positive is now flagged for the total. Both are left out either way.
+- **Browser:** the option and its link setting, 2-year rows and their tooltip, the note, and switching to one year turning the fallback off. Screenshots were checked on desktop and phone. On phones the button reads "3-year, or 2", to fit.
+- **The new default (26 Nov):** the page opens on "3 or 2", with no `flex` in the link. "3-year average" adds `flex=0`. One year drops it, and going back restores the default. An old `flex=0` link opens plain 3-year.
+- **The 2y badges:** checked by eye in light, dark and phone layouts. Badges, legend key, note and screen-reader label all appear together; Yorkshire and the Humber with London left out has 17 badges across 9 rows.
+- **Reruns after the default change:** the smoke test passed (1,233 views, 0 errors, no NaN, undefined or Infinity), now with plain-3-year settings marked `flex=0` and two settings on the new default. The section-order readback passed too (48 views).
+- **Smoke test:** 1,233 views, now with two "3 or 2" settings (whole UK; and London left out with ρ₁ = 0.45) across every view. There were 0 errors and no NaN, undefined or Infinity. It takes about 7 minutes.

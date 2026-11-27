@@ -2446,7 +2446,8 @@ Figure 4: Published SEs (y) vs SEs combined assuming independence (x), aGVA, 20
 </div>
 </div>
 <p><strong>Across sectors (left), independence holds closely.</strong> That suggests the survey’s sample strata sit within sectors. So we can build proper SEs for any custom sector grouping, replacing the old GVA-weighted average of CoVs, and the remainder SEs are valid.</p>
-<p><strong>Across regions (right), the UK SE is typically a little smaller than independence implies</strong> (median ratio 0.934). That’s mild negative correlation, which fits regions being slices of one national sample. Treating regions as independent is slightly cautious for sums across regions. The tail above the line is probably businesses split across several regions.</p>
+<p><strong>Across regions (right), the UK SE is typically a little smaller than independence implies</strong> (median ratio 0.934). That’s mild negative correlation, and it all sits inside England. England’s SE is smaller than its nine regions’ SEs combined (median ratio 0.93), but the UK’s SE matches the four countries combined as if independent (1.00). That fits the survey design. English regions aren’t sampled separately: they’re domains of shared samples, so if one region’s estimate comes out high, the others tend to come out low. Scotland and Northern Ireland are sampled separately, and Wales behaves independently too. See <a href="ABS_guide.md">ABS_guide.md</a>, section 5.</p>
+<p>So treating regions as independent is slightly cautious for sums across English regions, but slightly optimistic for comparisons between them, such as differences, shares or LQs. The tail above the line is probably businesses split across several regions.</p>
 </section>
 <section id="what-the-uncertainty-means-in-practice" class="level2">
 <h2 class="anchored" data-anchor-id="what-the-uncertainty-means-in-practice">5. What the uncertainty means in practice</h2>

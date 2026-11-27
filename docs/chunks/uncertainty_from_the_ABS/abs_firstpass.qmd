@@ -114,6 +114,15 @@ quad_regions <- aGVA_itl1 %>%
 ratio_sectors <- median(quad_sectors$published / quad_sectors$combined)
 ratio_regions <- median(quad_regions$published / quad_regions$combined)
 
+# Where the regional correlation sits: England vs its nine regions, UK vs the four countries
+se_wide <- abs_long %>%
+  filter(variable == 'aGVA', level == 'division', year >= 2012) %>%
+  select(SIC_code, year, ITL_code, SE) %>%
+  pivot_wider(names_from = ITL_code, values_from = SE)
+finite_median <- function(x) median(x[is.finite(x)])
+ratio_england <- with(se_wide, finite_median(TLB / sqrt(TLC^2 + TLD^2 + TLE^2 + TLF^2 + TLG^2 + TLH^2 + TLI^2 + TLJ^2 + TLK^2)))
+ratio_countries <- with(se_wide, finite_median(UK / sqrt(TLB^2 + TLL^2 + TLM^2 + TLN^2)))
+
 # Year-on-year changes distinguishable from sampling noise (95%), by level
 yoy <- aGVA_itl1 %>%
   filter(level %in% c('division', 'section'), year >= 2012, !is.na(value), !is.na(SE), SE > 0) %>%
@@ -341,7 +350,9 @@ bind_rows(quad_sectors %>% select(panel, combined, published), quad_regions %>% 
 
 **Across sectors (left), independence holds closely.** That suggests the survey's sample strata sit within sectors. So we can build proper SEs for any custom sector grouping, replacing the old GVA-weighted average of CoVs, and the remainder SEs are valid.
 
-**Across regions (right), the UK SE is typically a little smaller than independence implies** (median ratio `r round(ratio_regions, 3)`). That's mild negative correlation, which fits regions being slices of one national sample. Treating regions as independent is slightly cautious for sums across regions. The tail above the line is probably businesses split across several regions.
+**Across regions (right), the UK SE is typically a little smaller than independence implies** (median ratio `r round(ratio_regions, 3)`). That's mild negative correlation, and it all sits inside England. England's SE is smaller than its nine regions' SEs combined (median ratio `r sprintf('%.2f', ratio_england)`), but the UK's SE matches the four countries combined as if independent (`r sprintf('%.2f', ratio_countries)`). That fits the survey design. English regions aren't sampled separately: they're domains of shared samples, so if one region's estimate comes out high, the others tend to come out low. Scotland and Northern Ireland are sampled separately, and Wales behaves independently too. See [ABS_guide.md](ABS_guide.md), section 5.
+
+So treating regions as independent is slightly cautious for sums across English regions, but slightly optimistic for comparisons between them, such as differences, shares or LQs. The tail above the line is probably businesses split across several regions.
 
 ## 5. What the uncertainty means in practice
 
