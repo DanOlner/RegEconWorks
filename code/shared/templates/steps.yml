@@ -1,0 +1,20 @@
+# The steps of the {{chunk}} chunk. One entry a step, written by hand.
+# Started with code/shared/new_chunk.R on {{date}}.
+#
+# code/shared/README.md says what each field does. An analysis step's claim, expect and wrong_if are written
+# here, and committed, before its script exists. The step-through page (docs/chunks/{{chunk}}/steps.html) is
+# built from this file and from each step's record.
+
+chunk: {{chunk}}
+title: "{{title}}"
+repo: {{repo}}
+branch: {{branch}}
+
+# Groups are the bands on the page: an id and a title each. A step names its band with "group".
+groups: []
+
+# Function files this chunk uses from another chunk or repo. They stay where they are. For each: where it
+# lives, whether it has tests of its own there, and which steps here test it.
+borrowed: []
+
+steps: []

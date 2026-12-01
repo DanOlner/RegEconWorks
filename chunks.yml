@@ -1,29 +1,97 @@
 # Chunk manifest — machine-readable index of all modules in this project.
 # Update this file each time a chunk changes status or a new one is added.
 # Reference issue numbers for feedback; update DOIs after each Zenodo release.
+#
+# Rewritten by Claude Code on 27 November 2026 from what is in docs/chunks/, replacing the template's two
+# placeholder entries. Titles are from each chunk's main .qmd. Statuses are Claude Code's reading: Dan to check.
+# A chunk's front page should be docs/chunks/<chunk>/index.html: scripts/generate-index.sh lists only those.
 
-- name: Expected vs Observed Flows
-  slug: exp-obs-flows
+- name: "Why adding uncertainty into regional GVA is a good thing (maybe)"
+  slug: uncertainty-in-regionalGVA
   status: draft          # draft | stable | superseded
-  canonical_url: https://coveredinbees.org/posts/...
-  doi:                   # Fill in after first Zenodo release containing this module
+  canonical_url: https://danolner.github.io/RegEconWorks/chunks/uncertainty_in_regionalGVA/
+  doi: 10.5281/zenodo.18818237   # the repo's DOI, from the README. Release v0.1.1 holds this chunk
   dependencies:
-    - R/flow_analysis.R
-    - data/example_flows.csv
-  paper_section: methods-section-2
+    - code/ABS_error_rates.R
+    - code/data_process_functions.R
+    - data/abs_gva_se_combo.csv
+    - data/itl1_cp_withestimatederrorratefromABS.csv
+    - data/itl1_cv_withestimatederrorratefromABS.csv
+    - docs/growth_errorgrids_viewer/
+    - docs/lq-errorbars-viewer/
+    - docs/triangle-plot-viewer/
+    - docs/miscimages/
+  paper_section:
   feedback_from: []      # Log engagement, e.g.:
     # - org: ONS Subnational
     #   date: 2025-03-15
     #   issue: 12
     #   summary: "Confirmed LA-level data available from 2024"
-  policy_note: modules/expected-vs-observed/policy-note.md
 
-- name: Another Module
-  slug: another-module
-  status: draft
+- name: "Adding uncertainty to regional GVA part 2: what could it mean for policy?"
+  slug: uncertainty2-whatdoesitmean
+  status: draft          # not started: the folder holds only maindoc.qmd
   canonical_url:
   doi:
   dependencies: []
   paper_section:
   feedback_from: []
-  policy_note: modules/another-module/policy-note.md
+
+- name: "Uncertainty direct from the ABS"
+  slug: uncertainty-from-the-ABS
+  status: draft          # no index.html yet. Its reports are abs_firstpass.html and viewer_options.html, and its LQ page is viewers/lq/
+  canonical_url: https://danolner.github.io/RegEconWorks/chunks/uncertainty_from_the_ABS/abs_firstpass.html
+  doi:
+  dependencies:
+    - code/ABS_direct_dataprep.R
+    - code/ABS_direct_functions.R
+    - code/ABS_viewer_dataprep.R
+    - code/ABS_viewer_functions.R
+    - data/abs_itl1_long.csv
+    - data/abs_itl1_aGVA_legacyshape.csv
+    - data/abs_itl1_revisions.csv
+  paper_section:
+  feedback_from: []
+
+- name: "GVA vintages: one number, eight values"
+  slug: gva-vintages
+  status: draft          # no index.html yet. Its reports are gva_vintages_firstlook.html and gva_vintages_lag_illusion.html
+  canonical_url: https://danolner.github.io/RegEconWorks/chunks/gva_vintages/gva_vintages_firstlook.html
+  doi:
+  dependencies:
+    - code/gva_vintages/
+  paper_section:
+  feedback_from: []
+
+- name: "How uncertain is the Index of Multiple Deprivation?"
+  slug: imd-uncertainty
+  status: draft          # no index.html yet. Its report is imd_uncertainty_firstlook.html
+  canonical_url: https://danolner.github.io/RegEconWorks/chunks/imd_uncertainty/imd_uncertainty_firstlook.html
+  doi:
+  dependencies:
+    - code/imd_uncertainty/
+  paper_section:
+  feedback_from: []
+
+- name: "Wages and profits in GVA"
+  slug: wage-profit-shares
+  status: draft          # no index.html yet. Its report is wage_profit_shares.html
+  canonical_url: https://danolner.github.io/RegEconWorks/chunks/wage_profit_shares/wage_profit_shares.html
+  doi:
+  dependencies:
+    - code/wage_profit_shares/
+    - code/ABS_direct_functions.R   # 04_abs_crosscheck.R refers to the first ABS chunk's scripts
+  paper_section:
+  feedback_from: []
+
+- name: "ABS location quotients with uncertainty, step by step"
+  slug: uncertainty-from-the-ABS-steps
+  status: draft          # draft | stable | superseded
+  canonical_url:         # docs/chunks/uncertainty_from_the_ABS_steps/ on GitHub Pages
+  doi:
+  built_as_steps: true
+  dependencies:
+    - code/uncertainty_from_the_ABS_steps/
+    - code/shared/
+  paper_section:
+  feedback_from: []

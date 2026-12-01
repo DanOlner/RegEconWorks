@@ -1,0 +1,131 @@
+# The steps of the uncertainty_from_the_ABS_steps chunk. One entry a step, written by hand.
+# Started with code/shared/new_chunk.R on 2026-11-27. Entries drafted by Claude Code (Claude Fable 5.2) for
+# Dan Olner to read, change and commit.
+#
+# code/shared/README.md says what each field does. An analysis step's claim, expect and wrong_if are written
+# here, and committed, before its script exists. The step-through page (docs/chunks/uncertainty_from_the_ABS_steps/steps.html) is
+# built from this file and from each step's record.
+#
+# The plan for the whole chunk is section 5 of llm_output/steps_system_and_abs_lq_plan.md. Four fields here are
+# new with this chunk, and all are optional: rival (what else could explain the result, and what it would
+# predict), needs (earlier claims that must have held), known_before (what was known of the result when the
+# claim was written) and waiting_for (a person's part that is still to come: the page marks the step's box).
+
+chunk: uncertainty_from_the_ABS_steps
+title: "ABS location quotients with uncertainty, step by step"
+repo: https://github.com/DanOlner/RegEconWorks
+branch: master
+
+# Groups are the bands on the page: an id and a title each. A step names its band with "group".
+# Bands still to come: how ONS makes the data, decisions, the location quotients, and how valid the ranges are.
+groups:
+  - id: sources
+    title: Sources
+  - id: structure
+    title: Structure
+
+# Function files this chunk uses from another chunk or repo. They stay where they are. For each: where it
+# lives, whether it has tests of its own there, and which steps here test it.
+borrowed:
+  - path: code/ABS_direct_functions.R
+    from: the first ABS chunk (uncertainty_from_the_ABS), in this repo
+    own_tests: none
+    used_for: read_abs_values(), which reads a values workbook one geography sheet at a time
+    tested_here_by: [01a_values_by_sheet, 01b_values_all_regions]
+
+steps:
+  - id: 00a_fetch
+    title: Fetch the ABS workbooks, and say whether a copy of each can be kept in the repo
+    group: sources
+    kind: prep
+    question: Which files is this work built from, where does each come from, and can a copy be kept here?
+    note: >-
+      The files are listed in reference/sources.csv, typed by Claude Code: seven workbooks from ons.gov.uk,
+      and the lists of datasets that the ONS API and Nomis serve. The step fetches each file once. A workbook
+      is kept in data/uncertainty_from_the_ABS_steps/, to be committed, if its licence lets a copy be passed
+      on and it is within GitHub's limit for one file. The step says which, and why. The workbooks carry no
+      licence line of their own, so the licence is taken from ONS's terms and conditions page, which says all
+      content is under the Open Government Licence v3.0 except where stated. The two dataset lists change
+      daily and are kept out of the repo.
+      Checks planned: each workbook is a workbook; each has the md5 of the copy the first chunk fetched in
+      October or November 2026, so a change by ONS since then would show; the release date on each cover
+      sheet is the one in the table; the four regional values workbooks each have 15 geography sheets and an
+      All Regions sheet; and neither dataset list names the Annual Business Survey.
+    known_before: >-
+      Mostly. Claude Code looked at both dataset lists by hand on 27 November 2026 and found no ABS, and
+      listed the sheets of the cached workbooks. Whether ONS has changed any file since the first chunk
+      fetched it is not known.
+    depends_on: []
+    script: code/uncertainty_from_the_ABS_steps/00a_fetch.R
+    produced_by: agent session (Claude Code, Claude Fable 5.2), 27 November 2026
+    assured_by: []
+    explained: false
+    report: null
+
+  - id: 01a_values_by_sheet
+    title: Read the 2024 edition's values, one geography sheet at a time
+    group: structure
+    kind: prep
+    question: What does the regional values workbook hold, cell by cell, when each geography's sheet is read in turn?
+    note: >-
+      It uses read_abs_values() from the first chunk's code/ABS_direct_functions.R, where that function stays.
+      The function has no tests of its own, so this step and 01b are its tests here.
+      Checks planned: 15 geographies, the years 2008 to 2024, 98 industry rows for every geography and year,
+      and four variables, which is 99,960 cells; no geography, industry row, year and variable appears twice;
+      every cell that isn't a number is one of the markers [c], [low] or [x]; and twelve cells typed by a
+      person from the open workbook, in reference/values_spot_check.csv, come back as typed. That table has
+      the cells' positions and waits for Dan to type what they show. Until he has, the step runs without
+      that check and says so.
+    waiting_for:
+      - >-
+        Dan to type what twelve cells of the open 2024 values workbook show, into the shown column of
+        reference/values_spot_check.csv. It is the one test of the reader that comes from outside any code.
+    known_before: >-
+      Yes. The first chunk checks the 98 rows, and its planner gives the counts of cells that hold a marker.
+    depends_on: [00a_fetch]
+    script: code/uncertainty_from_the_ABS_steps/01a_values_by_sheet.R
+    choices:
+      - name: Where the long table is kept
+        default: an .rds file in the gitignored local/ folder, with its md5 in the step's record
+        alternatives: [a committed CSV of about 7 MB]
+    produced_by: agent session (Claude Code, Claude Fable 5.2), 27 November 2026
+    assured_by: []
+    explained: false
+    report: null
+
+  - id: 01b_values_all_regions
+    title: Does the All Regions sheet hold the same cells as the 15 geography sheets?
+    group: structure
+    kind: analysis
+    question: >-
+      The values workbook gives the same figures twice: once on a sheet for each geography, and once stacked
+      on one sheet called All Regions. Are they the same?
+    claim: >-
+      In the 2024 edition's regional values workbook, the All Regions sheet holds exactly the same cells as
+      the 15 geography sheets.
+    expect: >-
+      Read into the same long shape (industry row, geography, year and variable), the two have the same
+      99,960 cells, and every cell holds the same number or the same marker.
+    wrong_if: >-
+      Any cell differs between the two, or either has a cell the other lacks.
+    rival: >-
+      ONS builds the stacked sheet in a separate pass, so it could differ: rounded another way, missing a
+      late correction, or with a marker in place of a number. That would show as cells that differ in a
+      pattern, by year or by geography, and not as scattered single cells.
+    known_before: >-
+      No. The first chunk read only the geography sheets. Its planner notes that the All Regions sheet has
+      24,990 rows, which is 15 geographies by 17 years by 98 industry rows, so the row count is known to
+      match. No cells were compared.
+    claim_written: 2026-11-27
+    note: >-
+      Either way. If the claim holds, later steps can read from either route, and agreement between two
+      readers written apart is a test of both. If it fails, the step lists the cells that differ, nothing
+      later is built on the workbook until we know which sheet is right, and it becomes a question for ONS.
+      The stacked sheet needs a reader of its own. That one is new and lives in this chunk's
+      functions_read.R.
+    depends_on: [00a_fetch, 01a_values_by_sheet]
+    script: code/uncertainty_from_the_ABS_steps/01b_values_all_regions.R
+    produced_by: agent session (Claude Code, Claude Fable 5.2), 27 November 2026
+    assured_by: []
+    explained: false
+    report: null

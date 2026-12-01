@@ -1,0 +1,80 @@
+---
+title: "{{title}}"
+subtitle: "TO WRITE: one line on what this chunk is"
+author: "{{author}}"
+date: {{date}}
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    output-file: index.html
+    embed-resources: true
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+
+# Paths are relative to the project root, as in the other reports
+knitr::opts_knit$set(root.dir = normalizePath('../../..'))
+```
+
+```{r}
+#| label: read
+
+# Every number on this page comes from the steps' entries, records and outputs
+source('code/shared/build_steps_page.R')
+chunk <- '{{chunk}}'
+plan <- step_plan(chunk)
+status <- steps_status(chunk, plan)
+stt <- dag_statuses()
+n_status <- function(s) sum(vapply(status, function(x) identical(x$status, s), logical(1)))
+n_steps <- length(plan$steps)
+```
+
+::: {.callout-note}
+## Where this stands
+
+This chunk has `r n_steps` `r if (n_steps == 1) 'step' else 'steps'` so far: `r n_status('entered')` with an entry written and not yet run, `r n_status('run') + n_status('machine')` run, `r n_status('person')` checked by a person and `r n_status('failing')` failing. [The step-through page](steps.html) shows each one.
+:::
+
+## What this chunk is for
+
+TO WRITE.
+
+## The steps
+
+**[The step-through page](steps.html)** shows every step: what it depends on, its picture, its checks, and who has checked it.
+
+The steps that make a claim, each with the claim as it was written before the step ran, and where the step stands:
+
+```{r}
+#| label: claims
+
+claims <- Filter(function(s) identical(s$kind, 'analysis'), plan$steps[plan$order])
+if (length(claims)) {
+  knitr::kable(data.frame(check.names = FALSE,
+    Step = vapply(claims, function(s) sprintf('[%s](steps.html#step-%s)', s$id, sp_slug(s$id)), character(1)),
+    Claim = vapply(claims, function(s) s$claim %||% '', character(1)),
+    `Where it stands` = vapply(claims, function(s) { x <- status[[s$id]]; paste(c(stt$label[stt$status == x$status], if ('stale' %in% x$flags) 'stale'), collapse = ', ') }, character(1))),
+    row.names = FALSE)
+}
+```
+
+"Machine-checked" means the step's own checks passed. It doesn't mean a person has read it.
+
+## What's still open
+
+TO WRITE.
+
+## How to comment
+
+Any comment is welcome, on the method or on a single step. See the [feedback page]({{repo}}/blob/{{branch}}/FEEDBACK.md), or [open an issue]({{repo}}/issues) and name the step. You don't need a GitHub account: the feedback page gives other routes.
+
+## Who wrote what
+
+TO WRITE. Each step's card says who or what produced it and who has checked it.

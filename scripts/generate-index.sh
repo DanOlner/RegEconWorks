@@ -2,12 +2,14 @@
 # generate-index.sh — Scan docs/*/index.html for <title> tags and build
 # a root docs/index.html linking to each sub-page.
 #
-# Usage: bash scripts/generate-index.sh
+# Usage: bash scripts/generate-index.sh [output file]
+# With no argument it writes docs/index.html. scripts/build-site.sh --check passes a
+# temporary file, to compare with the committed page.
 
 set -euo pipefail
 
 DOCS_DIR="docs"
-OUT="$DOCS_DIR/index.html"
+OUT="${1:-$DOCS_DIR/index.html}"
 
 # Helper: extract entries from a list of index.html files
 extract_entries() {
@@ -119,7 +121,7 @@ if [ ${#other[@]} -gt 0 ]; then
 fi
 
 cat >> "$OUT" <<'FOOTER'
-  <footer>Auto-generated index &mdash; updated on each push.</footer>
+  <footer>Built by scripts/build-site.sh from the chunks and viewers in docs/.</footer>
 </body>
 </html>
 FOOTER

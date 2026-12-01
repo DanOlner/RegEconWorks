@@ -1,0 +1,38 @@
+---
+title: "ABS location quotients with uncertainty, step by step: the steps"
+subtitle: "Every step in the chunk, what it depends on, its checks and who has checked it"
+author: "Drafted by Claude Code (Claude Fable 5.2) for Dan Olner"
+date: 2026-11-27
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: false
+    page-layout: full
+    output-file: steps.html
+    embed-resources: true
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+
+# Paths are relative to the project root, as in the other reports
+knitr::opts_knit$set(root.dir = normalizePath('../../..'))
+```
+
+This page is built by [`code/shared/build_steps_page.R`](https://github.com/DanOlner/RegEconWorks/blob/master/code/shared/build_steps_page.R) from the chunk's [`steps.yml`](https://github.com/DanOlner/RegEconWorks/blob/master/code/uncertainty_from_the_ABS_steps/steps.yml) and from the record each step writes when it runs. Nothing on it is typed in. The chunk's front page is [here](index.html).
+
+**How to read the picture.** It reads left to right: a box sits to the right of everything it depends on. The bands are groups of related work. Each box is a step, and its symbol says where it stands. Hover over a box to light up its links, and click it to open its card below.
+
+```{r}
+#| label: page
+#| output: asis
+
+source('code/shared/build_steps_page.R')
+cat('\n```{=html}\n', steps_page('uncertainty_from_the_ABS_steps'), '\n```\n', sep = '')
+```
+
+**How to comment.** See the repo's [feedback page](https://github.com/DanOlner/RegEconWorks/blob/master/FEEDBACK.md), or [open an issue](https://github.com/DanOlner/RegEconWorks/issues) and name the step.

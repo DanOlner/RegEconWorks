@@ -1,0 +1,97 @@
+---
+title: "ABS location quotients with uncertainty, step by step"
+subtitle: "Can location quotients be given uncertainty ranges from the Annual Business Survey, how valid are the ranges, and what do they leave out?"
+author: "Drafted by Claude Code (Claude Fable 5.2) for Dan Olner"
+date: 2026-11-27
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    output-file: index.html
+    embed-resources: true
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| label: setup
+
+# Paths are relative to the project root, as in the other reports
+knitr::opts_knit$set(root.dir = normalizePath('../../..'))
+```
+
+```{r}
+#| label: read
+
+# Every number on this page comes from the steps' entries, records and outputs
+source('code/shared/build_steps_page.R')
+chunk <- 'uncertainty_from_the_ABS_steps'
+plan <- step_plan(chunk)
+status <- steps_status(chunk, plan)
+stt <- dag_statuses()
+n_status <- function(s) sum(vapply(status, function(x) identical(x$status, s), logical(1)))
+n_steps <- length(plan$steps)
+```
+
+::: {.callout-note}
+## Where this stands
+
+This chunk has `r n_steps` `r if (n_steps == 1) 'step' else 'steps'` so far: `r n_status('entered')` with an entry written and not yet run, `r n_status('run') + n_status('machine')` run, `r n_status('person')` checked by a person and `r n_status('failing')` failing. [The step-through page](steps.html) shows each one.
+:::
+
+## What this chunk is for
+
+A location quotient (LQ) compares an industry's share of a region's output with its share of the UK's. The Annual Business Survey (ABS) is a sample survey, and ONS publishes a standard error with each regional figure. So an LQ built from the ABS can, in principle, carry a range.
+
+This chunk asks three things:
+
+- **Is it possible?** Can an LQ for a region, industry and year be given a range from the published values and standard errors alone?
+- **How valid are the ranges?** If we say a range covers the truth 95% of the time, does it?
+- **What do the ranges leave out?** The published errors cover sampling. They don't cover, for example, the way ONS splits a multi-site business's figures between regions.
+
+[The first ABS chunk](../uncertainty_from_the_ABS/abs_firstpass.html) has already built these LQs, and [a page that shows them](../uncertainty_from_the_ABS/viewers/lq/). It was built quickly, mostly by Claude Code. This chunk rebuilds the same work by a slower route, so that each part can be checked:
+
+- **Each piece of the work is a small step.** A step has one script and one job. It declares what it reads and writes, and it records each of its checks as a pass or a fail.
+- **A claim is written down, and committed, before its step runs:** what the step is expected to show, and what result would show that's wrong.
+- **Who wrote a step and whether it has been checked are kept apart.** A step counts as checked by a person only while the version they checked is the version on the page.
+- **The first chunk's code stays where it is.** Where a step uses one of its functions, the step says so, and tests the function here.
+
+It is also the test of the step system itself, which came from the [whole_economy_thinking](https://github.com/DanOlner/whole-economy-thinking) repo. The plan for both is [steps_system_and_abs_lq_plan.md](https://github.com/DanOlner/RegEconWorks/blob/master/llm_output/steps_system_and_abs_lq_plan.md), and this chunk's own plan and build log are in [uncertainty_from_the_ABS_steps_plan.md](https://github.com/DanOlner/RegEconWorks/blob/master/docs/chunks/uncertainty_from_the_ABS_steps/uncertainty_from_the_ABS_steps_plan.md).
+
+## The steps
+
+**[The step-through page](steps.html)** shows every step: what it depends on, its picture, its checks, and who has checked it.
+
+The steps that make a claim, each with the claim as it was written before the step ran, and where the step stands:
+
+```{r}
+#| label: claims
+
+claims <- Filter(function(s) identical(s$kind, 'analysis'), plan$steps[plan$order])
+if (length(claims)) {
+  knitr::kable(data.frame(check.names = FALSE,
+    Step = vapply(claims, function(s) sprintf('[%s](steps.html#step-%s)', s$id, sp_slug(s$id)), character(1)),
+    Claim = vapply(claims, function(s) s$claim %||% '', character(1)),
+    `Where it stands` = vapply(claims, function(s) { x <- status[[s$id]]; paste(c(stt$label[stt$status == x$status], if ('stale' %in% x$flags) 'stale'), collapse = ', ') }, character(1))),
+    row.names = FALSE)
+}
+```
+
+"Machine-checked" means the step's own checks passed. It doesn't mean a person has read it.
+
+## What's still open
+
+- **Nearly all of it.** The plan has about 30 steps in six bands: sources, structure, how ONS makes the data, decisions, the LQs, and how valid the ranges are. [The step-through page](steps.html) shows the ones with an entry so far.
+- **A person's check of every step.** Until a step says "checked by a person", only its own checks have tested it.
+- **The three questions above.** None is answered here yet. The first chunk's answers stand until these steps reach them.
+
+## How to comment
+
+Any comment is welcome, on the method or on a single step. See the [feedback page](https://github.com/DanOlner/RegEconWorks/blob/master/FEEDBACK.md), or [open an issue](https://github.com/DanOlner/RegEconWorks/issues) and name the step. You don't need a GitHub account: the feedback page gives other routes.
+
+## Who wrote what
+
+Claude Code (Claude Fable 5.2) wrote this page and drafted the first steps' entries, in a session with Dan Olner on 27 November 2026. Dan set the question and made the decisions recorded in the plan. Each step's card says who or what produced it and who has checked it.
